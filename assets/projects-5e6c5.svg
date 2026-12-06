@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="400.535" height="368.435" viewBox="0 0 400.535 368.435" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse id="Muted rose &#194;&#183; right accent" cx="200.268" cy="184.217" rx="200.268" ry="184.217" fill="url(#paint0_radial_0_81)"/>
+<defs>
+<radialGradient id="paint0_radial_0_81" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200.268 184.217) scale(200.268 184.217)">
+<stop stop-color="#A66D91" stop-opacity="0.14"/>
+<stop offset="0.4" stop-color="#A66D91" stop-opacity="0.07"/>
+<stop offset="0.76" stop-color="#A66D91" stop-opacity="0.0168"/>
+<stop offset="1" stop-color="#A66D91" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
