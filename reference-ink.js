@@ -147,8 +147,10 @@
   }
   if (!entries.length) return;
 
-  let current = 0, active, animationFrame, skipped = false;
-  const visible = new Set();
+  let current = 0, at = 0, completed = 0, animationFrame, skipped = false;
+  const total = entries.reduce((sum, entry) => sum + entry.total, 0);
+  // One clock for the whole section, with a frame of margin under four seconds.
+  const duration = entries.length === 1 ? 1450 : 3950;
   const enabled = () => !skipped && !preference.matches && toggle?.getAttribute("aria-pressed") !== "true";
 
   function show(step) {
@@ -157,57 +159,51 @@
     step.path.removeAttribute("stroke-dashoffset");
   }
 
-  function finish() {
-    if (!active) return;
+  function showAll() {
     cancelAnimationFrame(animationFrame);
-    active.steps.forEach(show);
-    active.target.classList.remove("is-writing");
-    active = null;
+    observer.disconnect();
+    for (const entry of entries) {
+      entry.steps.forEach(show);
+      entry.target.classList.remove("is-writing");
+    }
   }
 
-  function runNext() {
-    if (!enabled() || active || current === entries.length) return;
-    // Keep document order even when several cards enter the viewport together.
-    if (!entries.slice(current).some(({ target }) => visible.has(target))) return;
-    const entry = entries[current++];
-    active = entry;
-    entry.target.classList.add("is-writing");
+  const observer = new IntersectionObserver(records => {
+    if (!enabled() || !records.some(record => record.isIntersecting)) return;
+    // Once triggered, complete the queue without waiting for more scrolling.
+    observer.disconnect();
     const start = performance.now();
-    const duration = Math.min(2900, 980 + entry.total * 1.05);
-    let at = 0;
+    entries[0].target.classList.add("is-writing");
 
     function tick(now) {
-      const position = ((now - start) / duration) * entry.total;
-      while (at < entry.steps.length && position >= entry.steps[at].to) show(entry.steps[at++]);
-      if (at === entry.steps.length || !enabled()) {
-        finish();
-        runNext();
-        return;
+      if (!enabled()) return showAll();
+      const elapsed = Math.max(0, now - start);
+      if (elapsed >= duration) return showAll();
+      const position = elapsed / duration * total;
+
+      while (current < entries.length - 1 && position >= completed + entries[current].total) {
+        const previous = entries[current++];
+        previous.steps.slice(at).forEach(show);
+        previous.target.classList.remove("is-writing");
+        completed += previous.total;
+        at = 0;
+        entries[current].target.classList.add("is-writing");
       }
-      const { path, from, to } = entry.steps[at];
-      if (position > from) {
-        path.removeAttribute("visibility");
-        path.setAttribute("stroke-dashoffset", String(1 - (position - from) / (to - from)));
+      const { steps } = entries[current];
+      const local = position - completed;
+      while (at < steps.length && local >= steps[at].to) show(steps[at++]);
+      if (at < steps.length) {
+        const { path, from, to } = steps[at];
+        if (local > from) {
+          path.removeAttribute("visibility");
+          path.setAttribute("stroke-dashoffset", String(1 - (local - from) / (to - from)));
+        }
       }
       animationFrame = requestAnimationFrame(tick);
     }
     animationFrame = requestAnimationFrame(tick);
-  }
-
-  const observer = new IntersectionObserver(records => {
-    for (const record of records) {
-      if (record.isIntersecting) visible.add(record.target);
-      else visible.delete(record.target);
-    }
-    runNext();
   }, { threshold: .12 });
 
-  function showAll() {
-    finish();
-    current = entries.length;
-    entries.forEach(({ steps }) => steps.forEach(show));
-    observer.disconnect();
-  }
   if (toggle?.matches("[data-ink-toggle]")) {
     toggle.hidden = false;
     toggle.addEventListener("click", () => {
