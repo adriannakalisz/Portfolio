@@ -320,3 +320,60 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 }
 @media (prefers-reduced-motion:reduce) { .text-motion-toggle { display:none; } }
 @keyframes terminal-blink { 0% { opacity:1; } 50% { opacity:0; } }
+
+/* Reference viewer: the dark shell and paper layout from the portfolio design. */
+.reference-link {
+  border:0;
+  background:none;
+  color:var(--accent);
+  font:400 16px/1.35 Inter,system-ui,sans-serif;
+  text-align:left;
+  text-decoration:underline;
+  text-underline-offset:.2em;
+  cursor:pointer;
+}
+.reference > header .reference-link { margin-top:10px; min-height:44px; padding:0; }
+.reference-coming-soon { align-self:start; }
+.reference-link:focus-visible { outline:2px solid #78c5ff; outline-offset:3px; }
+.reference-viewer-open { overflow:hidden; }
+.reference-viewer {
+  width:min(1200px,calc(100% - 32px));
+  max-width:none;
+  max-height:calc(100vh - 40px);
+  max-height:calc(100dvh - 40px);
+  padding:0;
+  border:1px solid #353d37;
+  border-radius:12px;
+  background:#141715;
+  color:#efefe6;
+  overscroll-behavior:contain;
+}
+.reference-viewer::backdrop { background:#050606cf; }
+.reference-viewer-header {
+  position:sticky;
+  z-index:1;
+  top:0;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  column-gap:16px;
+  padding:clamp(12px,2.4vw,32px) clamp(16px,5.3vw,64px);
+  background:#141715;
+  border-bottom:1px solid #303332;
+}
+.reference-viewer-header h2 { font:400 clamp(18px,2vw,24px)/1.3 Inter,system-ui,sans-serif; }
+.reference-viewer-close { color:#d2edbe; min-height:44px; padding:0; }
+.reference-viewer-content { padding:clamp(20px,5vw,64px) clamp(16px,5.3vw,64px); }
+.reference-viewer-document img { display:block; width:100%; height:auto; border-radius:8px; background:#fff; }
+.reference-viewer-document figcaption { margin-top:10px; color:var(--muted); font-size:14px; }
+.reference-viewer-excerpt { margin-top:24px; }
+.reference-viewer-excerpt summary { color:#d2edbe; cursor:pointer; padding-block:8px; }
+.reference-viewer-excerpt p { margin:12px 0; }
+.reference-viewer-excerpt blockquote { font-size:clamp(23px,3vw,38px); }
+.reference-viewer-paper { background:#efefe6; color:#141715; padding:clamp(18px,5vw,60px); border-radius:8px; }
+.reference-viewer-context { color:#465048; margin-bottom:10px; }
+.reference-viewer-note { font-size:clamp(20px,3vw,32px); }
+@media (max-width:560px) {
+  .reference-viewer { width:calc(100% - 16px); max-height:calc(100dvh - 16px); }
+}
