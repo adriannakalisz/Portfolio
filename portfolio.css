@@ -377,3 +377,27 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 @media (max-width:560px) {
   .reference-viewer { width:calc(100% - 16px); max-height:calc(100dvh - 16px); }
 }
+
+/* Ink is visual only. Keep the original text for assistive technology and print. */
+.reference-ink { position:relative; }
+.reference-ink-source {
+  position:absolute;
+  inline-size:1px;
+  block-size:1px;
+  overflow:hidden;
+  clip-path:inset(50%);
+  white-space:nowrap;
+}
+.reference-ink-words {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.07em .36em;
+}
+.reference-ink-words svg { display:block; height:auto; max-width:100%; overflow:visible; }
+.reference-ink-defs { position:absolute; width:0; height:0; pointer-events:none; }
+.reference-ink.is-writing svg { user-select:none; }
+@media print {
+  .reference-ink-source { position:static; inline-size:auto; block-size:auto; clip-path:none; white-space:normal; }
+  .reference-ink-words { display:none; }
+}

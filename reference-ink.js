@@ -1,0 +1,236 @@
+(() => {
+  const targets = [...document.querySelectorAll("[data-reference-ink]")];
+  const toggle = document.querySelector("[data-ink-toggle], .text-motion-toggle");
+  if (!targets.length || !("IntersectionObserver" in window)) return;
+
+  // Original pen paths, in drawing order. A vertical bar lifts the pen.
+  const glyphs = {
+    a: [9, "M7 8Q3 5 1.6 10.4T3.1 15Q5.5 15 7 8Q5.8 15.6 8 14.8"],
+    b: [9, "M1.3 14.6Q2.2 7.3 3.3 3Q4.2 1.4 4.5 3.3Q4.5 5.2 2.4 9.5Q6.2 5.3 7.4 8.8Q8.3 12.5 5.8 14.4Q3.1 16.3 1.3 14.6"],
+    c: [8, "M6.7 8.6Q6.7 6.3 4.2 7.3Q1.5 8.6 1.6 12.4Q1.9 16.3 6.7 14.1"],
+    d: [10, "M7.1 8Q4.2 5.9 2.2 9.4Q.7 12.2 2.2 14.5Q5.4 17.1 7 9.3Q8.1 2.2 9 2.5Q9.5 3 8.5 6.4Q6.2 16.3 9 14.6"],
+    e: [8.4, "M1.4 11Q7.4 10.6 7 8.5Q6.4 5.8 3.2 8.1Q1.1 9.9 1.6 13Q2.2 16.2 7.1 14.1"],
+    f: [7.4, "M1.1 18Q2.1 15 3.2 9Q4.2 2.4 6.2 2.4Q7.3 2.4 6.6 4.1|M1.1 8.4Q3.9 8.2 6.5 8.5"],
+    g: [9, "M7.2 8.2Q4.5 5.9 2.5 8.9Q.5 12.1 2.2 14.5Q4.9 16.2 7.3 8.1Q6.7 14.1 5.4 17.8Q4.1 21.4 1.6 19.3"],
+    h: [9.5, "M1.2 15Q2.8 7.9 3.7 2.5|M1.8 12.2Q4.2 7.3 6.5 7.4Q7.8 7.5 7.2 10.2Q6.2 15.7 8.4 14.8"],
+    i: [5, "M2.8 7.3Q.7 15.9 4.1 14.6|M3.3 4.2l.1 -.25"],
+    j: [5.4, "M3.8 7.4Q2.9 13.2 2 17.5Q1.5 20.7 -.4 19.1|M4.6 4.2l.1 -.25"],
+    k: [9, "M1.1 15Q2.6 8.1 3.7 2.6|M7.8 7.5L2 12.1Q5 10 5.8 12.9Q6.3 15.3 8.1 15"],
+    l: [5.5, "M1.4 13Q5.7 5.8 4.6 3.2Q3.6 1.2 2.2 6.7Q.2 14.6 2.4 14.9Q3.2 15.1 4.5 14.3"],
+    m: [13, "M1.1 15L2.6 7.3L1.8 12.3Q4.1 7 6 7.7Q7.1 8.2 5.8 14.7Q8.1 7 10.5 7.7Q11.8 8.1 10.8 12.8Q10.4 15.6 12.3 14.6"],
+    n: [9.2, "M1 15L2.6 7.3L1.7 12.3Q4.3 7.1 6.5 7.5Q7.7 7.7 7.1 10.6Q5.9 15.6 8.3 14.7"],
+    o: [9.1, "M6.1 7.4Q3.6 6.4 2.1 9.2Q.4 12.6 2.5 14.6Q5.3 16.1 7.1 12.5Q8.9 8.1 6.1 7.4"],
+    p: [9.2, "M.7 19.5L3.2 7.2L2.4 11.2Q4.6 6.2 7 7.8Q9.5 9.9 6.8 13.5Q4.9 15.7 2.1 14.4"],
+    q: [9.1, "M7.4 8Q5.1 6.1 2.9 8.1Q.6 10.5 1.9 13.6Q3.7 16.8 6.8 11L7.8 7.7L5.5 19.4"],
+    r: [7.3, "M1 15L2.7 7.2L1.8 12.3Q4 6.1 6.4 7.8"],
+    s: [7.6, "M6.6 8.4Q5.6 6 3.1 7.8Q1 9.6 4.1 11.2Q7.1 12.9 4.3 14.6Q2.7 15.6 1.1 14.3"],
+    t: [6.9, "M4.6 3.9Q3.4 7.7 2.6 12.9Q2 16.2 5.5 14.5|M1 8.1Q3.7 7.8 6.1 8"],
+    u: [9.2, "M2.8 7.5Q.5 14.4 2.6 14.9Q4.9 15.7 7.2 7.5Q5.7 15.6 8.3 14.6"],
+    v: [8.8, "M1.3 7.8Q1.5 11.6 3.1 14.9Q6.5 11.8 7.8 7.4"],
+    w: [12, "M1.3 7.7Q1.2 12.3 2.8 14.9Q5.3 12.8 6.3 7.9Q5.5 12.9 7 14.9Q9.4 13.5 11 7.6"],
+    x: [8.3, "M2.1 7.5Q4.3 12.6 6.7 14.8|M7.6 7.5Q3.9 10.7 .9 14.8"],
+    y: [9, "M2.6 7.5Q.5 14.2 2.6 14.8Q5 15.5 7.4 7.5Q6.5 13.8 5 18Q3.7 21.1 1.3 19.2"],
+    z: [8, "M2 8Q4.8 7.4 7 7.9L1.3 14.6Q4.3 14.2 6.8 14.8"],
+    D: [12.5, "M1.7 14.7L4 3.3|M2.5 3.8Q7.2 1.8 10.2 5Q12.4 7.4 10.5 11.5Q8.1 15.6 1.7 14.7"],
+    H: [12.3, "M1.5 15Q3.2 8 4.7 3.3|M8.2 15Q9.8 8.2 11.1 3.2|M2.3 9.6Q6.4 8.7 10 9.1"],
+    V: [11.8, "M1.7 3.3Q2.5 10.6 4.4 14.9Q8.4 9.6 10.7 3.2"],
+    "“": [6.8, "M3 3.6Q1.7 4.5 1.6 6|M5.7 3.6Q4.4 4.5 4.3 6"],
+    "”": [6.8, "M2.8 3.6Q2.6 5.3 1.5 6|M5.6 3.6Q5.4 5.3 4.3 6"],
+    ".": [3.7, "M1.6 14.6l.17 -.23"],
+    ",": [4.1, "M2.5 14.1Q2.4 15.8 1.1 16.6"],
+    ";": [4.4, "M2.6 9.4l.12 -.23|M2.5 14.1Q2.4 15.8 1.1 16.6"]
+  };
+
+  const preference = matchMedia("(prefers-reduced-motion: reduce)");
+  const svg = (tag, attrs = {}) => {
+    const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [name, value] of Object.entries(attrs)) element.setAttribute(name, value);
+    return element;
+  };
+  const sheet = svg("svg", { class: "reference-ink-defs", "aria-hidden": "true" });
+  const defs = svg("defs");
+  sheet.append(defs);
+  document.body.append(sheet);
+  const alphabet = new Map();
+
+  // Sample each pen path into a filled silhouette. A broader animated stroke,
+  // clipped to that shape, reveals precisely the ink the pen has reached.
+  function outline(path, length) {
+    const n = Math.max(2, Math.ceil(length / .25));
+    const format = (x, y) => `${x.toFixed(2)} ${y.toFixed(2)}`;
+    const points = Array.from({ length: n + 1 }, (_, i) => path.getPointAtLength(length * i / n));
+    let shape = "";
+    points.forEach(({ x, y }, i) => {
+      const r = .69 + .13 * Math.sin(i / n * Math.PI) + .05 * Math.sin(i * .49);
+      shape += `M${format(x + r, y)}a${r} ${r} 0 1 1 ${-2 * r} 0a${r} ${r} 0 1 1 ${2 * r} 0Z`;
+      if (!i) return;
+      const previous = points[i - 1];
+      const dx = x - previous.x, dy = y - previous.y;
+      const gap = Math.hypot(dx, dy);
+      if (gap < .001) return;
+      const a = dy / gap * r, b = -dx / gap * r;
+      shape += `M${format(previous.x + a, previous.y + b)}L${format(x + a, y + b)}L${format(x - a, y - b)}L${format(previous.x - a, previous.y - b)}Z`;
+    });
+    return shape;
+  }
+
+  function letter(char) {
+    if (alphabet.has(char)) return alphabet.get(char);
+    const [advance, pen] = glyphs[char];
+    const strokes = pen.split("|").map((d, index) => {
+      const id = `reference-ink-${char.codePointAt(0)}-${index}`;
+      const path = svg("path", { d });
+      sheet.append(path);
+      const length = path.getTotalLength();
+      const clip = svg("clipPath", { id });
+      clip.append(svg("path", { d: outline(path, length) }));
+      defs.append(clip);
+      path.remove();
+      return { id, d, length };
+    });
+    const data = { advance, strokes };
+    alphabet.set(char, data);
+    return data;
+  }
+
+  function prepare(target) {
+    const original = target.textContent.trim();
+    if (!original || [...original].some(char => !/\s/.test(char) && !glyphs[char])) return null;
+    const source = document.createElement("span");
+    source.className = "reference-ink-source";
+    source.textContent = original;
+    const words = document.createElement("span");
+    words.className = "reference-ink-words";
+    words.setAttribute("aria-hidden", "true");
+    const steps = [];
+    let total = 0;
+    for (const word of original.split(/\s+/)) {
+      const art = svg("svg", { focusable: "false" });
+      let x = 1;
+      for (const char of word) {
+        const { strokes, advance } = letter(char);
+        const group = svg("g", { transform: `translate(${x + 2.5} 0) skewX(-9)` });
+        for (const { id, d, length } of strokes) {
+          const path = svg("path", { d, fill: "none", stroke: "currentColor",
+            "stroke-width": 3.1, "stroke-linecap": "round", "stroke-linejoin": "round",
+            "clip-path": `url(#${id})`, pathLength: 1 });
+          group.append(path);
+          steps.push({ path, from: total, to: total + length });
+          total += length + 1.35;
+        }
+        art.append(group);
+        x += advance;
+      }
+      const width = x + 3;
+      art.setAttribute("viewBox", `0 0 ${width} 22`);
+      art.style.width = `${width * 1.32 / 22}em`;
+      words.append(art);
+      total += 5; // a slight lift between words
+    }
+    target.classList.add("reference-ink");
+    target.replaceChildren(source, words);
+    return { target, steps, total };
+  }
+
+  let entries;
+  const originals = new Map(targets.map(target => [target, target.textContent]));
+  try {
+    entries = targets.map(prepare).filter(Boolean);
+  } catch {
+    // Don't hide words if SVG measurement isn't available.
+    sheet.remove();
+    for (const [target, original] of originals) {
+      target.classList.remove("reference-ink");
+      target.textContent = original;
+    }
+    return;
+  }
+  if (!entries.length) return;
+
+  let current = 0, active, animationFrame, skipped = false;
+  const visible = new Set();
+  const enabled = () => !skipped && !preference.matches && toggle?.getAttribute("aria-pressed") !== "true";
+
+  function show(step) {
+    step.path.removeAttribute("visibility");
+    step.path.removeAttribute("stroke-dasharray");
+    step.path.removeAttribute("stroke-dashoffset");
+  }
+
+  function finish() {
+    if (!active) return;
+    cancelAnimationFrame(animationFrame);
+    active.steps.forEach(show);
+    active.target.classList.remove("is-writing");
+    active = null;
+  }
+
+  function runNext() {
+    if (!enabled() || active || current === entries.length) return;
+    // Keep document order even when several cards enter the viewport together.
+    if (!entries.slice(current).some(({ target }) => visible.has(target))) return;
+    const entry = entries[current++];
+    active = entry;
+    entry.target.classList.add("is-writing");
+    const start = performance.now();
+    const duration = Math.min(2900, 980 + entry.total * 1.05);
+    let at = 0;
+
+    function tick(now) {
+      const position = ((now - start) / duration) * entry.total;
+      while (at < entry.steps.length && position >= entry.steps[at].to) show(entry.steps[at++]);
+      if (at === entry.steps.length || !enabled()) {
+        finish();
+        runNext();
+        return;
+      }
+      const { path, from, to } = entry.steps[at];
+      if (position > from) {
+        path.removeAttribute("visibility");
+        path.setAttribute("stroke-dashoffset", String(1 - (position - from) / (to - from)));
+      }
+      animationFrame = requestAnimationFrame(tick);
+    }
+    animationFrame = requestAnimationFrame(tick);
+  }
+
+  const observer = new IntersectionObserver(records => {
+    for (const record of records) {
+      if (record.isIntersecting) visible.add(record.target);
+      else visible.delete(record.target);
+    }
+    runNext();
+  }, { threshold: .12 });
+
+  function showAll() {
+    finish();
+    current = entries.length;
+    entries.forEach(({ steps }) => steps.forEach(show));
+    observer.disconnect();
+  }
+  if (toggle?.matches("[data-ink-toggle]")) {
+    toggle.hidden = false;
+    toggle.addEventListener("click", () => {
+      if (skipped) return;
+      skipped = true;
+      showAll();
+      toggle.setAttribute("aria-disabled", "true");
+      toggle.textContent = "Quote animation skipped";
+    });
+  }
+  if (toggle) {
+    new MutationObserver(() => { if (!enabled()) showAll(); })
+      .observe(toggle, { attributeFilter: ["aria-pressed"] });
+  }
+  preference.addEventListener("change", () => { if (preference.matches) showAll(); });
+  if (enabled()) {
+    entries.forEach(({ target, steps }) => {
+      steps.forEach(({ path }) => {
+        path.setAttribute("visibility", "hidden");
+        path.setAttribute("stroke-dasharray", "1 2");
+        path.setAttribute("stroke-dashoffset", "1");
+      });
+      observer.observe(target);
+    });
+  }
+})();
