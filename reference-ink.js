@@ -147,10 +147,21 @@
   }
   if (!entries.length) return;
 
-  let current = 0, at = 0, completed = 0, animationFrame, skipped = false;
-  const total = entries.reduce((sum, entry) => sum + entry.total, 0);
-  // One clock for the whole section, with a frame of margin under four seconds.
+  let animationFrame, skipped = false;
   const duration = entries.length === 1 ? 1450 : 3950;
+  // Each following quote starts halfway through the previous one's duration.
+  // Weight writing time by ink length, while keeping a shared four-second budget.
+  const startFraction = .5;
+  const slotWeight = entries.reduce((sum, entry, i) =>
+    sum + entry.total * (i === entries.length - 1 ? 1 : startFraction), 0);
+  let offset = 0;
+  const schedule = entries.map(entry => {
+    const length = duration * entry.total / slotWeight;
+    const slot = { ...entry, offset, length, at: 0 };
+    offset += length * startFraction;
+    return slot;
+  });
+  const easeOut = progress => 1 - (1 - progress) ** 2;
   const enabled = () => !skipped && !preference.matches && toggle?.getAttribute("aria-pressed") !== "true";
 
   function show(step) {
@@ -179,24 +190,25 @@
       if (!enabled()) return showAll();
       const elapsed = Math.max(0, now - start);
       if (elapsed >= duration) return showAll();
-      const position = elapsed / duration * total;
 
-      while (current < entries.length - 1 && position >= completed + entries[current].total) {
-        const previous = entries[current++];
-        previous.steps.slice(at).forEach(show);
-        previous.target.classList.remove("is-writing");
-        completed += previous.total;
-        at = 0;
-        entries[current].target.classList.add("is-writing");
-      }
-      const { steps } = entries[current];
-      const local = position - completed;
-      while (at < steps.length && local >= steps[at].to) show(steps[at++]);
-      if (at < steps.length) {
-        const { path, from, to } = steps[at];
-        if (local > from) {
+      for (const slot of schedule) {
+        const { target, steps, offset, length, total } = slot;
+        if (elapsed < offset) break;
+        if (slot.at === steps.length) continue;
+        const progress = (elapsed - offset) / length;
+        if (progress >= 1) {
+          while (slot.at < steps.length) show(steps[slot.at++]);
+          target.classList.remove("is-writing");
+          continue;
+        }
+        target.classList.add("is-writing");
+        const position = easeOut(progress) * total;
+        // The small gap after the last stroke still counts toward the slot length.
+        while (slot.at < steps.length - 1 && position >= steps[slot.at].to) show(steps[slot.at++]);
+        const { path, from, to } = steps[slot.at];
+        if (position > from) {
           path.removeAttribute("visibility");
-          path.setAttribute("stroke-dashoffset", String(1 - (local - from) / (to - from)));
+          path.setAttribute("stroke-dashoffset", String(Math.max(0, 1 - (position - from) / (to - from))));
         }
       }
       animationFrame = requestAnimationFrame(tick);
