@@ -16,8 +16,7 @@
     overlay.className = "terminal-reveal";
     overlay.setAttribute("aria-hidden", "true");
     const cursor = overlay.querySelector(".terminal-caret");
-    if (!cursor) return;
-    cursor.remove();
+    cursor?.remove();
 
     const walker = document.createTreeWalker(overlay, NodeFilter.SHOW_TEXT);
     const runs = [];
@@ -35,14 +34,14 @@
       last = count;
       let rest = count;
       let anchor = runs[0].node;
-      cursor.remove();
+      cursor?.remove();
       for (const { node, letters } of runs) {
         const take = Math.min(rest, letters.length);
         node.data = letters.slice(0, take).join("");
         if (take) anchor = node;
         rest -= take;
       }
-      anchor.after(cursor);
+      if (cursor) anchor.after(cursor);
     }
 
     function finish() {

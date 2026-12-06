@@ -169,6 +169,13 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 .site-footer a:last-child { justify-self:end; text-underline-offset:.2em; }
 .sub-hero { padding:82px 0 58px; }
 .sub-hero p { color:var(--muted); font-size:23px; margin-top:7px; }
+.page-washes {
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 85%,transparent);
+}
 .sub-wash.one { top:-144px; right:-30%; width:108%; height:auto; }
 .sub-wash.two { bottom:-62px; left:-34%; width:108%; height:auto; transform:rotate(-139.78deg); }
 .reference-list { margin-top:10px; }
@@ -206,9 +213,13 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   }
   .home .hero-wash { display:none; }
   /* Keep the same centred content grid while allowing the background art to bleed. */
-  .home main.frame {
+  :is(.home,.projects,.refs) main.frame {
     max-width:none;
     padding-inline:calc((100% - 1440px) / 2 + var(--gutter));
+  }
+  .page-washes {
+    mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent), linear-gradient(to bottom,transparent,#000 6%,#000 85%,transparent);
+    mask-composite:intersect;
   }
   .home .reference-wash,
   .home .selected-wash {
@@ -303,7 +314,7 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 .text-motion-toggle:focus-visible { outline:2px solid #78c5ff; outline-offset:3px; }
 @media (max-width:700px) { .hero-actions { margin-top:24px; } }
 @media (prefers-reduced-motion:no-preference) {
-  .text-motion-running .terminal-copy:not(.is-typing) > .terminal-source .terminal-caret::after {
+  .text-motion-running .intro:not(.is-typing) > .terminal-source .terminal-caret::after {
     animation:terminal-blink 1.1s step-end infinite;
   }
 }
