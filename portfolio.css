@@ -193,6 +193,20 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 .gallery p { font-size:18px; color:var(--muted); margin:14px 0; }
 .gallery small { display:inline-block; padding:5px 12px; color:var(--accent); border:1px solid #444c41; border-radius:20px; font-size:13px; }
 .projects .site-footer { margin-top:60px; }
+/* The artwork can bleed past the content grid without stretching the portrait. */
+@media (min-width:1441px) {
+  .home::before {
+    content:"";
+    position:absolute;
+    inset:95px 0 auto;
+    height:830px;
+    pointer-events:none;
+    background:url("assets/home-99b70.svg") center top / 100% 100% no-repeat;
+    mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent);
+  }
+  .home .hero-wash { display:none; }
+}
+
 @media (max-width:1000px) {
   .hero { min-height:unset; padding-bottom:82px; }
   .portrait { right:calc(-.48 * var(--gutter)); }
