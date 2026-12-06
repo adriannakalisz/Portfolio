@@ -96,7 +96,20 @@ main { position:relative; isolation:isolate; overflow:clip; }
 .site-header nav { display:flex; align-items:center; padding-left:clamp(22px,6.6vw,95px); gap:clamp(24px,5vw,72px); border-left:1px solid var(--line); min-height:44px; }
 .site-header nav a { color:var(--muted); font-size:13px; text-transform:uppercase; text-decoration:none; }
 .site-header nav a:hover,.site-header nav a[aria-current] { color:var(--text); }
-.button { display:inline-flex; min-height:52px; width:max-content; max-width:100%; align-items:center; justify-content:space-between; gap:39px; padding:0 18px; border:1.5px solid transparent; border-radius:30px; background:linear-gradient(#121415,#121415) padding-box,conic-gradient(from 25deg,#263142,#8199d9,#b6ceb9,#d49278,#1b2843,#c0aec5,#263142) border-box; text-decoration:none; text-transform:uppercase; font:500 14px/1.2 Inter,system-ui,sans-serif; transition:box-shadow 180ms; }
+/* Advance only the iridescent angle; the capsule and its fill stay still. */
+@property --iridescent-angle {
+  syntax:"<angle>";
+  inherits:true;
+  initial-value:25deg;
+}
+@keyframes iridescent-orbit {
+  from { --iridescent-angle:25deg; }
+  to { --iridescent-angle:385deg; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .button:not(.animated) { animation:iridescent-orbit 48s linear infinite; }
+}
+.button { display:inline-flex; min-height:52px; width:max-content; max-width:100%; align-items:center; justify-content:space-between; gap:39px; padding:0 18px; border:1.5px solid transparent; border-radius:30px; background-image:linear-gradient(#121415,#121415),conic-gradient(from var(--iridescent-angle,25deg),#263142,#8199d9,#b6ceb9,#d49278,#1b2843,#c0aec5,#263142); background-origin:padding-box,border-box; background-clip:padding-box,border-box; text-decoration:none; text-transform:uppercase; font:500 14px/1.2 Inter,system-ui,sans-serif; transition:box-shadow 180ms; }
 .button:hover { box-shadow:0 0 15px #5474aa73; }
 .button:active { transition-duration:80ms; box-shadow:inset 0 0 10px #050607; }
 .button > img { display:block; width:24px; height:auto; flex:none; }
