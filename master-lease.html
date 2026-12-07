@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Lease | Adrianna Kalisz</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <style>
+  @font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-300-latin-ext.woff2') format('woff2');font-style:normal;font-weight:300;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-300-latin.woff2') format('woff2');font-style:normal;font-weight:300;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-400-latin-ext.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-400-latin.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-700-latin-ext.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-700-latin.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-900-latin-ext.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-900-latin.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+
+  
+.case-page{margin:0;background:var(--case-base);color:var(--case-ink);color-scheme:var(--case-scheme);--case-gutter:clamp(20px,4.2vw,80px)}
+.case-page .site-header.frame{width:auto;margin-inline:var(--case-gutter);padding-inline:0;max-width:none;position:relative;z-index:2;grid-template-columns:minmax(90px,9vw) 1fr auto}
+.case-page .site-header a{color:inherit}
+.case-page .projects-logo{justify-self:start;padding:8px;display:inline-flex;align-items:center;justify-content:center}
+.case-page .projects-logo img{display:block;width:32px;height:34px}
+.case-page .site-header nav{border-color:color-mix(in srgb,var(--case-ink) 24%,transparent)}
+.case-page .site-header::after{left:0;right:0;border-color:color-mix(in srgb,var(--case-ink) 20%,transparent)}
+.case-page .button{color:#f0f1ea}
+.case-light .site-header .projects-logo img,.case-light .button > img{filter:brightness(0) saturate(100%) invert(19%) sepia(43%) saturate(978%) hue-rotate(160deg) brightness(94%) contrast(95%)}
+.case-light .site-header nav a:is(:hover,[aria-current]){color:#134565}
+.case-light .site-header .button{background-image:linear-gradient(#dee5ef,#dee5ef),conic-gradient(from var(--iridescent-angle,25deg),#263142,#8199d9,#b6ceb9,#d49278,#1b2843,#c0aec5,#263142);color:#134565}
+.case-page .case-main{width:100%;overflow:clip;isolation:isolate;font-family:Lato,Inter,system-ui,sans-serif}
+.case-board{width:100%;margin-inline:auto;max-width:var(--case-max);container-type:inline-size}
+.case-section{position:relative;height:calc(var(--height) * 100cqw / var(--design-width));}
+.case-section .place{position:absolute;left:calc(var(--left) * 100cqw / var(--design-width));top:calc(var(--top) * 100cqw / var(--design-width));width:calc(var(--width) * 100cqw / var(--design-width));z-index:var(--layer,auto)}
+.case-copy{font-family:Lato,Inter,system-ui,sans-serif;text-transform:none;font-size:max(var(--minsize,13px),calc(var(--size) * 100cqw / var(--design-width)));line-height:var(--leading,1.5);font-weight:var(--weight,400);color:var(--ink);white-space:pre-line}
+.case-copy.head{--minsize:24px}
+.case-copy.uppercase{text-transform:uppercase}
+.case-section.hero .case-copy.hero-title{--minsize:34px;margin-top:0;white-space:nowrap;}
+.case-art{margin:0}
+.case-art img{display:block;width:100%;height:auto}
+.case-shape{height:calc(var(--shape-height) * 100cqw / var(--design-width));border-radius:var(--radius,0);background:var(--fill);pointer-events:none}
+.case-hidden{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%);}
+.case-badges{display:flex;align-items:center;justify-content:space-between;gap:8px;width:max-content;padding:calc(16 * 100cqw / var(--design-width));border-radius:calc(16 * 100cqw / var(--design-width));font-size:calc(20 * 100cqw / var(--design-width));font-weight:500;line-height:1.5;white-space:nowrap;background:rgba(220,227,236,.4)}
+.case-badges strong{font-size:1.2em;margin-right:.27em;font-weight:900}
+.case-light .case-badges{background:#dce3ec;color:#134565}
+.case-light .case-badges strong{color:#007cef}
+.case-process{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:calc(32 * 100cqw / var(--design-width))}
+.case-process li{position:relative;display:flex;flex-direction:column;justify-content:center;gap:calc(15 * 100cqw / var(--design-width));min-height:calc(304 * 100cqw / var(--design-width));padding:calc(24 * 100cqw / var(--design-width));background:#fff;border:1px solid #e8e8e8;border-radius:calc(16 * 100cqw / var(--design-width));box-shadow:0 -4px 0 #00000008}
+.case-process li:not(:last-child)::after{position:absolute;right:calc(-22 * 100cqw / var(--design-width));top:48%;color:#70aee8;font-size:calc(20 * 100cqw / var(--design-width));content:'›'}
+.case-process .number{font-size:max(22px,calc(48 * 100cqw / var(--design-width)));line-height:1;font-weight:900;color:#b6d5f2}
+.case-process .number::after{content:'';display:block;width:1em;height:2px;background:#4ea0ec;margin-top:.16em}
+.case-process h3{font-size:max(15px,calc(32 * 100cqw / var(--design-width)));font-weight:900;color:#134565}
+.case-process p{font-size:max(12px,calc(16 * 100cqw / var(--design-width)));line-height:1.5;color:#111;font-weight:300;letter-spacing:.02em}
+.case-role-card{display:grid;grid-template-columns:1fr 1.55fr 2.4fr;align-items:center;gap:calc(62 * 100cqw / var(--design-width));padding:calc(24 * 100cqw / var(--design-width));background:#134565;border-radius:calc(16 * 100cqw / var(--design-width));color:white;font-size:max(11px,calc(14 * 100cqw / var(--design-width)));line-height:1.5;}
+.case-role-card > div:first-child{display:grid;gap:.45em;font-weight:900}
+.case-role-card .eyebrow{font-size:.86em;color:#dce3ec}
+.case-role-card .eyebrow::before{content:'';display:inline-block;width:2em;margin-right:.5em;vertical-align:middle;border-top:2px solid #4ea0ec}
+.case-role-card strong{font-size:1.43em}
+.case-role-card p{font-weight:300}
+.case-role-card ul{border-inline-start:1px solid #ffffff33;padding-inline-start:1em;list-style:none;display:grid;gap:.65em 1em;grid-template-columns:1fr 1fr}
+.case-role-card li::before{content:'✓';margin-inline-end:.47em;display:inline-grid;place-items:center;width:1.15em;height:1.15em;border-radius:50%;background:#4897df;font-size:.86em}
+.case-section.gallery-piece{isolation:isolate}
+.case-lease-colors{position:relative;width:100%;height:100%}
+.case-lease-colors > .place{left:calc(var(--left) * 100cqw / var(--design-width));top:calc(var(--top) * 100cqw / var(--design-width))}
+.case-lease-colors .chip{height:calc(var(--shape-height) * 100cqw / var(--design-width));border-radius:calc(8 * 100cqw / var(--design-width));background:var(--fill)}
+.case-lease-colors .color-text{white-space:nowrap}
+.case-process-art .process-connector{background:#fff6;height:1px;}
+@media (max-width:900px){
+ .case-page .site-header.frame{grid-template-columns:1fr auto}
+ .case-section:not(.gallery-piece){height:auto;display:flex;flex-direction:column;gap:1rem;padding:clamp(24px,6vw,52px) var(--case-gutter)}
+ .case-section:not(.gallery-piece)>.place{position:static;left:auto;top:auto;width:auto;z-index:auto;order:var(--mobile-order,0)}
+ .case-section:not(.gallery-piece)>.case-shape{display:none}
+ .case-copy{font-family:Lato,Inter,system-ui,sans-serif;text-transform:none;font-size:16px;line-height:1.5;max-width:66ch}
+ .case-copy.head{font-size:clamp(24px,5vw,36px);line-height:1.15}
+ .case-copy.hero-title{font-size:clamp(36px,8vw,56px);line-height:1}
+ .case-copy.typography-sample{font-size:clamp(20px,5vw,39px);line-height:1.2}
+ .case-copy.large-glyph{font-size:clamp(90px,18vw,180px);line-height:1}
+ .case-art{max-width:min(100%,var(--mobile-cap,auto))}
+ .case-section:not(.gallery-piece)>.case-art.ambient{display:none}
+ .case-section.hero{position:relative;isolation:isolate}
+ .case-section.hero>.case-art.hero-background{position:absolute;z-index:-1;inset:0;width:100%;height:100%;max-width:none}
+ .case-section.hero>.case-art.hero-background img{width:100%;height:100%;object-fit:cover;opacity:.3}
+ .case-section:not(.gallery-piece)>.case-badges{width:max-content;max-width:100%;gap:16px;font-size:16px;padding:8px 11px;border-radius:10px}
+ .case-process{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px}
+ .case-process li{min-height:0;padding:16px;gap:8px;border-radius:12px}
+ .case-process li:not(:last-child)::after{content:none}
+ .case-process .number{font-size:28px}
+ .case-process h3{font-size:19px}
+ .case-process p{font-size:15px}
+ .case-role-card{gap:16px;padding:16px;border-radius:12px;grid-template-columns:1fr;font-size:15px}
+ .case-role-card ul{border:0;padding:0;}
+ .case-process-art{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center}
+ .case-process-art>.case-copy{grid-column:1/-1}
+ .case-process-art .case-art{width:100%!important}
+ .case-gallery-mobile{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ .case-gallery-mobile>.case-copy{grid-column:1/-1}
+ .case-gallery-mobile>.case-art{width:100%!important}
+ .case-lease-colors{height:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:14px}
+ .case-lease-colors > .place{position:static;width:auto}
+ .case-lease-colors .chip{height:2.5rem;margin-bottom:-.6rem;border-radius:.35rem}
+ .case-lease-colors .color-text{white-space:normal}
+ .case-lease-colors .color-heading{grid-column:1/-1}
+ .case-lease-colors .color-pair{display:flex;flex-direction:column;gap:12px}
+ .case-lease-colors .color-pair .place{position:static;width:100%}
+ .case-lease-colors .color-pair .case-copy{font-family:Lato,Inter,system-ui,sans-serif;text-transform:none;font-size:16px;}
+ .case-section .case-copy.mobile-hidden{display:none}
+ .case-lease-controls{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ .case-lease-controls>.case-copy{grid-column:1/-1}
+}
+@media (max-width:460px){.case-page .projects-logo{padding:0}.case-page .projects-logo img{width:27px;height:28px}.case-gallery-mobile{gap:12px!important}.case-role-card ul{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+
+  
+.case-light .case-section.hero>.case-art:first-of-type img{mix-blend-mode:multiply}
+.case-light .case-lease-colors .color-text{font-size:max(var(--minsize,13px),calc(var(--size) * 100cqw / var(--design-width)))}
+@media (max-width:900px){
+ .case-light .hero .case-art{margin-inline:auto}
+ .case-light .case-lease-colors .case-art{max-width:100%}
+ .case-light .case-lease-colors .color-text{font-size:16px}
+}
+
+  </style>
+</head>
+<body class="case-page case-light" style="--case-base:#eceff3;--case-ink:#134565;--case-scheme:light;--design-width:1920;--case-max:1920px;">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header frame">
+    <a class="projects-logo" href="index.html" aria-label="Adrianna Kalisz, home"><img src="assets/all-projects/7bab2.svg" width="32" height="34" alt=""></a>
+    <nav aria-label="Main navigation"><a href="projects.html" aria-current="true">Projects</a><a href="references.html">References</a></nav>
+    <a class="button" href="mailto:adriannakaaa@gmail.com">Let’s talk<img src="assets/projects-068a2.svg" alt=""></a>
+  </header>
+  <main id="content" class="case-main"><div class="case-board">
+  <section class="case-section hero" style="--height:1329.000" >
+<h1 class="case-hidden">Master Lease</h1>
+<figure class="place case-art " style="--left:0.0000;--top:-101.0000;--width:511.6000;--layer:1;--mobile-order:5;"><img src="assets/case-master-lease/75-138155.webp" width="512" height="510" alt="" fetchpriority="high" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:-101.0000;--width:1404.5000;--layer:2;--mobile-order:4;"><img src="assets/case-master-lease/75-138076.webp" width="1405" height="2013" alt="Master Lease mobile app shown on multiple phones" fetchpriority="high" decoding="async"></figure>
+<figure class="place case-art " style="--left:1048.0000;--top:523.8000;--width:590.0000;--layer:3;--mobile-order:0;--mobile-cap:360px;"><img src="assets/case-master-lease/75-138154.webp" width="590" height="310" alt="Masterlease" fetchpriority="high" decoding="async"></figure>
+<p class="place case-copy  " style="--left:1118.0000;--top:780.8000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:300;--ink:#000000;">A mobile application project for drivers to help manage available cars. Make service appointments, tire changes, etc.</p>
+<p class="place case-badges" style="--left:1117.0000;--top:912.8000;--width:309.0000;--layer:5;--mobile-order:2;"><span><strong>100+</strong> screens</span><span><strong>800+</strong> hours</span></p>
+<figure class="place case-art " style="--left:1118.0000;--top:1012.8000;--width:48.9000;--layer:5;--mobile-order:3;--mobile-cap:38px;"><img src="assets/case-master-lease/75-138153.webp" width="49" height="48" alt="Figma" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:980.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:1096.4000;--top:772.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1090.1000;--top:893.6000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:106.0000;--top:596.3000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:-2.0000;--top:534.3000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:-326.0000;--top:561.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:80.0000;--top:684.3000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:183.0000;--top:791.3000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:35.0000;--top:865.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1638.0000;--top:48.3000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1741.0000;--top:155.3000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1593.0000;--top:229.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:78.0000;--top:23.3000;--width:577.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#134565;">From discovery to delivery.</h2>
+<p class="place case-copy  " style="--left:78.0000;--top:100.3000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:300;--ink:#000000;">A thoughtful, end-to-end approach to designing a clearer mobile leasing experience.</p>
+<ol class="place case-process" style="--left:78.0000;--top:266.3000;--width:1745.0000;--layer:5;--mobile-order:2;"><li><span class="number">01</span><h3>Discover</h3><p>Clarify product goals, core tasks and user priorities.</p></li><li><span class="number">02</span><h3>Structure</h3><p>Organize navigation and map the key user journeys.</p></li><li><span class="number">03</span><h3>Explore</h3><p>Shape flows, wireframes and interaction patterns.</p></li><li><span class="number">04</span><h3>Design</h3><p>Create polished mobile screens and UI components.</p></li><li><span class="number">05</span><h3>Refine</h3><p>Review prototypes, refine states and support handoff.</p></li></ol>
+<aside class="place case-role-card" style="--left:78.0000;--top:641.3000;--width:1389.0000;--layer:5;--mobile-order:3;"><div><span class="eyebrow">MY ROLE</span><strong>UX/UI Designer</strong><span>End-to-end product design</span></div><p>In this project I was responsible for very effective and advance design. I used informations what could be super usefull for users whom are using this app. I was responsible also for contact with cielnt and devs. I was deciding about incoming features.</p><ul><li>Information architecture &amp; flows</li><li>Prototypes &amp; interaction states</li><li>Wireframes &amp; interface design</li><li>Design system &amp; delivery support</li></ul></aside></section>
+<section class="case-section " style="--height:1000.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:1021.0000;--top:716.3000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1124.0000;--top:823.3000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:976.0000;--top:897.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:973.8000;--top:-15.5000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:843.0000;--top:180.6000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:149.0000;--top:643.3000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:252.0000;--top:750.3000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:167.0000;--top:824.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1710.0000;--top:80.3000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1813.0000;--top:187.3000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1665.0000;--top:261.3000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:87.0000;--top:55.3000;--width:512.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#134565;">Masterlease in numbers</h2>
+<p class="place case-copy  " style="--left:87.0000;--top:124.3000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:300;--ink:#000000;">A mobility business operating at natinal scale - and the context behund the digital experience</p>
+<figure class="place case-art " style="--left:0.0000;--top:278.3000;--width:969.0000;--layer:3;--mobile-order:2;"><img src="assets/case-master-lease/75-135667.webp" width="969" height="578" alt="Masterlease key business figures" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:980.0000;--top:274.3000;--width:515.0000;--layer:3;--mobile-order:3;"><img src="assets/case-master-lease/75-135668.webp" width="515" height="545" alt="Active fleet: 46,816 vehicles under management" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1380.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:54.0000;--top:848.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:735.0000;--top:81.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:848.0000;--top:155.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:935.0000;--top:142.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1461.0000;--top:1113.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:619.0000;--top:1139.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:1322.0000;--top:242.0000;--width:181.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#134565;">My Role</h2>
+<p class="place case-copy  " style="--left:1322.0000;--top:311.0000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:300;--ink:#000000;">In this project I was responsible for very effective and advance design. I used informations what could be super usefull for users whom are using this app. I was responsible also for contact with cielnt and devs. I was deciding about incoming features.</p>
+<figure class="place case-art " style="--left:0.0000;--top:122.0000;--width:650.0000;--layer:4;--mobile-order:3;--mobile-cap:410px;"><img src="assets/case-master-lease/75-134240.webp" width="650" height="1166" alt="Detailed vehicle dashboard in the Master Lease mobile app" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:357.0000;--top:419.0000;--width:1294.1000;--layer:3;--mobile-order:4;"><img src="assets/case-master-lease/75-134094.webp" width="1295" height="696" alt="Perspective vehicle dashboard mockup" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1444.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:99.0000;--top:712.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:202.0000;--top:819.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1893.0000;--top:924.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1785.0000;--top:1248.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:37.0000;--top:222.0000;--width:171.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#134565;">Designs</h2>
+<p class="place case-copy  " style="--left:37.0000;--top:291.0000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:300;--ink:#000000;">The designs are a combination of classic business design with a touch of avant-garde and ornamentation to provide users not only with functionality but also with an eye-pleasing product.</p>
+<figure class="place case-art " style="--left:510.0000;--top:84.0000;--width:1410.0000;--layer:4;--mobile-order:2;"><img src="assets/case-master-lease/75-133983.webp" width="1410" height="1291" alt="Master Lease product design mockups" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1206.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:1777.0000;--top:802.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:20.0000;--top:-69.9000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1984.0000;--top:772.4000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1876.0000;--top:710.4000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1552.0000;--top:990.4000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<figure class="place case-art " style="--left:41.7000;--top:-0.6000;--width:757.0000;--layer:4;--mobile-order:1;--mobile-cap:410px;"><img src="assets/case-master-lease/75-135834.webp" width="757" height="1166" alt="Master Lease vehicle dashboard and services" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:644.7000;--top:393.4000;--width:1275.3000;--layer:3;--mobile-order:2;"><img src="assets/case-master-lease/75-135688.webp" width="1276" height="696" alt="Master Lease mobile app perspective mockup" loading="lazy" decoding="async"></figure></section>
+<section class="case-section case-gallery-mobile" style="--height:5795.000" aria-label="Master Lease mobile app designs">
+<div class="place case-shape" aria-hidden="true" style="--left:1669.0000;--top:5674.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1814.0000;--top:1627.9000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1851.4000;--top:1802.7000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<figure class="place case-art " style="--left:77.6000;--top:723.6000;--width:405.8000;--layer:4;--mobile-order:0;"><img src="assets/case-master-lease/75-134717.webp" width="383" height="4096" alt="Master Lease app design flows, column 1" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:516.6000;--top:575.1000;--width:405.8000;--layer:4;--mobile-order:1;"><img src="assets/case-master-lease/75-134934.webp" width="358" height="4096" alt="Master Lease app design flows, column 2" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:955.6000;--top:143.6000;--width:405.8000;--layer:4;--mobile-order:2;"><img src="assets/case-master-lease/75-135204.webp" width="302" height="4096" alt="Master Lease app design flows, column 3" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1394.6000;--top:695.1000;--width:405.8000;--layer:4;--mobile-order:3;"><img src="assets/case-master-lease/75-135430.webp" width="378" height="4096" alt="Master Lease app design flows, column 4" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1287.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:1345.0000;--top:1118.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:732.0000;--top:160.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:819.0000;--top:147.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<figure class="place case-art " style="--left:34.0000;--top:244.0000;--width:1780.0000;--layer:4;--mobile-order:0;"><img src="assets/case-master-lease/75-134387.webp" width="3560" height="1624" alt="Master Lease interface designs and in-hand mobile app mockup" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1058.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:1317.0000;--top:104.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1420.0000;--top:211.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1272.0000;--top:285.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1685.9000;--top:728.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:90.0000;--top:116.0000;--width:320.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#134565;">Design System</h2>
+<p class="place case-copy  " style="--left:90.0000;--top:185.0000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:300;--ink:#000000;">For The whole app was prepared a advanced design system with responsive component with bunch of variants to keep visual consistency on every screen.</p>
+<figure class="place case-art " style="--left:1668.0000;--top:21.0000;--width:156.0000;--layer:4;--mobile-order:3;--mobile-cap:156px;"><img src="assets/case-master-lease/75-134670.webp" width="156" height="258" alt="Master Lease button variants" loading="lazy" decoding="async"></figure>
+<div class="place case-lease-colors" style="--left:0.0000;--top:0.0000;--width:1920.0000;--layer:5;--mobile-order:2;"><h3 class="place case-copy  color-text color-heading" style="--left:193.0000;--top:443.0000;--width:119.0000;--layer:5;--size:40;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Colors</h3><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:193.0000;--top:580.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#0d3a5b;"></div><p class="place case-copy  color-text" style="--left:371.0000;--top:599.0000;--width:96.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Primary</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:193.0000;--top:684.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#33627e;"></div><p class="place case-copy  color-text" style="--left:371.0000;--top:703.0000;--width:164.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Primary Light</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:193.0000;--top:788.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#9ab1bf;"></div><p class="place case-copy  color-text" style="--left:371.0000;--top:807.0000;--width:209.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Primary Contrast</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1390.0000;--top:580.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#0f766e;"></div><p class="place case-copy  color-text" style="--left:1568.0000;--top:599.0000;--width:163.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Success Dark</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1390.0000;--top:684.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#20ceb8;"></div><p class="place case-copy  color-text" style="--left:1568.0000;--top:703.0000;--width:97.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Success</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1390.0000;--top:788.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#f0fdfa;"></div><p class="place case-copy  color-text" style="--left:1568.0000;--top:807.0000;--width:165.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Success Light</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1865.0000;--top:580.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#be123c;"></div><p class="place case-copy  color-text" style="--left:2043.0000;--top:599.0000;--width:129.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Error Dark</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1865.0000;--top:684.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#f43f5e;"></div><p class="place case-copy  color-text" style="--left:2043.0000;--top:703.0000;--width:62.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Error</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1865.0000;--top:788.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#fb7185;"></div><p class="place case-copy  color-text" style="--left:2043.0000;--top:807.0000;--width:130.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Error Light</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:1865.0000;--top:892.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#fff1f2;"></div><p class="place case-copy  color-text" style="--left:2043.0000;--top:911.0000;--width:175.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Error Contrast</p></div><h3 class="place case-copy  color-text color-heading" style="--left:2368.0000;--top:388.0000;--width:158.0000;--layer:5;--size:40;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Neutrals</h3><h3 class="place case-copy  color-text color-heading" style="--left:2368.0000;--top:473.0000;--width:73.0000;--layer:5;--size:32;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Solid</h3><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2368.0000;--top:580.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#374151;"></div><p class="place case-copy  color-text" style="--left:2546.0000;--top:599.0000;--width:114.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Gray 900</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2368.0000;--top:684.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#9ca3af;"></div><p class="place case-copy  color-text" style="--left:2546.0000;--top:703.0000;--width:114.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Gray 500</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2368.0000;--top:788.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#f1f6fd;"></div><p class="place case-copy  color-text" style="--left:2546.0000;--top:807.0000;--width:114.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Gray 200</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2368.0000;--top:892.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#ffffff;"></div><p class="place case-copy  color-text" style="--left:2546.0000;--top:911.0000;--width:77.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">White</p></div><h3 class="place case-copy  color-text color-heading" style="--left:2989.0000;--top:388.0000;--width:110.0000;--layer:5;--size:40;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Other</h3><h3 class="place case-copy  color-text color-heading" style="--left:2989.0000;--top:473.0000;--width:73.0000;--layer:5;--size:32;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Solid</h3><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2993.0000;--top:580.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#1e40af;"></div><p class="place case-copy  color-text" style="--left:3171.0000;--top:599.0000;--width:116.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Info Dark</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2993.0000;--top:684.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#3b82f6;"></div><p class="place case-copy  color-text" style="--left:3171.0000;--top:703.0000;--width:49.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Info</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2993.0000;--top:788.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#93c5fd;"></div><p class="place case-copy  color-text" style="--left:3171.0000;--top:807.0000;--width:118.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Info Light</p></div><div class="color-pair"><div class="place chip" aria-hidden="true" style="--left:2993.0000;--top:892.0000;--width:160.0000;--layer:4;--shape-height:80;--fill:#dbeafe;"></div><p class="place case-copy  color-text" style="--left:3171.0000;--top:911.0000;--width:162.0000;--layer:5;--size:28;--leading:1.5000;--weight:500;--ink:#0d3a5b;">Info Contrast</p></div><figure class="place case-art " style="--left:774.0000;--top:684.0000;--width:388.0000;--layer:4;"><img src="assets/case-master-lease/75-134626.webp" width="388" height="80" alt="Gradient Primary Light" loading="lazy" decoding="async"></figure><figure class="place case-art " style="--left:774.0000;--top:788.0000;--width:456.0000;--layer:4;"><img src="assets/case-master-lease/75-134633.webp" width="456" height="80" alt="Gradient Primary" loading="lazy" decoding="async"></figure><figure class="place case-art " style="--left:774.0000;--top:580.0000;--width:454.0000;--layer:4;"><img src="assets/case-master-lease/75-134636.webp" width="454" height="80" alt="Gradient Primary Dark" loading="lazy" decoding="async"></figure></div></section>
+<section class="case-section case-lease-controls" style="--height:1195.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:839.0000;--top:57.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:942.0000;--top:164.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:794.0000;--top:238.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:399.0000;--top:812.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1371.0000;--top:477.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1210.0000;--top:710.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:148.1000;--top:294.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:185.5000;--top:468.8000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1749.1000;--top:93.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1632.8000;--top:163.9000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:139.0000;--top:59.0000;--width:350.0000;--layer:5;--mobile-order:0;--size:40;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Other Components</h2>
+<figure class="place case-art " style="--left:814.0000;--top:179.0000;--width:407.0000;--layer:4;--mobile-order:1;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134689.webp" width="407" height="120" alt="Master Lease Kafelki" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:814.0000;--top:249.0000;--width:407.0000;--layer:4;--mobile-order:2;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134690.webp" width="407" height="120" alt="Master Lease Kafelki" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:814.0000;--top:316.0000;--width:407.0000;--layer:4;--mobile-order:3;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134691.webp" width="407" height="120" alt="Master Lease Kafelki" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:814.0000;--top:380.0000;--width:407.0000;--layer:4;--mobile-order:4;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134692.webp" width="407" height="120" alt="Master Lease Kafelki" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1488.0000;--top:175.0000;--width:156.0000;--layer:4;--mobile-order:5;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134665.webp" width="156" height="258" alt="Master Lease Group 33529" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1308.0000;--top:175.0000;--width:156.0000;--layer:4;--mobile-order:6;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134675.webp" width="156" height="258" alt="Master Lease Group 33531" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:421.0000;--top:397.0000;--width:375.0000;--layer:4;--mobile-order:7;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134694.webp" width="375" height="70" alt="Master Lease Property 1=Default" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:421.0000;--top:483.0000;--width:375.0000;--layer:4;--mobile-order:8;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134695.webp" width="375" height="70" alt="Master Lease Header" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:419.0000;--top:606.0000;--width:375.0000;--layer:4;--mobile-order:9;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134693.webp" width="375" height="94" alt="Master Lease Top" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:890.0000;--top:524.0000;--width:1030.0000;--layer:4;--mobile-order:10;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134680.webp" width="1030" height="186" alt="Master Lease Group 33532" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:750.0000;--top:762.0000;--width:351.0000;--layer:4;--mobile-order:11;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134687.webp" width="351" height="82" alt="Master Lease Toast v3" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1117.0000;--top:762.0000;--width:351.0000;--layer:4;--mobile-order:12;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134688.webp" width="351" height="82" alt="Master Lease Toast v3" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:501.0000;--top:890.0000;--width:407.0000;--layer:4;--mobile-order:13;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134697.webp" width="407" height="104" alt="Master Lease Tabs" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:502.0000;--top:951.0000;--width:407.0000;--layer:4;--mobile-order:14;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134696.webp" width="407" height="104" alt="Master Lease Tabs" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1022.0000;--top:906.5000;--width:343.0000;--layer:4;--mobile-order:15;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134699.webp" width="343" height="59" alt="Master Lease Input" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1419.0000;--top:905.0000;--width:343.0000;--layer:4;--mobile-order:16;--mobile-cap:520px;"><img src="assets/case-master-lease/75-134698.webp" width="343" height="62" alt="Master Lease Input" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1245.000" >
+<div class="place case-shape" aria-hidden="true" style="--left:190.0000;--top:170.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:293.0000;--top:277.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:145.0000;--top:351.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1502.0000;--top:377.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:765.0000;--top:1114.0000;--width:74.0000;--layer:0;--shape-height:74;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:657.0000;--top:1052.0000;--width:40.0000;--layer:0;--shape-height:40;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:333.0000;--top:1079.0000;--width:26.0000;--layer:0;--shape-height:26;--radius:50%;--fill:#007cef;opacity:0.23000000417232513"></div>
+<h2 class="place case-copy head " style="--left:800.0000;--top:199.0000;--width:216.0000;--layer:5;--mobile-order:0;--size:40;--leading:1.5000;--weight:900;--ink:#0d3a5b;">Typography</h2>
+<p class="place case-copy  typography-sample" style="--left:800.0000;--top:332.0000;--width:76.0000;--layer:5;--mobile-order:1;--size:40;--leading:1.5000;--weight:300;--ink:#0d3a5b;">Lato</p>
+<p class="place case-copy  large-glyph" style="--left:190.0000;--top:327.0000;--width:527.0000;--layer:5;--mobile-order:2;--size:400;--leading:1.5000;--weight:900;--ink:#007cef;">Ab</p>
+<p class="place case-copy  typography-sample" style="--left:800.0000;--top:622.0000;--width:739.0000;--layer:5;--mobile-order:3;--size:40;--leading:1.5000;--weight:900;--ink:#007cef;">a b c d e f g h i j k l m n o</p>
+<p class="place case-copy  typography-sample" style="--left:800.0000;--top:682.0000;--width:548.0000;--layer:5;--mobile-order:4;--size:40;--leading:1.5000;--weight:900;--ink:#007cef;">p q r s t u v w x y z</p>
+<p class="place case-copy  typography-sample uppercase" style="--left:800.0000;--top:807.0000;--width:828.0000;--layer:5;--mobile-order:5;--size:40;--leading:1.5000;--weight:900;--ink:#007cef;">a b c d e f g h i j k l m n o</p>
+<p class="place case-copy  typography-sample uppercase" style="--left:800.0000;--top:867.0000;--width:621.0000;--layer:5;--mobile-order:6;--size:40;--leading:1.5000;--weight:900;--ink:#007cef;">p q r s t u v w x y z</p></section>
+<section class="case-section " style="--height:1450.000" >
+<figure class="place case-art " style="--left:14.0000;--top:128.0000;--width:1905.0000;--layer:2;--mobile-order:0;"><img src="assets/case-master-lease/75-135586.webp" width="1905" height="1072" alt="Thank you for watching" loading="lazy" decoding="async"></figure></section>
+  </div></main>
+</body>
+</html>

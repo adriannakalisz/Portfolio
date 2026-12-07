@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formation App | Adrianna Kalisz</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <style>
+  @font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-300-latin-ext.woff2') format('woff2');font-style:normal;font-weight:300;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-300-latin.woff2') format('woff2');font-style:normal;font-weight:300;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-400-latin-ext.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-400-latin.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-700-latin-ext.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-700-latin.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-900-latin-ext.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lato;src:url('assets/case-formation/fonts/lato-900-latin.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2191-2193,U+2212;}
+
+  
+.case-page{margin:0;background:var(--case-base);color:var(--case-ink);color-scheme:var(--case-scheme);--case-gutter:clamp(20px,4.2vw,80px)}
+.case-page .site-header.frame{width:auto;margin-inline:var(--case-gutter);padding-inline:0;max-width:none;position:relative;z-index:2;grid-template-columns:minmax(90px,9vw) 1fr auto}
+.case-page .site-header a{color:inherit}
+.case-page .projects-logo{justify-self:start;padding:8px;display:inline-flex;align-items:center;justify-content:center}
+.case-page .projects-logo img{display:block;width:32px;height:34px}
+.case-page .site-header nav{border-color:color-mix(in srgb,var(--case-ink) 24%,transparent)}
+.case-page .site-header::after{left:0;right:0;border-color:color-mix(in srgb,var(--case-ink) 20%,transparent)}
+.case-page .button{color:#f0f1ea}
+.case-light .site-header .projects-logo img,.case-light .button > img{filter:brightness(0) saturate(100%) invert(19%) sepia(43%) saturate(978%) hue-rotate(160deg) brightness(94%) contrast(95%)}
+.case-light .site-header nav a:is(:hover,[aria-current]){color:#134565}
+.case-light .site-header .button{background-image:linear-gradient(#dee5ef,#dee5ef),conic-gradient(from var(--iridescent-angle,25deg),#263142,#8199d9,#b6ceb9,#d49278,#1b2843,#c0aec5,#263142);color:#134565}
+.case-page .case-main{width:100%;overflow:clip;isolation:isolate;font-family:Lato,Inter,system-ui,sans-serif}
+.case-board{width:100%;margin-inline:auto;max-width:var(--case-max);container-type:inline-size}
+.case-section{position:relative;height:calc(var(--height) * 100cqw / var(--design-width));}
+.case-section .place{position:absolute;left:calc(var(--left) * 100cqw / var(--design-width));top:calc(var(--top) * 100cqw / var(--design-width));width:calc(var(--width) * 100cqw / var(--design-width));z-index:var(--layer,auto)}
+.case-copy{font-family:Lato,Inter,system-ui,sans-serif;text-transform:none;font-size:max(var(--minsize,13px),calc(var(--size) * 100cqw / var(--design-width)));line-height:var(--leading,1.5);font-weight:var(--weight,400);color:var(--ink);white-space:pre-line}
+.case-copy.head{--minsize:24px}
+.case-copy.uppercase{text-transform:uppercase}
+.case-section.hero .case-copy.hero-title{--minsize:34px;margin-top:0;white-space:nowrap;}
+.case-art{margin:0}
+.case-art img{display:block;width:100%;height:auto}
+.case-shape{height:calc(var(--shape-height) * 100cqw / var(--design-width));border-radius:var(--radius,0);background:var(--fill);pointer-events:none}
+.case-hidden{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%);}
+.case-badges{display:flex;align-items:center;justify-content:space-between;gap:8px;width:max-content;padding:calc(16 * 100cqw / var(--design-width));border-radius:calc(16 * 100cqw / var(--design-width));font-size:calc(20 * 100cqw / var(--design-width));font-weight:500;line-height:1.5;white-space:nowrap;background:rgba(220,227,236,.4)}
+.case-badges strong{font-size:1.2em;margin-right:.27em;font-weight:900}
+.case-light .case-badges{background:#dce3ec;color:#134565}
+.case-light .case-badges strong{color:#007cef}
+.case-process{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:calc(32 * 100cqw / var(--design-width))}
+.case-process li{position:relative;display:flex;flex-direction:column;justify-content:center;gap:calc(15 * 100cqw / var(--design-width));min-height:calc(304 * 100cqw / var(--design-width));padding:calc(24 * 100cqw / var(--design-width));background:#fff;border:1px solid #e8e8e8;border-radius:calc(16 * 100cqw / var(--design-width));box-shadow:0 -4px 0 #00000008}
+.case-process li:not(:last-child)::after{position:absolute;right:calc(-22 * 100cqw / var(--design-width));top:48%;color:#70aee8;font-size:calc(20 * 100cqw / var(--design-width));content:'›'}
+.case-process .number{font-size:max(22px,calc(48 * 100cqw / var(--design-width)));line-height:1;font-weight:900;color:#b6d5f2}
+.case-process .number::after{content:'';display:block;width:1em;height:2px;background:#4ea0ec;margin-top:.16em}
+.case-process h3{font-size:max(15px,calc(32 * 100cqw / var(--design-width)));font-weight:900;color:#134565}
+.case-process p{font-size:max(12px,calc(16 * 100cqw / var(--design-width)));line-height:1.5;color:#111;font-weight:300;letter-spacing:.02em}
+.case-role-card{display:grid;grid-template-columns:1fr 1.55fr 2.4fr;align-items:center;gap:calc(62 * 100cqw / var(--design-width));padding:calc(24 * 100cqw / var(--design-width));background:#134565;border-radius:calc(16 * 100cqw / var(--design-width));color:white;font-size:max(11px,calc(14 * 100cqw / var(--design-width)));line-height:1.5;}
+.case-role-card > div:first-child{display:grid;gap:.45em;font-weight:900}
+.case-role-card .eyebrow{font-size:.86em;color:#dce3ec}
+.case-role-card .eyebrow::before{content:'';display:inline-block;width:2em;margin-right:.5em;vertical-align:middle;border-top:2px solid #4ea0ec}
+.case-role-card strong{font-size:1.43em}
+.case-role-card p{font-weight:300}
+.case-role-card ul{border-inline-start:1px solid #ffffff33;padding-inline-start:1em;list-style:none;display:grid;gap:.65em 1em;grid-template-columns:1fr 1fr}
+.case-role-card li::before{content:'✓';margin-inline-end:.47em;display:inline-grid;place-items:center;width:1.15em;height:1.15em;border-radius:50%;background:#4897df;font-size:.86em}
+.case-section.gallery-piece{isolation:isolate}
+.case-lease-colors{position:relative;width:100%;height:100%}
+.case-lease-colors > .place{left:calc(var(--left) * 100cqw / var(--design-width));top:calc(var(--top) * 100cqw / var(--design-width))}
+.case-lease-colors .chip{height:calc(var(--shape-height) * 100cqw / var(--design-width));border-radius:calc(8 * 100cqw / var(--design-width));background:var(--fill)}
+.case-lease-colors .color-text{white-space:nowrap}
+.case-process-art .process-connector{background:#fff6;height:1px;}
+@media (max-width:900px){
+ .case-page .site-header.frame{grid-template-columns:1fr auto}
+ .case-section:not(.gallery-piece){height:auto;display:flex;flex-direction:column;gap:1rem;padding:clamp(24px,6vw,52px) var(--case-gutter)}
+ .case-section:not(.gallery-piece)>.place{position:static;left:auto;top:auto;width:auto;z-index:auto;order:var(--mobile-order,0)}
+ .case-section:not(.gallery-piece)>.case-shape{display:none}
+ .case-copy{font-family:Lato,Inter,system-ui,sans-serif;text-transform:none;font-size:16px;line-height:1.5;max-width:66ch}
+ .case-copy.head{font-size:clamp(24px,5vw,36px);line-height:1.15}
+ .case-copy.hero-title{font-size:clamp(36px,8vw,56px);line-height:1}
+ .case-copy.typography-sample{font-size:clamp(20px,5vw,39px);line-height:1.2}
+ .case-copy.large-glyph{font-size:clamp(90px,18vw,180px);line-height:1}
+ .case-art{max-width:min(100%,var(--mobile-cap,auto))}
+ .case-section:not(.gallery-piece)>.case-art.ambient{display:none}
+ .case-section.hero{position:relative;isolation:isolate}
+ .case-section.hero>.case-art.hero-background{position:absolute;z-index:-1;inset:0;width:100%;height:100%;max-width:none}
+ .case-section.hero>.case-art.hero-background img{width:100%;height:100%;object-fit:cover;opacity:.3}
+ .case-section:not(.gallery-piece)>.case-badges{width:max-content;max-width:100%;gap:16px;font-size:16px;padding:8px 11px;border-radius:10px}
+ .case-process{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px}
+ .case-process li{min-height:0;padding:16px;gap:8px;border-radius:12px}
+ .case-process li:not(:last-child)::after{content:none}
+ .case-process .number{font-size:28px}
+ .case-process h3{font-size:19px}
+ .case-process p{font-size:15px}
+ .case-role-card{gap:16px;padding:16px;border-radius:12px;grid-template-columns:1fr;font-size:15px}
+ .case-role-card ul{border:0;padding:0;}
+ .case-process-art{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center}
+ .case-process-art>.case-copy{grid-column:1/-1}
+ .case-process-art .case-art{width:100%!important}
+ .case-gallery-mobile{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ .case-gallery-mobile>.case-copy{grid-column:1/-1}
+ .case-gallery-mobile>.case-art{width:100%!important}
+ .case-lease-colors{height:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:14px}
+ .case-lease-colors > .place{position:static;width:auto}
+ .case-lease-colors .chip{height:2.5rem;margin-bottom:-.6rem;border-radius:.35rem}
+ .case-lease-colors .color-text{white-space:normal}
+ .case-lease-colors .color-heading{grid-column:1/-1}
+ .case-lease-colors .color-pair{display:flex;flex-direction:column;gap:12px}
+ .case-lease-colors .color-pair .place{position:static;width:100%}
+ .case-lease-colors .color-pair .case-copy{font-family:Lato,Inter,system-ui,sans-serif;text-transform:none;font-size:16px;}
+ .case-section .case-copy.mobile-hidden{display:none}
+ .case-lease-controls{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ .case-lease-controls>.case-copy{grid-column:1/-1}
+}
+@media (max-width:460px){.case-page .projects-logo{padding:0}.case-page .projects-logo img{width:27px;height:28px}.case-gallery-mobile{gap:12px!important}.case-role-card ul{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+
+  
+.case-dark .designs-caption{isolation:auto;z-index:1}
+.case-dark .case-section.hero .hero-background{width:100cqw}
+@media (max-width:900px){
+ .case-dark .case-section.hero .hero-background{width:100%}
+ .case-dark .hero .case-art:not(.hero-background){align-self:flex-start}
+ .case-dark .hero .case-art[style*="--mobile-order:5"],.case-dark .hero .case-art[style*="--mobile-order:6"]{max-width:68vw;align-self:center}
+ .case-dark .case-process-art .place.case-copy{position:static}
+ .case-dark .gallery-piece{margin-top:-2rem}
+}
+
+  </style>
+</head>
+<body class="case-page case-dark" style="--case-base:#0f0911;--case-ink:#f0f1ea;--case-scheme:dark;--design-width:1866;--case-max:1866px;">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header frame">
+    <a class="projects-logo" href="index.html" aria-label="Adrianna Kalisz, home"><img src="assets/all-projects/7bab2.svg" width="32" height="34" alt=""></a>
+    <nav aria-label="Main navigation"><a href="projects.html" aria-current="true">Projects</a><a href="references.html">References</a></nav>
+    <a class="button" href="mailto:adriannakaaa@gmail.com">Let’s talk<img src="assets/projects-068a2.svg" alt=""></a>
+  </header>
+  <main id="content" class="case-main"><div class="case-board">
+  <section class="case-section hero" style="--height:1129.000" >
+<figure class="place case-art hero-background" style="--left:0.0000;--top:73.5000;--width:1866.0000;--layer:0;mix-blend-mode:lighten;"><img src="assets/case-formation/75-36920.webp" width="1866" height="918" alt="" fetchpriority="high" decoding="async"></figure>
+<figure class="place case-art " style="--left:1022.0000;--top:178.5000;--width:1068.0000;--layer:1;--mobile-order:6;"><img src="assets/case-formation/75-36924.webp" width="2240" height="2000" alt="Formation mobile app screen" fetchpriority="high" decoding="async"></figure>
+<figure class="place case-art " style="--left:735.2000;--top:256.4000;--width:854.0000;--layer:2;--mobile-order:5;"><img src="assets/case-formation/75-36925.webp" width="2240" height="2000" alt="Formation workplace task app screen" fetchpriority="high" decoding="async"></figure>
+<div class="place case-shape" aria-hidden="true" style="--left:0.0000;--top:104.5000;--width:1231.0000;--layer:3;--shape-height:967;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f091100 100.000%);opacity:1"></div>
+<figure class="place case-art " style="--left:87.0000;--top:192.5000;--width:230.0000;--layer:5;--mobile-order:0;--mobile-cap:120px;"><img src="assets/case-formation/75-36930.webp" width="230" height="282" alt="" fetchpriority="high" decoding="async"></figure>
+<h1 class="place case-copy head hero-title" style="--left:120.0000;--top:569.5000;--width:427.0000;--layer:5;--mobile-order:1;--size:64;--leading:0.6250;--weight:900;--ink:#ffffff;">Formation App</h1>
+<p class="place case-copy  " style="--left:125.0000;--top:656.5000;--width:479.0000;--layer:5;--mobile-order:2;--size:20;--leading:1.5000;--weight:300;--ink:#ffffff;">Track → Trace → Trigger for manufacturing &amp; logistics</p>
+<p class="place case-badges" style="--left:124.0000;--top:788.5000;--width:309.0000;--layer:5;--mobile-order:3;"><span><strong>100+</strong> screens</span><span><strong>100+</strong> hours</span></p>
+<figure class="place case-art " style="--left:125.0000;--top:888.5000;--width:48.9000;--layer:5;--mobile-order:4;--mobile-cap:38px;"><img src="assets/case-formation/75-36940.webp" width="49" height="48" alt="Figma" loading="lazy" decoding="async"></figure>
+<div class="place case-shape" aria-hidden="true" style="--left:909.0000;--top:936.5000;--width:82.0000;--layer:4;--shape-height:93;--radius:0;--fill:#0f0911;opacity:1"></div></section>
+<section class="case-section about" style="--height:770.000" >
+<h2 class="place case-copy head " style="--left:111.0000;--top:111.5000;--width:135.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">About</h2>
+<p class="place case-copy  " style="--left:116.0000;--top:198.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">Application that helps to manage workspaces like warehouses or offices. You can create events such as meetings or tasks. You can check where specific employees, machines or other things are. The application can be customized for specific facilities such as a hospital. 
+Whole app contain a houndred of screens</p>
+<h3 class="place case-copy  " style="--left:646.0000;--top:136.5000;--width:479.0000;--layer:5;--mobile-order:2;--size:20;--leading:1.5000;--weight:700;--ink:#ffffff;">My Role</h3>
+<p class="place case-copy  " style="--left:645.0000;--top:198.5000;--width:448.0000;--layer:5;--mobile-order:3;--size:20;--leading:1.5000;--weight:500;--ink:#ffffff;">I was responsible for starting design work on improving all functionalities of the application, its development and preparation and control of system design.</p></section>
+<section class="case-section case-process-art" style="--height:870.000" >
+<figure class="place case-art ambient" style="--left:138.8000;--top:-1517.4000;--width:1727.2000;--layer:0;"><img src="assets/case-formation/75-36921.webp" width="1728" height="2366" alt="" loading="lazy" decoding="async"></figure>
+<h2 class="place case-copy head " style="--left:102.0000;--top:55.5000;--width:171.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">Process</h2>
+<p class="place case-copy  " style="--left:107.0000;--top:142.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">Prior to the designs, there was an analysis phase, in which there were meetings directly with clients explaining the operation of a particular module and all related dependencies. Then a UML diagram was created, as well as user flows. 
+
+Based on this, the first wireframes were made, establishing the operation of the main functionalities, and at the very end the Hi-Fi Designs.</p>
+<div class="place case-shape" aria-hidden="true" style="--left:91.0000;--top:642.5000;--width:145.7000;--layer:3;--shape-height:145.7;--radius:0;--fill:#d9e5ee33;opacity:1;transform:rotate(45deg);transform-origin:top left"></div>
+<figure class="place case-art " style="--left:91.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36948.webp" width="206" height="261" alt="1 Analysis" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:389.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36955.webp" width="206" height="261" alt="2 Defining" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:687.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36959.webp" width="206" height="261" alt="3 Prototyping" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:985.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36963.webp" width="206" height="261" alt="4 Designs" loading="lazy" decoding="async"></figure>
+<span class="place case-shape process-connector" style="--left:297.0000;--top:641.5000;--width:92.0000;--layer:3;" aria-hidden="true"></span>
+<span class="place case-shape process-connector" style="--left:595.0000;--top:641.5000;--width:92.0000;--layer:3;" aria-hidden="true"></span>
+<span class="place case-shape process-connector" style="--left:893.0000;--top:641.5000;--width:92.0000;--layer:3;" aria-hidden="true"></span></section>
+<section class="case-section " style="--height:1610.000" >
+<figure class="place case-art " style="--left:595.0000;--top:18.5000;--width:1271.0000;--layer:2;--mobile-order:2;"><img src="assets/case-formation/75-36919.webp" width="1271" height="1536" alt="Formation case-study persona: Anna Kowalska, Logistics Operations Coordinator" loading="lazy" decoding="async"></figure>
+<figure class="place case-art ambient" style="--left:0.0000;--top:173.5000;--width:1725.1000;--layer:1;"><img src="assets/case-formation/75-36922.webp" width="1726" height="2657" alt="" loading="lazy" decoding="async"></figure>
+<h2 class="place case-copy head " style="--left:165.0000;--top:53.5000;--width:174.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">Persona</h2>
+<p class="place case-copy  " style="--left:163.0000;--top:117.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">o better understand the needs of FORMATION&#x27;s target audience, I created a proto-persona representing a typical logistics operations coordinator.
+
+The persona highlights key goals, daily challenges, and pain points, helping identify opportunities to make the mobile experience more intuitive, efficient, and user-centered.</p></section>
+<section class="case-section " style="--height:1420.000" >
+<h2 class="place case-copy head " style="--left:165.0000;--top:87.5000;--width:246.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">User jurney</h2>
+<p class="place case-copy  " style="--left:163.0000;--top:151.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">To better understand how users interact with FORMATION, I mapped a typical user journey focused on locating and managing assets.
+
+The journey highlights key interactions, user emotions, and potential pain points at each stage, helping identify opportunities to simplify navigation, reduce friction, and create a more seamless mobile experience.</p>
+<figure class="place case-art " style="--left:94.0000;--top:575.5000;--width:1772.0000;--layer:3;--mobile-order:2;"><img src="assets/case-formation/75-36975.webp" width="1772" height="736" alt="Formation asset management user journey map" loading="lazy" decoding="async"></figure>
+<div class="place case-shape" aria-hidden="true" style="--left:29.3000;--top:615.7000;--width:649.9000;--layer:1;--shape-height:1284.1;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f091100 100.000%);opacity:1;transform:rotate(-91.31817546082839deg);transform-origin:top left"></div></section>
+<section class="case-section " style="--height:1380.000" >
+<figure class="place case-art ambient" style="--left:617.0000;--top:40.5000;--width:1249.0000;--layer:0;"><img src="assets/case-formation/75-36923.webp" width="1249" height="2657" alt="" loading="lazy" decoding="async"></figure>
+<h2 class="place case-copy head " style="--left:165.0000;--top:142.5000;--width:246.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">User jurney</h2>
+<p class="place case-copy  " style="--left:163.0000;--top:206.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">To gain a deeper understanding of users&#x27; experiences, I created an empathy map exploring what they say, think, do, and feel during their daily tasks.
+This helped uncover key frustrations, motivations, and unmet needs, providing valuable insights to design a more intuitive, efficient, and user-friendly mobile experience.</p>
+<figure class="place case-art " style="--left:152.0000;--top:492.5000;--width:1672.0000;--layer:3;--mobile-order:2;"><img src="assets/case-formation/75-36976.webp" width="1672" height="751" alt="Formation mobile empathy map" loading="lazy" decoding="async"></figure>
+<div class="place case-shape" aria-hidden="true" style="--left:1669.0000;--top:517.5000;--width:66.0000;--layer:4;--shape-height:56;--radius:0;--fill:#1f1821;opacity:1"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:931.5000;--top:727.4000;--width:649.9000;--layer:1;--shape-height:730.8;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f091100 100.000%);opacity:1;transform:rotate(-89.99999931675472deg);transform-origin:top left"></div>
+<div class="place case-shape" aria-hidden="true" style="--left:1897.1000;--top:1058.4000;--width:649.9000;--layer:1;--shape-height:730.8;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f091100 100.000%);opacity:1;transform:rotate(90.7983991873309deg);transform-origin:top left"></div></section>
+<section class="case-section " style="--height:1500.000" >
+<figure class="place case-art ambient" style="--left:0.0000;--top:-200.5000;--width:1817.6000;--layer:0;"><img src="assets/case-formation/75-36979.webp" width="1818" height="1765" alt="" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:818.0000;--top:52.5000;--width:865.0000;--layer:3;--mobile-order:0;--mobile-cap:865px;"><img src="assets/case-formation/75-36978.webp" width="865" height="1003" alt="Phone with the Formation app inside a pocket" loading="lazy" decoding="async"></figure></section>
+<section class="case-section " style="--height:1435.000" >
+<figure class="place case-art ambient" style="--left:0.0000;--top:-450.9000;--width:1866.0000;--layer:0;"><img src="assets/case-formation/75-96167.webp" width="1190" height="4096" alt="" loading="lazy" decoding="async"></figure>
+<h2 class="place case-copy head " style="--left:195.0000;--top:116.5000;--width:207.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">User flow</h2>
+<p class="place case-copy  " style="--left:193.0000;--top:180.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">To ensure a smooth and intuitive experience, I created a user flow illustrating how users navigate through FORMATION to locate, verify, and update assets.
+
+The flow maps key interactions, decision points, and alternative paths, helping identify potential obstacles, simplify navigation, and reduce unnecessary steps.
+
+The goal was to create a clear and efficient experience that allows users to complete their tasks quickly and confidently.</p>
+<figure class="place case-art " style="--left:158.0000;--top:594.5000;--width:1550.0000;--layer:3;--mobile-order:2;"><img src="assets/case-formation/75-36980.webp" width="1550" height="692" alt="Formation mobile user flow from asset search to task completion" loading="lazy" decoding="async"></figure>
+<div class="place case-shape" aria-hidden="true" style="--left:1713.0000;--top:1031.1000;--width:1117.0000;--layer:1;--shape-height:1350;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f0911ff 34.615%,#0f091100 100.000%);opacity:1;transform:rotate(89.99999931675467deg);transform-origin:top left"></div></section>
+<section class="case-section designs-caption" style="--height:0.000" >
+<h2 class="place case-copy head " style="--left:188.4000;--top:45.1000;--width:170.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">Designs</h2>
+<p class="place case-copy  " style="--left:186.4000;--top:109.1000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">The FORMATION mobile app was designed to make asset tracking and navigation simple, intuitive, and efficient.
+
+The interface focuses on clear information hierarchy, map-based navigation, and seamless interactions. From searching for assets and exploring their locations to accessing detailed information and navigating through complex environments, each experience aims to help users complete their tasks with minimal effort.
+
+The goal was to transform complex operational processes into a clear, consistent, and user-friendly mobile experience.</p></section>
+<section class="case-section gallery-piece" style="--height:11319.000" aria-label="Formation app interface designs">
+<figure class="place case-art ambient" style="--left:452.0000;--top:4637.1000;--width:1414.0000;--layer:0;"><img src="assets/case-formation/75-100280.webp" width="902" height="4096" alt="" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1186.9000;--top:255.3000;--width:679.1000;--layer:3;"><img src="assets/case-formation/75-96171.webp" width="680" height="863" alt="Formation app interface mockups, row 1" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:926.4000;--top:711.6000;--width:939.6000;--layer:3;"><img src="assets/case-formation/75-96306.webp" width="940" height="932" alt="Formation app interface mockups, row 2" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:797.2000;--top:1202.3000;--width:1068.8000;--layer:3;"><img src="assets/case-formation/75-96404.webp" width="1069" height="924" alt="Formation app interface mockups, row 3" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:278.6000;--top:1581.0000;--width:1587.4000;--layer:3;"><img src="assets/case-formation/75-96656.webp" width="1588" height="1140" alt="Formation app interface mockups, row 4" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:276.1000;--top:2106.3000;--width:1589.9000;--layer:3;"><img src="assets/case-formation/75-96863.webp" width="1590" height="1071" alt="Formation app interface mockups, row 5" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:273.0000;--top:2631.5000;--width:1593.0000;--layer:3;"><img src="assets/case-formation/75-96978.webp" width="1594" height="1002" alt="Formation app interface mockups, row 6" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:3052.8000;--width:1866.0000;--layer:3;"><img src="assets/case-formation/75-97042.webp" width="1866" height="1140" alt="Formation app interface mockups, row 7" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:3578.1000;--width:1866.0000;--layer:3;"><img src="assets/case-formation/75-97153.webp" width="1866" height="1071" alt="Formation app interface mockups, row 8" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:1.2000;--top:4138.1000;--width:1864.8000;--layer:3;"><img src="assets/case-formation/75-97187.webp" width="1865" height="959" alt="Formation app interface mockups, row 9" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:4551.5000;--width:1866.0000;--layer:3;"><img src="assets/case-formation/75-97251.webp" width="1866" height="1140" alt="Formation app interface mockups, row 10" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:5111.5000;--width:1762.3000;--layer:3;"><img src="assets/case-formation/75-97496.webp" width="1763" height="993" alt="Formation app interface mockups, row 11" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:5593.8000;--width:1633.1000;--layer:3;"><img src="assets/case-formation/75-97734.webp" width="1634" height="1002" alt="Formation app interface mockups, row 12" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:6050.0000;--width:1630.6000;--layer:3;"><img src="assets/case-formation/75-97824.webp" width="1631" height="1071" alt="Formation app interface mockups, row 13" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:6540.8000;--width:1499.1000;--layer:3;"><img src="assets/case-formation/75-97995.webp" width="1500" height="1071" alt="Formation app interface mockups, row 14" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:7065.9000;--width:1239.3000;--layer:3;"><img src="assets/case-formation/75-98027.webp" width="1240" height="1002" alt="Formation app interface mockups, row 15" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:7522.4000;--width:1236.1000;--layer:3;"><img src="assets/case-formation/75-98055.webp" width="1237" height="1062" alt="Formation app interface mockups, row 16" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:8039.3000;--width:977.8000;--layer:3;"><img src="assets/case-formation/75-98343.webp" width="978" height="1002" alt="Formation app interface mockups, row 17" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:8564.6000;--width:717.3000;--layer:3;"><img src="assets/case-formation/75-98684.webp" width="718" height="924" alt="Formation app interface mockups, row 18" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:9047.0000;--width:588.0000;--layer:3;"><img src="assets/case-formation/75-98942.webp" width="589" height="924" alt="Formation app interface mockups, row 19" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:9529.3000;--width:458.8000;--layer:3;"><img src="assets/case-formation/75-99267.webp" width="459" height="932" alt="Formation app interface mockups, row 20" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:10020.1000;--width:327.3000;--layer:3;"><img src="assets/case-formation/75-99575.webp" width="328" height="932" alt="Formation app interface mockups, row 21" loading="lazy" decoding="async"></figure>
+<figure class="place case-art " style="--left:0.0000;--top:10476.3000;--width:361.9000;--layer:3;"><img src="assets/case-formation/75-99891.webp" width="362" height="843" alt="Formation app interface mockups, row 22" loading="lazy" decoding="async"></figure></section>
+  </div></main>
+</body>
+</html>
