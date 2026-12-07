@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="100" height="101" viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Illustration/Warning" clip-path="url(#clip0_0_67)">
+<circle id="Ellipse 7" cx="49.9986" cy="50.565" r="50.2174" fill="#FDF2EA"/>
+<g id="Ellipse 5">
+<ellipse cx="50" cy="50.5" rx="38" ry="37.5" fill="#EA772A"/>
+<mask id="stroke0_0_67" fill="white">
+<path d="M88 50.5C88 71.2107 70.9868 88 50 88C29.0132 88 12 71.2107 12 50.5C12 29.7893 29.0132 13 50 13C70.9868 13 88 29.7893 88 50.5Z"/>
+</mask>
+<ellipse cx="50" cy="50.5" rx="38" ry="37.5" stroke-width="4" stroke="#EA772A" mask="url(#stroke0_0_67)"/>
+</g>
+<g id="warning">
+<path id="Vector" d="M33.685 67.5H66.315C69.6517 67.5 71.7317 63.8817 70.0633 61L53.7483 32.8117C52.08 29.93 47.92 29.93 46.2517 32.8117L29.9367 61C28.2683 63.8817 30.3483 67.5 33.685 67.5V67.5ZM50 52.3333C48.8083 52.3333 47.8333 51.3583 47.8333 50.1667V45.8333C47.8333 44.6417 48.8083 43.6667 50 43.6667C51.1917 43.6667 52.1667 44.6417 52.1667 45.8333V50.1667C52.1667 51.3583 51.1917 52.3333 50 52.3333ZM52.1667 61H47.8333V56.6667H52.1667V61Z" fill="#F9F9F9"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_67">
+<rect width="100" height="101" fill="white"/>
+</clipPath>
+</defs>
+</svg>
