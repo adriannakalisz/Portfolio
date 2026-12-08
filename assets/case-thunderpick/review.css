@@ -242,3 +242,181 @@ body.case-thunderpick {
   .th-hero-screens { padding-block-start:4px; }
   .th-hero-screens .th-desktop-detail { inline-size:88%; }
 }
+
+/* Revised Figma composition: in-flow artwork and separate full-bleed
+   decorative layers. The original interface art is not redrawn. */
+.th-hero { padding:0; }
+.th-hero .th-cover {
+  max-inline-size:none;
+  mask-image:linear-gradient(to bottom,#000 76%,transparent);
+}
+.th-hero-logo {
+  position:absolute;
+  inline-size:clamp(195px,39.8%,748px);
+  inset-inline-start:max(8%,calc((100% - 1454px)/2));
+  inset-block-start:clamp(14px,4vw,112px);
+}
+.th-hero-platform {
+  inline-size:min(100%,1075px);
+  margin-inline-start:auto;
+  padding-inline-start:var(--th-edge);
+  padding-block-end:clamp(12px,4vw,64px);
+}
+.th-hero-platform > .th-media {
+  mask-image:linear-gradient(to bottom,#000 92%,transparent);
+}
+.th-chapter > .th-wrap { z-index:1; }
+.th-chapter:not(#thank-you,#ui,#game-colors)::before { content:none; }
+.th-story-section {
+  display:grid;
+  min-block-size:clamp(260px,48vw,850px);
+  align-items:center;
+}
+.th-story-section > .th-wrap { width:100%; }
+#task .th-chapter-head { justify-self:end; }
+.th-edge-figma {
+  position:absolute;
+  inset-block-end:0;
+  inline-size:min(47vw,610px);
+  pointer-events:none;
+  z-index:0;
+  opacity:.88;
+  mask-image:linear-gradient(to bottom,transparent,#000 11%,#000 85%,transparent);
+}
+.th-edge-figma.th-edge-left {
+  inset-inline-start:0;
+  mask-image:linear-gradient(90deg,#000 74%,transparent),
+             linear-gradient(to bottom,transparent,#000 11%,#000 85%,transparent);
+  mask-composite:intersect;
+}
+.th-edge-figma.th-edge-right {
+  inset-inline-end:0;
+  mask-image:linear-gradient(270deg,#000 74%,transparent),
+             linear-gradient(to bottom,transparent,#000 11%,#000 85%,transparent);
+  mask-composite:intersect;
+}
+.th-bg-80-59283,.th-bg-80-59284,.th-bg-80-59308,.th-bg-81-59294 {
+  inset-block-start:0;
+  inset-block-end:auto;
+}
+.th-bg-80-59283 { inline-size:min(40vw,496px); }
+.th-bg-80-59284 { inline-size:min(40vw,490px); }
+.th-bg-81-59273 { inset-block-end:-8%; }
+.th-bg-81-59294 { inset-block-start:auto; inset-block-end:0; inline-size:min(35vw,444px); }
+.th-bg-81-59311 { inset-block-start:0; inset-block-end:auto; }
+.th-bg-81-59325 { inline-size:min(65vw,1000px); }
+.th-betting-row { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center; }
+.th-betting-row .th-media { inline-size:min(100%,735px); justify-self:end; }
+.th-combo-prelude { grid-template-columns:minmax(0,1fr); justify-items:end; }
+.th-combo-prelude .th-phone { justify-self:end; }
+#combo .th-chapter-head,#games .th-chapter-head,#crash .th-chapter-head { justify-self:end; text-align:end; }
+.th-combo-desktop {
+  grid-template-columns:minmax(0,253fr) minmax(0,955fr);
+  align-items:start;
+  gap:clamp(12px,5vw,98px);
+}
+.th-combo-phones {
+  grid-template-columns:repeat(2,minmax(0,456px));
+  justify-content:center;
+  gap:clamp(12px,8vw,180px);
+}
+.th-figma-phone {
+  inline-size:min(100%,456px);
+  border:clamp(4px,.75vw,10px) solid #16bdf9;
+  border-radius:clamp(23px,5vw,70px);
+}
+.th-match-desktop { inline-size:min(100%,1000px); justify-self:center; }
+/* Keep the outline of the desktop artboard from Figma, whose lower
+   right corner is blanked to exclude the old baked-in phone overlap. */
+.th-match-desktop { clip-path:polygon(0 0,100% 0,100% 75.036%,73.141% 75.036%,73.141% 100%,0 100%); }
+.th-match-phone,.th-spin-phone {
+  grid-template-columns:minmax(0,1fr);
+  justify-items:center;
+  gap:12px;
+}
+.th-bet-share-row { grid-template-columns:minmax(0,753fr) minmax(0,455fr); }
+.th-spin-desktop { grid-template-columns:minmax(0,1fr); width:min(100%,812px); justify-self:end; gap:24px; }
+.th-spin-mask { aspect-ratio:779/470; overflow:clip; inline-size:96%; justify-self:end; }
+.th-spin-mask .th-media { inline-size:135.92%; margin-inline-start:-30.48%; }
+.th-spin-phone { width:min(100%,456px); justify-self:start; }
+.th-crash-desktop { width:min(100%,1052px); justify-self:start; }
+.th-crash-phone { width:min(100%,469.336px); justify-self:end; }
+.th-figma { max-inline-size:var(--artboard-width); }
+.th-figma .case-section { line-height:1.2; color:#bec9de; }
+.th-figma .case-section img { max-inline-size:none; height:auto; }
+.th-figma .case-section .th-roboto { font-family:Roboto,Inter,sans-serif; }
+.th-original-specimen { background:#0a0e17; border-color:transparent; border-radius:0; }
+.th-original-specimen .th-figma { min-inline-size:900px; }
+.th-components-title { color:#3d4b60; font-size:clamp(39px,8vw,151.125px); text-transform:uppercase; }
+#thank-you { min-block-size:clamp(330px,62vw,1170px); display:grid; align-items:center; }
+#thank-you > .th-wrap { width:100%; }
+#thank-you .th-ending-row { display:flex; justify-content:end; }
+#thank-you .th-chapter-head { max-inline-size:min(53%,769px); }
+@media (max-width:760px) {
+  .th-hero .th-cover { --source-w:100%; --crop-ratio:1878/452; }
+  .th-hero-logo { inset-block-start:clamp(0px,1vw,12px); }
+  .th-hero-platform { width:100%; padding-inline-start:var(--th-edge); }
+  .th-story-section { min-block-size:0; }
+  .th-story-section > .th-wrap { padding-block:clamp(18px,7vw,72px); }
+  .th-edge-figma { inline-size:min(59vw,370px); opacity:.5; }
+  .th-bg-81-59325 { inline-size:min(70vw,460px); }
+  .th-figma-phone { inline-size:min(100%,355px); }
+  .th-crash-phone { inline-size:min(100%,355px); justify-self:center; }
+  .th-spin-phone { justify-self:center; }
+  #thank-you .th-chapter-head { max-inline-size:70%; }
+}
+@media (max-width:560px) {
+  .th-betting-row,.th-bet-share-row { grid-template-columns:minmax(0,1fr); }
+  .th-figma-phone { inline-size:min(100%,260px); }
+  .th-combo-prelude .th-phone { justify-self:end; }
+  #about .th-chapter-head,#task .th-chapter-head { max-inline-size:min(100%,420px); }
+}
+.th-figma .case-section * {
+  --tw-translate-x:0; --tw-translate-y:0; --tw-rotate:0;
+  --tw-skew-x:0; --tw-skew-y:0; --tw-scale-x:1; --tw-scale-y:1;
+  --tw-ring-offset-shadow:0 0 #0000; --tw-ring-shadow:0 0 #0000; --tw-shadow:0 0 #0000;
+}
+.th-figma-phone {
+  --th-frame:clamp(4px,.75vw,10px);
+  box-sizing:content-box;
+  inline-size:min(calc(100% - 2 * var(--th-frame)),438px);
+  border-width:var(--th-frame);
+}
+@media (max-width:760px) {
+  .th-figma-phone { inline-size:min(calc(100% - 2 * var(--th-frame)),335px); }
+}
+@media (max-width:560px) {
+  .th-figma-phone { inline-size:min(calc(100% - 2 * var(--th-frame)),248px); }
+}
+
+
+#about .th-chapter-head h2,#task .th-chapter-head h2,#betting .th-chapter-head h2,
+#combo .th-chapter-head h2,#match-page .th-chapter-head h2,#bet-share .th-chapter-head h2,
+#games .th-chapter-head h2,#games .th-subtitle,#crash .th-chapter-head h2 {
+  font-size:clamp(38px,10.65vw,200px);
+  line-height:1;
+  letter-spacing:normal;
+}
+#about .th-chapter-head,#task .th-chapter-head,#betting .th-chapter-head,
+#combo .th-chapter-head,#match-page .th-chapter-head,#bet-share .th-chapter-head,
+#games .th-chapter-head,#crash .th-chapter-head { max-inline-size:100%; }
+#about .th-chapter-head p,#task .th-chapter-head p {
+  max-inline-size:min(100%,520px);
+}
+:is(#about,#task,#betting,#combo,#match-page,#bet-share,#games,#crash) .th-index { display:none; }
+@media (max-width:560px) {
+  .th-combo-desktop { grid-template-columns:minmax(0,1fr); justify-items:center; }
+  .th-combo-desktop .th-narrow { inline-size:min(60%,253px); }
+  #about .th-edge-figma,#task .th-edge-figma { opacity:.42; }
+}
+.th-bg-80-59285 {
+  inset-block-start:0;
+  inset-block-end:auto;
+  inline-size:min(12.63vw,163.88px);
+  mask-image:linear-gradient(90deg,#000 74%,transparent);
+}
+.th-bg-80-59308 { inset-block-start:min(11.294vw,146.58px); }
+@media (max-width:760px) {
+  .th-bg-80-59285 { inline-size:min(15.85vw,99.4px); }
+  .th-bg-80-59308 { inset-block-start:min(14.18vw,88.91px); }
+}
