@@ -106,21 +106,15 @@
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 
   
-.case-dark .designs-caption{isolation:auto;z-index:1}
-.case-dark .case-section.hero .hero-background{width:100cqw}
 @media (max-width:900px){
- .case-dark .case-section.hero .hero-background{width:100%}
- .case-dark .hero .case-art:not(.hero-background){align-self:flex-start}
- .case-dark .hero .case-art[style*="--mobile-order:5"],.case-dark .hero .case-art[style*="--mobile-order:6"]{max-width:68vw;align-self:center}
  .case-dark .case-process-art .place.case-copy{position:static}
- .case-dark .gallery-piece{margin-top:-2rem}
 }
 
   </style>
   <link rel="stylesheet" href="assets/case-formation/hero-motion.css">
   <script type="module" src="assets/case-formation/hero-motion.js"></script>
 </head>
-<body class="case-page case-dark" style="--case-base:#0f0911;--case-ink:#f0f1ea;--case-scheme:dark;--design-width:1866;--case-max:1866px;">
+<body class="case-page case-dark formation-page" style="--case-base:#0f0911;--case-ink:#f0f1ea;--case-scheme:dark;--design-width:1866;--case-max:1866px;">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header frame">
     <a class="wordmark" href="index.html" aria-label="Adrianna Kalisz, Home"><img src="assets/all-projects/7bab2.svg" width="32" height="34" alt=""></a>
@@ -128,67 +122,23 @@
     <a class="button" href="mailto:adriannakaaa@gmail.com">Let’s talk<img src="assets/projects-068a2.svg" alt=""></a>
   </header>
   <main id="content" class="case-main"><div class="case-board">
-  <section class="case-section hero" style="--height:1129.000" >
-<figure class="place case-art hero-background formation-map" aria-hidden="true" style="--left:0;--top:73.5;--width:1866;--layer:0;mix-blend-mode:lighten;">
-  <img src="assets/case-formation/75-36920.webp" width="1866" height="918" alt="" fetchpriority="high" decoding="async">
-  <svg viewBox="0 0 1866 918" preserveAspectRatio="xMidYMid slice" focusable="false">
-    <defs>
-      <pattern id="case-map-grid" width="78" height="78" patternUnits="userSpaceOnUse"><path d="M78 0H0V78" fill="none" stroke="#d4d7e4" stroke-opacity=".06"/></pattern>
-      <linearGradient id="case-map-fade" x2="0" y2="1" gradientUnits="objectBoundingBox">
-        <stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".14" stop-color="white"/>
-        <stop offset=".85" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".05"/>
-      </linearGradient>
-      <mask id="case-map-edges"><rect width="1866" height="918" fill="url(#case-map-fade)"/></mask>
-      <path id="case-map-west" d="M224 1090V690H565V336H966V128H1445L1960 643"/>
-      <path id="case-map-mid" d="M-180 43L283 487H641V690H1134V411H1530V1100"/>
-      <path id="case-map-east" d="M941 1100V838H1224L1460 601H1714V-180"/>
-      <path id="case-map-north" d="M1764 -160V286H2180"/>
-    </defs>
-    <g mask="url(#case-map-edges)">
-      <rect width="1866" height="918" fill="url(#case-map-grid)"/>
-      <g class="map-trails">
-        <use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/>
-        <g class="map-signals"><use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/></g>
-      </g>
-      <g class="map-marker">
-        <g>
-          <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
-          <animateMotion dur="29s" begin="-9s" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
-        </g>
-        <g>
-          <rect class="map-marker-bar" x="-26" y="-6" width="52" height="12" rx="3"/>
-          <animateMotion dur="34s" begin="-24s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
-        </g>
-        <g>
-          <rect class="map-marker-bar" x="-25" y="-6" width="50" height="12" rx="3"/>
-          <animateMotion dur="27s" begin="-10s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
-        </g>
-        <g>
-          <circle class="map-marker-halo" r="19"/><circle class="map-marker-core" r="8"/>
-          <animateMotion dur="33s" begin="-17s" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
-        </g>
-        <g>
-          <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
-          <animateMotion dur="25s" begin="-5s" repeatCount="indefinite"><mpath href="#case-map-east"/></animateMotion>
-        </g>
-        <g>
-          <rect class="map-marker-bar" x="-22" y="-5" width="44" height="10" rx="2"/>
-          <animateMotion dur="24s" begin="-12s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-north"/></animateMotion>
-        </g>
-      </g>
-    </g>
-  </svg>
+  <section class="case-section formation-cover" aria-labelledby="formation-title">
+  <div class="formation-map" aria-hidden="true"><img src="assets/case-formation/75-36920.webp" width="1866" height="918" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="formation-banner-layout">
+    <div class="formation-banner-copy">
+      <img class="formation-brand" src="assets/case-formation/75-36930.webp" width="230" height="282" alt="">
+      <h1 id="formation-title">Formation App</h1>
+      <p>Track → Trace → Trigger for manufacturing &amp; logistics</p>
+      <p class="case-badges"><span><strong>100+</strong> screens</span><span><strong>100+</strong> hours</span></p>
+      <img class="formation-figma-mark" src="assets/case-formation/75-36940.webp" width="49" height="48" alt="Figma">
+    </div>
+    <figure class="formation-devices">
+  <img src="assets/case-formation/75-36924.webp" width="2240" height="2000" alt="Formation mobile app screen" fetchpriority="high" decoding="async">
+  <img src="assets/case-formation/75-36925.webp" width="2240" height="2000" alt="Formation workplace task app screen" fetchpriority="high" decoding="async">
 </figure>
-<button type="button" class="formation-motion-toggle" hidden>Pause animation</button>
-<figure class="place case-art " style="--left:1022.0000;--top:178.5000;--width:1068.0000;--layer:1;--mobile-order:6;"><img src="assets/case-formation/75-36924.webp" width="2240" height="2000" alt="Formation mobile app screen" fetchpriority="high" decoding="async"></figure>
-<figure class="place case-art " style="--left:735.2000;--top:256.4000;--width:854.0000;--layer:2;--mobile-order:5;"><img src="assets/case-formation/75-36925.webp" width="2240" height="2000" alt="Formation workplace task app screen" fetchpriority="high" decoding="async"></figure>
-<div class="place case-shape" aria-hidden="true" style="--left:0.0000;--top:104.5000;--width:1231.0000;--layer:3;--shape-height:967;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f091100 100.000%);opacity:1"></div>
-<figure class="place case-art " style="--left:87.0000;--top:192.5000;--width:230.0000;--layer:5;--mobile-order:0;--mobile-cap:120px;"><img src="assets/case-formation/75-36930.webp" width="230" height="282" alt="" fetchpriority="high" decoding="async"></figure>
-<h1 class="place case-copy head hero-title" style="--left:120.0000;--top:569.5000;--width:427.0000;--layer:5;--mobile-order:1;--size:64;--leading:0.6250;--weight:900;--ink:#ffffff;">Formation App</h1>
-<p class="place case-copy  " style="--left:125.0000;--top:656.5000;--width:479.0000;--layer:5;--mobile-order:2;--size:20;--leading:1.5000;--weight:300;--ink:#ffffff;">Track → Trace → Trigger for manufacturing &amp; logistics</p>
-<p class="place case-badges" style="--left:124.0000;--top:788.5000;--width:309.0000;--layer:5;--mobile-order:3;"><span><strong>100+</strong> screens</span><span><strong>100+</strong> hours</span></p>
-<figure class="place case-art " style="--left:125.0000;--top:888.5000;--width:48.9000;--layer:5;--mobile-order:4;--mobile-cap:38px;"><img src="assets/case-formation/75-36940.webp" width="49" height="48" alt="Figma" loading="lazy" decoding="async"></figure>
-<div class="place case-shape" aria-hidden="true" style="--left:909.0000;--top:936.5000;--width:82.0000;--layer:4;--shape-height:93;--radius:0;--fill:#0f0911;opacity:1"></div></section>
+  </div>
+  <button type="button" class="formation-motion-toggle" hidden>Pause animation</button>
+</section>
 <section class="case-section about" style="--height:770.000" >
 <h2 class="place case-copy head " style="--left:111.0000;--top:111.5000;--width:135.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">About</h2>
 <p class="place case-copy  " style="--left:116.0000;--top:198.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">Application that helps to manage workspaces like warehouses or offices. You can create events such as meetings or tasks. You can check where specific employees, machines or other things are. The application can be customized for specific facilities such as a hospital. 
@@ -196,20 +146,23 @@ Whole app contain a houndred of screens</p>
 <h3 class="place case-copy  " style="--left:646.0000;--top:136.5000;--width:479.0000;--layer:5;--mobile-order:2;--size:20;--leading:1.5000;--weight:700;--ink:#ffffff;">My Role</h3>
 <p class="place case-copy  " style="--left:645.0000;--top:198.5000;--width:448.0000;--layer:5;--mobile-order:3;--size:20;--leading:1.5000;--weight:500;--ink:#ffffff;">I was responsible for starting design work on improving all functionalities of the application, its development and preparation and control of system design.
 </p></section>
-<section class="case-section case-process-art" style="--height:870.000" >
-<figure class="place case-art ambient" style="--left:138.8000;--top:-1517.4000;--width:1727.2000;--layer:0;"><img src="assets/case-formation/75-36921.webp" width="1728" height="2366" alt="" loading="lazy" decoding="async"></figure>
-<h2 class="place case-copy head " style="--left:102.0000;--top:55.5000;--width:171.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">Process</h2>
-<p class="place case-copy  " style="--left:107.0000;--top:142.5000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">Prior to the designs, there was an analysis phase, in which there were meetings directly with clients explaining the operation of a particular module and all related dependencies. Then a UML diagram was created, as well as user flows. 
+<section class="case-section formation-process" aria-labelledby="formation-process-title">
+  <figure class="place case-art ambient" aria-hidden="true" style="--left:138.8;--top:-1517.4;--width:1727.2;--layer:0;"><img src="assets/case-formation/75-36921.webp" width="1728" height="2366" alt="" loading="lazy" decoding="async"></figure>
+  <div class="formation-process-inner">
+    <h2 class="formation-section-title" id="formation-process-title">Process</h2>
+    <div class="formation-section-text">
+      <p>Prior to the designs, there was an analysis phase, in which there were meetings directly with clients explaining the operation of a particular module and all related dependencies. Then a UML diagram was created, as well as user flows.</p>
+      <p>Based on this, the first wireframes were made, establishing the operation of the main functionalities, and at the very end the Hi-Fi Designs.</p>
+    </div>
+    <ol class="formation-stepper" role="list">
+      <li><span class="formation-stepper-badge">1</span><span class="formation-stepper-label">Analysis</span><img class="formation-stepper-arrow" src="assets/case-formation/process-arrow.svg" width="79" height="12" alt=""></li>
+<li><span class="formation-stepper-badge">2</span><span class="formation-stepper-label">Defining</span><img class="formation-stepper-arrow" src="assets/case-formation/process-arrow.svg" width="79" height="12" alt=""></li>
+<li><span class="formation-stepper-badge">3</span><span class="formation-stepper-label">Prototyping</span><img class="formation-stepper-arrow" src="assets/case-formation/process-arrow.svg" width="79" height="12" alt=""></li>
+<li><span class="formation-stepper-badge">4</span><span class="formation-stepper-label">Designs</span></li>
 
-Based on this, the first wireframes were made, establishing the operation of the main functionalities, and at the very end the Hi-Fi Designs.</p>
-<div class="place case-shape" aria-hidden="true" style="--left:91.0000;--top:642.5000;--width:145.7000;--layer:3;--shape-height:145.7;--radius:0;--fill:#d9e5ee33;opacity:1;transform:rotate(45deg);transform-origin:top left"></div>
-<figure class="place case-art " style="--left:91.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36948.webp" width="206" height="261" alt="1 Analysis" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:389.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36955.webp" width="206" height="261" alt="2 Defining" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:687.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36959.webp" width="206" height="261" alt="3 Prototyping" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:985.0000;--top:539.5000;--width:206.0000;--layer:4;--mobile-order:3;"><img src="assets/case-formation/75-36963.webp" width="206" height="261" alt="4 Designs" loading="lazy" decoding="async"></figure>
-<span class="place case-shape process-connector" style="--left:297.0000;--top:641.5000;--width:92.0000;--layer:3;" aria-hidden="true"></span>
-<span class="place case-shape process-connector" style="--left:595.0000;--top:641.5000;--width:92.0000;--layer:3;" aria-hidden="true"></span>
-<span class="place case-shape process-connector" style="--left:893.0000;--top:641.5000;--width:92.0000;--layer:3;" aria-hidden="true"></span></section>
+    </ol>
+  </div>
+</section>
 <section class="case-section " style="--height:1610.000" >
 <figure class="place case-art " style="--left:595.0000;--top:18.5000;--width:1271.0000;--layer:2;--mobile-order:2;"><img src="assets/case-formation/75-36919.webp" width="1271" height="1536" alt="Formation case-study persona: Anna Kowalska, Logistics Operations Coordinator" loading="lazy" decoding="async"></figure>
 <figure class="place case-art ambient" style="--left:0.0000;--top:173.5000;--width:1725.1000;--layer:1;"><img src="assets/case-formation/75-36922.webp" width="1726" height="2657" alt="" loading="lazy" decoding="async"></figure>
@@ -246,37 +199,304 @@ The flow maps key interactions, decision points, and alternative paths, helping 
 The goal was to create a clear and efficient experience that allows users to complete their tasks quickly and confidently.</p>
 <figure class="place case-art " style="--left:158.0000;--top:594.5000;--width:1550.0000;--layer:3;--mobile-order:2;"><img src="assets/case-formation/75-36980.webp" width="1550" height="692" alt="Formation mobile user flow from asset search to task completion" loading="lazy" decoding="async"></figure>
 <div class="place case-shape" aria-hidden="true" style="--left:1713.0000;--top:1031.1000;--width:1117.0000;--layer:1;--shape-height:1350;--radius:0;--fill:linear-gradient(90deg,#0f0911ff 0.000%,#0f0911ff 34.615%,#0f091100 100.000%);opacity:1;transform:rotate(89.99999931675467deg);transform-origin:top left"></div></section>
-<section class="case-section designs-caption" style="--height:0.000" >
-<h2 class="place case-copy head " style="--left:188.4000;--top:45.1000;--width:170.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">Designs</h2>
-<p class="place case-copy  " style="--left:186.4000;--top:109.1000;--width:479.0000;--layer:5;--mobile-order:1;--size:20;--leading:1.5000;--weight:400;--ink:#ffffff;">The FORMATION mobile app was designed to make asset tracking and navigation simple, intuitive, and efficient.
-
-The interface focuses on clear information hierarchy, map-based navigation, and seamless interactions. From searching for assets and exploring their locations to accessing detailed information and navigating through complex environments, each experience aims to help users complete their tasks with minimal effort.
-
-The goal was to transform complex operational processes into a clear, consistent, and user-friendly mobile experience.</p></section>
-<section class="case-section gallery-piece" style="--height:11319.000" aria-label="Formation app interface designs">
-<figure class="place case-art ambient" style="--left:452.0000;--top:4637.1000;--width:1414.0000;--layer:0;"><img src="assets/case-formation/75-100280.webp" width="902" height="4096" alt="" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:1186.9000;--top:255.3000;--width:679.1000;--layer:3;"><img src="assets/case-formation/75-96171.webp" width="680" height="863" alt="Formation app interface mockups, row 1" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:926.4000;--top:711.6000;--width:939.6000;--layer:3;"><img src="assets/case-formation/75-96306.webp" width="940" height="932" alt="Formation app interface mockups, row 2" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:797.2000;--top:1202.3000;--width:1068.8000;--layer:3;"><img src="assets/case-formation/75-96404.webp" width="1069" height="924" alt="Formation app interface mockups, row 3" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:278.6000;--top:1581.0000;--width:1587.4000;--layer:3;"><img src="assets/case-formation/75-96656.webp" width="1588" height="1140" alt="Formation app interface mockups, row 4" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:276.1000;--top:2106.3000;--width:1589.9000;--layer:3;"><img src="assets/case-formation/75-96863.webp" width="1590" height="1071" alt="Formation app interface mockups, row 5" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:273.0000;--top:2631.5000;--width:1593.0000;--layer:3;"><img src="assets/case-formation/75-96978.webp" width="1594" height="1002" alt="Formation app interface mockups, row 6" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:3052.8000;--width:1866.0000;--layer:3;"><img src="assets/case-formation/75-97042.webp" width="1866" height="1140" alt="Formation app interface mockups, row 7" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:3578.1000;--width:1866.0000;--layer:3;"><img src="assets/case-formation/75-97153.webp" width="1866" height="1071" alt="Formation app interface mockups, row 8" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:1.2000;--top:4138.1000;--width:1864.8000;--layer:3;"><img src="assets/case-formation/75-97187.webp" width="1865" height="959" alt="Formation app interface mockups, row 9" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:4551.5000;--width:1866.0000;--layer:3;"><img src="assets/case-formation/75-97251.webp" width="1866" height="1140" alt="Formation app interface mockups, row 10" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:5111.5000;--width:1762.3000;--layer:3;"><img src="assets/case-formation/75-97496.webp" width="1763" height="993" alt="Formation app interface mockups, row 11" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:5593.8000;--width:1633.1000;--layer:3;"><img src="assets/case-formation/75-97734.webp" width="1634" height="1002" alt="Formation app interface mockups, row 12" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:6050.0000;--width:1630.6000;--layer:3;"><img src="assets/case-formation/75-97824.webp" width="1631" height="1071" alt="Formation app interface mockups, row 13" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:6540.8000;--width:1499.1000;--layer:3;"><img src="assets/case-formation/75-97995.webp" width="1500" height="1071" alt="Formation app interface mockups, row 14" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:7065.9000;--width:1239.3000;--layer:3;"><img src="assets/case-formation/75-98027.webp" width="1240" height="1002" alt="Formation app interface mockups, row 15" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:7522.4000;--width:1236.1000;--layer:3;"><img src="assets/case-formation/75-98055.webp" width="1237" height="1062" alt="Formation app interface mockups, row 16" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:8039.3000;--width:977.8000;--layer:3;"><img src="assets/case-formation/75-98343.webp" width="978" height="1002" alt="Formation app interface mockups, row 17" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:8564.6000;--width:717.3000;--layer:3;"><img src="assets/case-formation/75-98684.webp" width="718" height="924" alt="Formation app interface mockups, row 18" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:9047.0000;--width:588.0000;--layer:3;"><img src="assets/case-formation/75-98942.webp" width="589" height="924" alt="Formation app interface mockups, row 19" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:9529.3000;--width:458.8000;--layer:3;"><img src="assets/case-formation/75-99267.webp" width="459" height="932" alt="Formation app interface mockups, row 20" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:10020.1000;--width:327.3000;--layer:3;"><img src="assets/case-formation/75-99575.webp" width="328" height="932" alt="Formation app interface mockups, row 21" loading="lazy" decoding="async"></figure>
-<figure class="place case-art " style="--left:0.0000;--top:10476.3000;--width:361.9000;--layer:3;"><img src="assets/case-formation/75-99891.webp" width="362" height="843" alt="Formation app interface mockups, row 22" loading="lazy" decoding="async"></figure></section>
+<section class="case-section formation-designs" aria-labelledby="formation-designs-title">
+  <figure class="place case-art ambient" aria-hidden="true" style="--left:452;--top:4637.1;--width:1414;--layer:0;"><img src="assets/case-formation/75-100280.webp" width="902" height="4096" alt="" loading="lazy" decoding="async"></figure>
+  <div class="formation-designs-inner">
+    <h2 class="formation-section-title" id="formation-designs-title">Designs</h2>
+    <div class="formation-section-text">
+      <p>The FORMATION mobile app was designed to make asset tracking and navigation simple, intuitive, and efficient.</p>
+      <p>The interface focuses on clear information hierarchy, map-based navigation, and seamless interactions. From searching for assets and exploring their locations to accessing detailed information and navigating through complex environments, each experience aims to help users complete their tasks with minimal effort.</p>
+      <p>The goal was to transform complex operational processes into a clear, consistent, and user-friendly mobile experience.</p>
+    </div>
+    <div class="formation-design-stats" aria-label="Design totals">
+      <div class="formation-stats-row"><div class="formation-stat"><strong>204</strong><span>Top-level frames</span><small>Mainly application views</small></div><div class="formation-stat"><strong>3,573</strong><span>Component instances</span><small>including nested ones</small></div><div class="formation-stat"><strong>315</strong><span>Various source components used</span><small>counting variants separately</small></div></div>
+      <div class="formation-stats-row"><div class="formation-stat"><strong>129</strong><span>Views in 425 × 850 px</span></div><div class="formation-stat"><strong>60</strong><span>Views in 425 × 866 px</span></div><div class="formation-stat"><strong>47</strong><span>Functional Section</span></div></div>
+    </div>
+  </div>
+  <div class="formation-gallery" aria-label="Formation app interface mockups">
+  <ul class="formation-gallery-row" role="list" style="--cells:6;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:610.3448%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-01.webp" alt="Map layers" width="1416" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:610.3448%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-01.webp" alt="Choose Map Style" width="1416" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:610.3448%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-01.webp" alt="Map Location Sharing Off" width="1416" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:610.3448%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-01.webp" alt="Map Location Sharing On" width="1416" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:610.3448%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-01.webp" alt="Map mixed satelite" width="1416" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:610.3448%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-01.webp" alt="Cluster Object Card" width="1416" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-02.webp" alt="Search people" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-02.webp" alt="Search things" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-02.webp" alt="Create Keyword Layers- removed text" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-02.webp" alt="Edit Keyword Layers- removed text" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-02.webp" alt="Map mark you" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-02.webp" alt="Map mark you" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-02.webp" alt="Map mark you" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-03.webp" alt="Workplace tools" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-03.webp" alt="Map Location Sharing On" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-03.webp" alt="Map Location Sharing On" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-03.webp" alt="Map Location Sharing On" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-03.webp" alt="Map Location Sharing On" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-03.webp" alt="Map layers" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-03.webp" alt="Your Map Layers" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:10;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask locations" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask locations full mapview" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask circles" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask checks" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask one checked" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask one checked" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-04.webp" alt="multitask new location" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask details location" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-04.webp" alt="Multitask edit location" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-915.5172%"><img src="assets/case-formation/designs/row-04.webp" alt="Delete Task Confirmation Modal" width="2360" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:9;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-05.webp" alt="Point creating" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-05.webp" alt="Point customize shape" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-05.webp" alt="1 - Tour Choice" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-05.webp" alt="2 - Quick Tour" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-05.webp" alt="3 - The Interface" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-05.webp" alt="4 - The Map" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-05.webp" alt="Device status" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/466;--strip-width:915.5172%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-05.webp" alt="My status busy" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-05.webp" alt="Search places" width="2124" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:8;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-06.webp" alt="Coockes accept WHITE" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-06.webp" alt="Coockes accept reject WHITE" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-06.webp" alt="Splash screen WHITE" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-06.webp" alt="Disclaimer" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-06.webp" alt="Login WHITE" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-06.webp" alt="Terms &amp; condition DARK" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:234/464;--strip-width:806.8376%;--screen-offset:-605.1282%"><img src="assets/case-formation/designs/row-06.webp" alt="Signing in loading WHITE" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-06.webp" alt="profile Edit" width="1888" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:10;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-07.webp" alt="Task create" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-07.webp" alt="Task create" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-07.webp" alt="Listing People (with teams)" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-07.webp" alt="Task view  Confirmation" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-07.webp" alt="Task view  Confirmation" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-07.webp" alt="Unassigned Task" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-07.webp" alt="Unassigned Task" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-07.webp" alt="task status" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-07.webp" alt="Edit task" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-915.5172%"><img src="assets/case-formation/designs/row-07.webp" alt="Delete task modal" width="2360" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:9;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-08.webp" alt="Device 1" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-08.webp" alt="Device 2" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-08.webp" alt="Device 3" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-08.webp" alt="Permissions" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-08.webp" alt="Background services" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-08.webp" alt="Password Reset email" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-08.webp" alt="Password Reset email sent" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-08.webp" alt="Choose New Password" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-08.webp" alt="Password changed" width="2124" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-09.webp" alt="Other user Profile Interaction on Map" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-09.webp" alt="Other user prolile Interaction on Map" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/475;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-09.webp" alt="Other user prolile Interaction on Map" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-09.webp" alt="Password Reset email" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-09.webp" alt="Choose New Password" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-09.webp" alt="Password changed" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-09.webp" alt="Date and time picker" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:10;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-10.webp" alt="Search people" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-10.webp" alt="Edit Tags" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-10.webp" alt="Search people" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-10.webp" alt="Description " width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:1017.2414%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-10.webp" alt="Description - keyboard" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-10.webp" alt="Date and time picker" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-10.webp" alt="Date and time picker custom duration" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-10.webp" alt="Date picker" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-10.webp" alt="Custom time picker" width="2360" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:1017.2414%;--screen-offset:-915.5172%"><img src="assets/case-formation/designs/row-10.webp" alt="5 - Your Workspace" width="2360" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:8;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-11.webp" alt="Main menu" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-11.webp" alt="Main menu" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-11.webp" alt="App Start Signing In" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-11.webp" alt="Terms and Conditions" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-11.webp" alt="Settings" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-11.webp" alt="Select Languages" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-11.webp" alt="6 - Share Location" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-11.webp" alt="7 - Quick Finder2" width="1888" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:8;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-12.webp" alt="profile view no profile picture" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-12.webp" alt="profile Edit" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-12.webp" alt="Images gallery" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-12.webp" alt="profile view" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-12.webp" alt="Feedback" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-12.webp" alt="Thank You for your feedback" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-12.webp" alt="Cancel message confirm - are you sure? Y/N" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-12.webp" alt="Disclamer Location sharing turn on" width="1888" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:9;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-13.webp" alt="Disclamer Location sharing turn on" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-13.webp" alt="Location sharing turn on" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-13.webp" alt="Fine Grained Location Sharing" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-13.webp" alt="Fine Grained Location Sharing" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-13.webp" alt="Sharing Visibillity" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-13.webp" alt="Location sharing turn off" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-13.webp" alt="No position location" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/427;--strip-width:915.5172%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-13.webp" alt="Sharing options" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-13.webp" alt="Sharing accuracy" width="2124" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:9;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 1" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 2" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 3" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 4" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 5" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 6" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 7" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:915.5172%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-14.webp" alt="Survey 8" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-14.webp" alt="Thank You for your feedback" width="2124" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:8;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-15.webp" alt="Signout Confirm - are you sure? Y/N" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-15.webp" alt="Room status" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-15.webp" alt="Device status" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/466;--strip-width:813.7931%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-15.webp" alt="My status busy" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/469;--strip-width:813.7931%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-15.webp" alt="Enter Workspace Code" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/469;--strip-width:813.7931%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-15.webp" alt="Enter Workspace Code" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-15.webp" alt="Your Workspaces" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:234/464;--strip-width:806.8376%;--screen-offset:-705.9829%"><img src="assets/case-formation/designs/row-15.webp" alt="Signing in loading WHITE" width="1888" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:9;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-16.webp" alt="Main menu" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-16.webp" alt="Invite a friend VIEW" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-16.webp" alt="Invite a friend ADD AN EMAIL" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-16.webp" alt="Invite a friend ADD SEVERAL EMAILS" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-16.webp" alt="Invite a friend MANY EMAILS VIEW" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-16.webp" alt="Sharing Visibillity - Teams" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-16.webp" alt="Fine Grained Location Sharing" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-16.webp" alt="Point customize  color" width="2124" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:915.5172%;--screen-offset:-813.7931%"><img src="assets/case-formation/designs/row-16.webp" alt="Point customize icon" width="2124" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:8;">
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-17.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-17.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-17.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-17.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-17.webp" alt="Tracked Object" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-17.webp" alt="Tracked Object Zone History" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-17.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-17.webp" alt="Date picker" width="1888" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-18.webp" alt="New messages incoming" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-18.webp" alt="New notification income" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-18.webp" alt="Location Sharing Notification" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-18.webp" alt="Map Location Sharing On" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-18.webp" alt="Map Location Sharing On" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-18.webp" alt="Create Tracked Object" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-18.webp" alt="Tracked Object Zone History" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-19.webp" alt="Main menu" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-19.webp" alt="Main menu" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-19.webp" alt="Notification center / notifications" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-19.webp" alt="Notification center / notifications" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-19.webp" alt="Notification center / notifications" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-19.webp" alt="Interface mockup" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-19.webp" alt="Interface mockup" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-20.webp" alt="Cluster on Map" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-20.webp" alt="Cluster list view" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-20.webp" alt="Interface mockup" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-20.webp" alt="Interface mockup" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-20.webp" alt="Cluster on Map" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-20.webp" alt="Task view" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-20.webp" alt="Secundary Menu" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:7;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-21.webp" alt="Cluster list view" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-21.webp" alt="Cluster Object Card" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-21.webp" alt="Interface mockup" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:712.0690%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-21.webp" alt="Interface mockup" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-21.webp" alt="Zone markers on Maps" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-21.webp" alt="Zones on Maps" width="1652" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:712.0690%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-21.webp" alt="Zones on Maps" width="1652" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  <ul class="formation-gallery-row" role="list" style="--cells:8;">
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:0.0000%"><img src="assets/case-formation/designs/row-22.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-101.7241%"><img src="assets/case-formation/designs/row-22.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-203.4483%"><img src="assets/case-formation/designs/row-22.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-305.1724%"><img src="assets/case-formation/designs/row-22.webp" alt="Zones on Maps" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-406.8966%"><img src="assets/case-formation/designs/row-22.webp" alt="Interface mockup" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-508.6207%"><img src="assets/case-formation/designs/row-22.webp" alt="Areas list view" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/464;--strip-width:813.7931%;--screen-offset:-610.3448%"><img src="assets/case-formation/designs/row-22.webp" alt="Zone Items list view" width="1888" height="504" loading="lazy" decoding="async"></li>
+    <li class="formation-screen" style="--screen-aspect:232/473;--strip-width:813.7931%;--screen-offset:-712.0690%"><img src="assets/case-formation/designs/row-22.webp" alt="Cluster Object Card" width="1888" height="504" loading="lazy" decoding="async"></li>
+  </ul>
+  </div>
+</section>
+<section class="case-section formation-ending" aria-labelledby="formation-ending-title">
+  <div class="formation-map" aria-hidden="true"><img src="assets/case-formation/75-36920.webp" width="1866" height="918" alt="" loading="lazy" decoding="async"></div>
+  <div class="formation-banner-layout">
+    <div class="formation-banner-copy"><h2 id="formation-ending-title">Thank you for attention</h2></div>
+    <figure class="formation-devices">
+  <img src="assets/case-formation/75-36924.webp" width="2240" height="2000" alt="Formation mobile app screen" loading="lazy" decoding="async">
+  <img src="assets/case-formation/75-36925.webp" width="2240" height="2000" alt="Formation workplace task app screen" loading="lazy" decoding="async">
+</figure>
+  </div>
+</section>
   </div></main>
+<template id="formation-motion-template">
+  <svg viewBox="0 0 1866 918" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <defs>
+
+      <linearGradient id="case-map-fade" x2="0" y2="1" gradientUnits="objectBoundingBox">
+        <stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".055" stop-color="white"/>
+        <stop offset=".92" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".05"/>
+      </linearGradient>
+      <mask id="case-map-edges"><rect width="1866" height="918" fill="url(#case-map-fade)"/></mask>
+      <path id="case-map-west" d="M224 1090V690H565V336H966V128H1445L1960 643"/>
+      <path id="case-map-mid" d="M-180 43L283 487H641V690H1134V411H1530V1100"/>
+      <path id="case-map-east" d="M941 1100V838H1224L1460 601H1714V-180"/>
+      <path id="case-map-north" d="M1764 -160V286H2180"/>
+    </defs>
+    <g mask="url(#case-map-edges)">
+
+      <g class="map-trails">
+        <use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/>
+        <g class="map-signals"><use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/></g>
+      </g>
+      <g class="map-marker">
+        <g>
+          <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
+          <animateMotion dur="29s" begin="-9s" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
+        </g>
+        <g>
+          <rect class="map-marker-bar" x="-26" y="-6" width="52" height="12" rx="3"/>
+          <animateMotion dur="34s" begin="-24s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
+        </g>
+        <g>
+          <rect class="map-marker-bar" x="-25" y="-6" width="50" height="12" rx="3"/>
+          <animateMotion dur="27s" begin="-10s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
+        </g>
+        <g>
+          <circle class="map-marker-halo" r="19"/><circle class="map-marker-core" r="8"/>
+          <animateMotion dur="33s" begin="-17s" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
+        </g>
+        <g>
+          <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
+          <animateMotion dur="25s" begin="-5s" repeatCount="indefinite"><mpath href="#case-map-east"/></animateMotion>
+        </g>
+        <g>
+          <rect class="map-marker-bar" x="-22" y="-5" width="44" height="10" rx="2"/>
+          <animateMotion dur="24s" begin="-12s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-north"/></animateMotion>
+        </g>
+      </g>
+    </g>
+  </svg>
+</template>
 </body>
 </html>
