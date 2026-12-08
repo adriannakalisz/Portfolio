@@ -420,3 +420,83 @@ body.case-thunderpick {
   .th-bg-80-59285 { inline-size:min(15.85vw,99.4px); }
   .th-bg-80-59308 { inset-block-start:min(14.18vw,88.91px); }
 }
+
+/* Revised introductory copy and complete Figma specimens. */
+.th-hero .th-cover {
+  position:absolute;
+  inset:0 0 auto;
+  min-block-size:380px;
+}
+.th-hero-intro {
+  position:relative;
+  display:grid;
+  justify-items:start;
+  gap:clamp(12px,1.3vw,20px);
+  padding-block:clamp(28px,6.6vw,124px) clamp(24px,3vw,46px);
+}
+.th-hero-intro .th-hero-logo {
+  position:relative;
+  inset:auto;
+  inline-size:min(100%,672px);
+}
+.th-hero-intro p {
+  margin:0;
+  max-inline-size:586px;
+  color:#bebebe;
+  line-height:1.8125;
+}
+.th-hero-tags {
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.th-hero-tags li {
+  padding:6px;
+  border:1px solid #0c111b;
+  border-radius:6px;
+  background:#232731;
+  color:#bebebe;
+  line-height:29px;
+}
+.th-hero .th-hero-platform {
+  position:relative;
+  inline-size:100%;
+  display:grid;
+  grid-template-columns:minmax(0,320fr) minmax(0,960fr);
+  align-items:end;
+  gap:clamp(8px,1.4vw,24px);
+}
+.th-hero-mobile {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:end;
+  gap:clamp(6px,1vw,18px);
+}
+.th-hero-mobile img:nth-child(2) { margin-block-end:15%; }
+.th-hero-platform img,.th-betting-figure img {
+  display:block;
+  inline-size:100%;
+  block-size:auto;
+}
+#task .th-chapter-head { text-align:end; }
+#task .th-chapter-head p { margin-inline-start:auto; }
+#betting .th-betting-row {
+  grid-template-columns:minmax(0,41fr) minmax(0,59fr);
+}
+#betting .th-chapter-head { container-type:inline-size; }
+#betting .th-chapter-head h2 {
+  font-size:clamp(36px,24cqi,200px);
+  overflow-wrap:normal;
+  white-space:nowrap;
+}
+.th-betting-figure { margin:0; inline-size:100%; min-inline-size:0; }
+@media (max-width:760px) {
+  #betting .th-betting-row,.th-hero .th-hero-platform {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .th-hero-platform > img { grid-row:1; }
+  .th-hero-mobile { inline-size:min(70%,340px); justify-self:center; }
+}
