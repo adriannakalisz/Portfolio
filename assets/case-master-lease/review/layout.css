@@ -341,3 +341,71 @@
   }
   .lease-designs-copy,.lease-designs-art { grid-area:auto;margin-inline-start:0;max-width:none; }
 }
+
+/* The enlarged artwork is a left-anchored backdrop, independent of the content gutter. */
+.lease-case .lease-hero { position:relative; }
+.lease-hero-layout { isolation:auto; }
+.lease-hero-art { overflow:clip;z-index:auto; }
+.lease-hero-copy { position:relative;z-index:1; }
+.lease-composition .lease-hero-art > img {
+  width:var(--lease-hero-zoom);
+  max-width:none;
+}
+.lease-pair--role .lease-pair-layout { max-width:1700px; }
+.lease-pair--role .lease-upright { width:min(100%,635px); }
+.lease-pair--role .lease-perspective { width:min(100%,1425px); }
+@media (min-width:1001px) {
+  .lease-hero-layout { min-height:clamp(650px,70vw,1340px); }
+  .lease-hero-copy { padding-top:clamp(45px,10vw,190px); }
+  .lease-hero-art {
+    --lease-hero-zoom:calc(min(150vw,2880px) - 3 * var(--case-gutter));
+    position:absolute;
+    inset-block:0;
+    inset-inline-start:min(0px,calc((1920px - 100vw) / 2));
+    width:72vw;
+    max-width:none;
+    mask-image:linear-gradient(to right,#000 0 74%,transparent 100%);
+  }
+  .lease-composition .lease-hero-art > img {
+    position:absolute;
+    inset-inline-start:0;
+    inset-block-start:50%;
+    transform:translateY(-56%);
+  }
+}
+@media (max-width:1000px) {
+  .lease-hero-art {
+    --lease-hero-zoom:min(200vw - 4 * var(--case-gutter),1680px);
+    position:relative;
+    width:calc(100% + 2 * var(--case-gutter));
+    max-width:none;
+    margin-inline:calc(-1 * var(--case-gutter));
+    height:clamp(365px,100vw,730px);
+  }
+  .lease-composition .lease-hero-art > img {
+    position:absolute;
+    inset-inline-start:0;
+    inset-block-start:50%;
+    transform:translateY(-56%);
+  }
+}
+@media (max-width:700px) {
+  .lease-pair--role .lease-upright { width:min(100%,410px); }
+  .lease-pair--role .lease-perspective { width:min(100%,700px); }
+}
+.lease-composition.lease-hero .lease-hero-layout { position:static;isolation:auto; }
+@media (min-width:1001px) {
+  .lease-hero-art {
+    width:min(72vw,calc(50vw + 380px));
+    mask-image:linear-gradient(to right,#000 0 74%,transparent 100%),
+               linear-gradient(to bottom,#000 0 85%,transparent 100%);
+    mask-composite:intersect;
+  }
+}
+@media (max-width:1000px) {
+  .lease-hero-art { mask-image:linear-gradient(to bottom,#000 0 84%,transparent 100%); }
+}
+.lease-pair--role .lease-pair-layout {
+  padding-inline:clamp(12px,2.4vw,48px);
+  column-gap:clamp(8px,1vw,22px);
+}
