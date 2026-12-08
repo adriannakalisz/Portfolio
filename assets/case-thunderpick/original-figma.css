@@ -1,0 +1,2277 @@
+/* Scoped, scaled design utilities for the original Thunderpick specimens. */
+.th-figma.th-figma .pointer-events-none {
+    pointer-events: none
+}
+.th-figma.th-figma .absolute {
+    position: absolute
+}
+.th-figma.th-figma .relative {
+    position: relative
+}
+.th-figma.th-figma .inset-0 {
+    inset: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .inset-\[-1px_0_0_0\] {
+    inset: calc(-1 * var(--design-px)) 0 0 0
+}
+.th-figma.th-figma .left-0 {
+    left: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .left-\[-0\.61\%\] {
+    left: -0.61%
+}
+.th-figma.th-figma .left-\[-228\.12\%\] {
+    left: -228.12%
+}
+.th-figma.th-figma .left-\[1002\.26px\] {
+    left: calc(1002.26 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1015\.64px\] {
+    left: calc(1015.64 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1025px\] {
+    left: calc(1025 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1027px\] {
+    left: calc(1027 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1031px\] {
+    left: calc(1031 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1032px\] {
+    left: calc(1032 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1036\.89px\] {
+    left: calc(1036.89 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1040px\] {
+    left: calc(1040 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1051\.5px\] {
+    left: calc(1051.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1072px\] {
+    left: calc(1072 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1073px\] {
+    left: calc(1073 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1090\.5px\] {
+    left: calc(1090.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1092px\] {
+    left: calc(1092 * var(--design-px))
+}
+.th-figma.th-figma .left-\[10px\] {
+    left: calc(10 * var(--design-px))
+}
+.th-figma.th-figma .left-\[112\.76px\] {
+    left: calc(112.76 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1125\.26px\] {
+    left: calc(1125.26 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1131\.11px\] {
+    left: calc(1131.11 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1144\.96px\] {
+    left: calc(1144.96 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1148\.6px\] {
+    left: calc(1148.6 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1152px\] {
+    left: calc(1152 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1158px\] {
+    left: calc(1158 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1165\.67px\] {
+    left: calc(1165.67 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1167px\] {
+    left: calc(1167 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1171px\] {
+    left: calc(1171 * var(--design-px))
+}
+.th-figma.th-figma .left-\[117px\] {
+    left: calc(117 * var(--design-px))
+}
+.th-figma.th-figma .left-\[118\.61px\] {
+    left: calc(118.61 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1184px\] {
+    left: calc(1184 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1194px\] {
+    left: calc(1194 * var(--design-px))
+}
+.th-figma.th-figma .left-\[11px\] {
+    left: calc(11 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1200\.02px\] {
+    left: calc(1200.02 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1206\.42px\] {
+    left: calc(1206.42 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1219\.83px\] {
+    left: calc(1219.83 * var(--design-px))
+}
+.th-figma.th-figma .left-\[121px\] {
+    left: calc(121 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1240\.63px\] {
+    left: calc(1240.63 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1247px\] {
+    left: calc(1247 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1249px\] {
+    left: calc(1249 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1250px\] {
+    left: calc(1250 * var(--design-px))
+}
+.th-figma.th-figma .left-\[125px\] {
+    left: calc(125 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1283\.1px\] {
+    left: calc(1283.1 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1284\.1px\] {
+    left: calc(1284.1 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1291\.5px\] {
+    left: calc(1291.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1292\.6px\] {
+    left: calc(1292.6 * var(--design-px))
+}
+.th-figma.th-figma .left-\[129px\] {
+    left: calc(129 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1308\.11px\] {
+    left: calc(1308.11 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1311\.41px\] {
+    left: calc(1311.41 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1313\.6px\] {
+    left: calc(1313.6 * var(--design-px))
+}
+.th-figma.th-figma .left-\[132\.46px\] {
+    left: calc(132.46 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1324\.88px\] {
+    left: calc(1324.88 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1330\.76px\] {
+    left: calc(1330.76 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1344\.14px\] {
+    left: calc(1344.14 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1347\.41px\] {
+    left: calc(1347.41 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1361\.1px\] {
+    left: calc(1361.1 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1365\.39px\] {
+    left: calc(1365.39 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1377px\] {
+    left: calc(1377 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1381px\] {
+    left: calc(1381 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1394px\] {
+    left: calc(1394 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1412\.83px\] {
+    left: calc(1412.83 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1418px\] {
+    left: calc(1418 * var(--design-px))
+}
+.th-figma.th-figma .left-\[142\.5px\] {
+    left: calc(142.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1432\.42px\] {
+    left: calc(1432.42 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1456\.47px\] {
+    left: calc(1456.47 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1460px\] {
+    left: calc(1460 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1482px\] {
+    left: calc(1482 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1487\.6px\] {
+    left: calc(1487.6 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1488px\] {
+    left: calc(1488 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1505px\] {
+    left: calc(1505 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1507px\] {
+    left: calc(1507 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1518\.22px\] {
+    left: calc(1518.22 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1518\.99px\] {
+    left: calc(1518.99 * var(--design-px))
+}
+.th-figma.th-figma .left-\[153\.17px\] {
+    left: calc(153.17 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1551\.47px\] {
+    left: calc(1551.47 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1570px\] {
+    left: calc(1570 * var(--design-px))
+}
+.th-figma.th-figma .left-\[159px\] {
+    left: calc(159 * var(--design-px))
+}
+.th-figma.th-figma .left-\[15px\] {
+    left: calc(15 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1643px\] {
+    left: calc(1643 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1647\.5px\] {
+    left: calc(1647.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1657px\] {
+    left: calc(1657 * var(--design-px))
+}
+.th-figma.th-figma .left-\[16px\] {
+    left: calc(16 * var(--design-px))
+}
+.th-figma.th-figma .left-\[170px\] {
+    left: calc(170 * var(--design-px))
+}
+.th-figma.th-figma .left-\[171px\] {
+    left: calc(171 * var(--design-px))
+}
+.th-figma.th-figma .left-\[172px\] {
+    left: calc(172 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1731px\] {
+    left: calc(1731 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1749px\] {
+    left: calc(1749 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1761\.23px\] {
+    left: calc(1761.23 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1761\.42px\] {
+    left: calc(1761.42 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1766px\] {
+    left: calc(1766 * var(--design-px))
+}
+.th-figma.th-figma .left-\[177px\] {
+    left: calc(177 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1781\.53px\] {
+    left: calc(1781.53 * var(--design-px))
+}
+.th-figma.th-figma .left-\[1814px\] {
+    left: calc(1814 * var(--design-px))
+}
+.th-figma.th-figma .left-\[182\.52px\] {
+    left: calc(182.52 * var(--design-px))
+}
+.th-figma.th-figma .left-\[185px\] {
+    left: calc(185 * var(--design-px))
+}
+.th-figma.th-figma .left-\[187px\] {
+    left: calc(187 * var(--design-px))
+}
+.th-figma.th-figma .left-\[189\.84px\] {
+    left: calc(189.84 * var(--design-px))
+}
+.th-figma.th-figma .left-\[192px\] {
+    left: calc(192 * var(--design-px))
+}
+.th-figma.th-figma .left-\[202px\] {
+    left: calc(202 * var(--design-px))
+}
+.th-figma.th-figma .left-\[204\.87px\] {
+    left: calc(204.87 * var(--design-px))
+}
+.th-figma.th-figma .left-\[209px\] {
+    left: calc(209 * var(--design-px))
+}
+.th-figma.th-figma .left-\[221px\] {
+    left: calc(221 * var(--design-px))
+}
+.th-figma.th-figma .left-\[226px\] {
+    left: calc(226 * var(--design-px))
+}
+.th-figma.th-figma .left-\[228px\] {
+    left: calc(228 * var(--design-px))
+}
+.th-figma.th-figma .left-\[234px\] {
+    left: calc(234 * var(--design-px))
+}
+.th-figma.th-figma .left-\[235px\] {
+    left: calc(235 * var(--design-px))
+}
+.th-figma.th-figma .left-\[240px\] {
+    left: calc(240 * var(--design-px))
+}
+.th-figma.th-figma .left-\[263\.5px\] {
+    left: calc(263.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[263px\] {
+    left: calc(263 * var(--design-px))
+}
+.th-figma.th-figma .left-\[272px\] {
+    left: calc(272 * var(--design-px))
+}
+.th-figma.th-figma .left-\[273px\] {
+    left: calc(273 * var(--design-px))
+}
+.th-figma.th-figma .left-\[279px\] {
+    left: calc(279 * var(--design-px))
+}
+.th-figma.th-figma .left-\[312\.38px\] {
+    left: calc(312.38 * var(--design-px))
+}
+.th-figma.th-figma .left-\[315\.97px\] {
+    left: calc(315.97 * var(--design-px))
+}
+.th-figma.th-figma .left-\[318\.26px\] {
+    left: calc(318.26 * var(--design-px))
+}
+.th-figma.th-figma .left-\[324px\] {
+    left: calc(324 * var(--design-px))
+}
+.th-figma.th-figma .left-\[325px\] {
+    left: calc(325 * var(--design-px))
+}
+.th-figma.th-figma .left-\[331\.64px\] {
+    left: calc(331.64 * var(--design-px))
+}
+.th-figma.th-figma .left-\[335px\] {
+    left: calc(335 * var(--design-px))
+}
+.th-figma.th-figma .left-\[352\.89px\] {
+    left: calc(352.89 * var(--design-px))
+}
+.th-figma.th-figma .left-\[356px\] {
+    left: calc(356 * var(--design-px))
+}
+.th-figma.th-figma .left-\[361\.5px\] {
+    left: calc(361.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[366\.2px\] {
+    left: calc(366.2 * var(--design-px))
+}
+.th-figma.th-figma .left-\[366px\] {
+    left: calc(366 * var(--design-px))
+}
+.th-figma.th-figma .left-\[376\.5px\] {
+    left: calc(376.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[382\.5px\] {
+    left: calc(382.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[384px\] {
+    left: calc(384 * var(--design-px))
+}
+.th-figma.th-figma .left-\[385px\] {
+    left: calc(385 * var(--design-px))
+}
+.th-figma.th-figma .left-\[393px\] {
+    left: calc(393 * var(--design-px))
+}
+.th-figma.th-figma .left-\[396px\] {
+    left: calc(396 * var(--design-px))
+}
+.th-figma.th-figma .left-\[40px\] {
+    left: calc(40 * var(--design-px))
+}
+.th-figma.th-figma .left-\[411px\] {
+    left: calc(411 * var(--design-px))
+}
+.th-figma.th-figma .left-\[414\.21px\] {
+    left: calc(414.21 * var(--design-px))
+}
+.th-figma.th-figma .left-\[433px\] {
+    left: calc(433 * var(--design-px))
+}
+.th-figma.th-figma .left-\[439px\] {
+    left: calc(439 * var(--design-px))
+}
+.th-figma.th-figma .left-\[445\.5px\] {
+    left: calc(445.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[447\.5px\] {
+    left: calc(447.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[454px\] {
+    left: calc(454 * var(--design-px))
+}
+.th-figma.th-figma .left-\[466\.5px\] {
+    left: calc(466.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[477\.93px\] {
+    left: calc(477.93 * var(--design-px))
+}
+.th-figma.th-figma .left-\[478\.5px\] {
+    left: calc(478.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[487px\] {
+    left: calc(487 * var(--design-px))
+}
+.th-figma.th-figma .left-\[494px\] {
+    left: calc(494 * var(--design-px))
+}
+.th-figma.th-figma .left-\[495px\] {
+    left: calc(495 * var(--design-px))
+}
+.th-figma.th-figma .left-\[504px\] {
+    left: calc(504 * var(--design-px))
+}
+.th-figma.th-figma .left-\[510\.7px\] {
+    left: calc(510.7 * var(--design-px))
+}
+.th-figma.th-figma .left-\[512px\] {
+    left: calc(512 * var(--design-px))
+}
+.th-figma.th-figma .left-\[515px\] {
+    left: calc(515 * var(--design-px))
+}
+.th-figma.th-figma .left-\[516\.07px\] {
+    left: calc(516.07 * var(--design-px))
+}
+.th-figma.th-figma .left-\[516\.1px\] {
+    left: calc(516.1 * var(--design-px))
+}
+.th-figma.th-figma .left-\[521px\] {
+    left: calc(521 * var(--design-px))
+}
+.th-figma.th-figma .left-\[522\.41px\] {
+    left: calc(522.41 * var(--design-px))
+}
+.th-figma.th-figma .left-\[524px\] {
+    left: calc(524 * var(--design-px))
+}
+.th-figma.th-figma .left-\[535\.73px\] {
+    left: calc(535.73 * var(--design-px))
+}
+.th-figma.th-figma .left-\[548px\] {
+    left: calc(548 * var(--design-px))
+}
+.th-figma.th-figma .left-\[556\.87px\] {
+    left: calc(556.87 * var(--design-px))
+}
+.th-figma.th-figma .left-\[562px\] {
+    left: calc(562 * var(--design-px))
+}
+.th-figma.th-figma .left-\[587px\] {
+    left: calc(587 * var(--design-px))
+}
+.th-figma.th-figma .left-\[598px\] {
+    left: calc(598 * var(--design-px))
+}
+.th-figma.th-figma .left-\[59px\] {
+    left: calc(59 * var(--design-px))
+}
+.th-figma.th-figma .left-\[61px\] {
+    left: calc(61 * var(--design-px))
+}
+.th-figma.th-figma .left-\[639px\] {
+    left: calc(639 * var(--design-px))
+}
+.th-figma.th-figma .left-\[642px\] {
+    left: calc(642 * var(--design-px))
+}
+.th-figma.th-figma .left-\[648px\] {
+    left: calc(648 * var(--design-px))
+}
+.th-figma.th-figma .left-\[649\.5px\] {
+    left: calc(649.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[657\.45px\] {
+    left: calc(657.45 * var(--design-px))
+}
+.th-figma.th-figma .left-\[657px\] {
+    left: calc(657 * var(--design-px))
+}
+.th-figma.th-figma .left-\[673px\] {
+    left: calc(673 * var(--design-px))
+}
+.th-figma.th-figma .left-\[674px\] {
+    left: calc(674 * var(--design-px))
+}
+.th-figma.th-figma .left-\[679\.5px\] {
+    left: calc(679.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[682\.76px\] {
+    left: calc(682.76 * var(--design-px))
+}
+.th-figma.th-figma .left-\[685\.5px\] {
+    left: calc(685.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[688\.61px\] {
+    left: calc(688.61 * var(--design-px))
+}
+.th-figma.th-figma .left-\[693px\] {
+    left: calc(693 * var(--design-px))
+}
+.th-figma.th-figma .left-\[701\.27px\] {
+    left: calc(701.27 * var(--design-px))
+}
+.th-figma.th-figma .left-\[702\.46px\] {
+    left: calc(702.46 * var(--design-px))
+}
+.th-figma.th-figma .left-\[708px\] {
+    left: calc(708 * var(--design-px))
+}
+.th-figma.th-figma .left-\[722px\] {
+    left: calc(722 * var(--design-px))
+}
+.th-figma.th-figma .left-\[723\.17px\] {
+    left: calc(723.17 * var(--design-px))
+}
+.th-figma.th-figma .left-\[729px\] {
+    left: calc(729 * var(--design-px))
+}
+.th-figma.th-figma .left-\[72px\] {
+    left: calc(72 * var(--design-px))
+}
+.th-figma.th-figma .left-\[744px\] {
+    left: calc(744 * var(--design-px))
+}
+.th-figma.th-figma .left-\[748\.5px\] {
+    left: calc(748.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[748px\] {
+    left: calc(748 * var(--design-px))
+}
+.th-figma.th-figma .left-\[75\.84px\] {
+    left: calc(75.84 * var(--design-px))
+}
+.th-figma.th-figma .left-\[754px\] {
+    left: calc(754 * var(--design-px))
+}
+.th-figma.th-figma .left-\[75px\] {
+    left: calc(75 * var(--design-px))
+}
+.th-figma.th-figma .left-\[763\.5px\] {
+    left: calc(763.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[781px\] {
+    left: calc(781 * var(--design-px))
+}
+.th-figma.th-figma .left-\[783px\] {
+    left: calc(783 * var(--design-px))
+}
+.th-figma.th-figma .left-\[789px\] {
+    left: calc(789 * var(--design-px))
+}
+.th-figma.th-figma .left-\[79\.5px\] {
+    left: calc(79.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[796\.76px\] {
+    left: calc(796.76 * var(--design-px))
+}
+.th-figma.th-figma .left-\[7px\] {
+    left: calc(7 * var(--design-px))
+}
+.th-figma.th-figma .left-\[802\.61px\] {
+    left: calc(802.61 * var(--design-px))
+}
+.th-figma.th-figma .left-\[816\.46px\] {
+    left: calc(816.46 * var(--design-px))
+}
+.th-figma.th-figma .left-\[832px\] {
+    left: calc(832 * var(--design-px))
+}
+.th-figma.th-figma .left-\[837\.17px\] {
+    left: calc(837.17 * var(--design-px))
+}
+.th-figma.th-figma .left-\[84\.2px\] {
+    left: calc(84.2 * var(--design-px))
+}
+.th-figma.th-figma .left-\[844px\] {
+    left: calc(844 * var(--design-px))
+}
+.th-figma.th-figma .left-\[845px\] {
+    left: calc(845 * var(--design-px))
+}
+.th-figma.th-figma .left-\[849px\] {
+    left: calc(849 * var(--design-px))
+}
+.th-figma.th-figma .left-\[855px\] {
+    left: calc(855 * var(--design-px))
+}
+.th-figma.th-figma .left-\[870px\] {
+    left: calc(870 * var(--design-px))
+}
+.th-figma.th-figma .left-\[871px\] {
+    left: calc(871 * var(--design-px))
+}
+.th-figma.th-figma .left-\[882\.38px\] {
+    left: calc(882.38 * var(--design-px))
+}
+.th-figma.th-figma .left-\[883px\] {
+    left: calc(883 * var(--design-px))
+}
+.th-figma.th-figma .left-\[888\.26px\] {
+    left: calc(888.26 * var(--design-px))
+}
+.th-figma.th-figma .left-\[896\.5px\] {
+    left: calc(896.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[901\.64px\] {
+    left: calc(901.64 * var(--design-px))
+}
+.th-figma.th-figma .left-\[91\.37px\] {
+    left: calc(91.37 * var(--design-px))
+}
+.th-figma.th-figma .left-\[915px\] {
+    left: calc(915 * var(--design-px))
+}
+.th-figma.th-figma .left-\[922\.89px\] {
+    left: calc(922.89 * var(--design-px))
+}
+.th-figma.th-figma .left-\[92px\] {
+    left: calc(92 * var(--design-px))
+}
+.th-figma.th-figma .left-\[94\.5px\] {
+    left: calc(94.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[947\.67px\] {
+    left: calc(947.67 * var(--design-px))
+}
+.th-figma.th-figma .left-\[94px\] {
+    left: calc(94 * var(--design-px))
+}
+.th-figma.th-figma .left-\[951px\] {
+    left: calc(951 * var(--design-px))
+}
+.th-figma.th-figma .left-\[952px\] {
+    left: calc(952 * var(--design-px))
+}
+.th-figma.th-figma .left-\[963px\] {
+    left: calc(963 * var(--design-px))
+}
+.th-figma.th-figma .left-\[96px\] {
+    left: calc(96 * var(--design-px))
+}
+.th-figma.th-figma .left-\[979px\] {
+    left: calc(979 * var(--design-px))
+}
+.th-figma.th-figma .left-\[988\.5px\] {
+    left: calc(988.5 * var(--design-px))
+}
+.th-figma.th-figma .left-\[996\.38px\] {
+    left: calc(996.38 * var(--design-px))
+}
+.th-figma.th-figma .left-\[998px\] {
+    left: calc(998 * var(--design-px))
+}
+.th-figma.th-figma .left-px {
+    left: calc(1 * var(--design-px))
+}
+.th-figma.th-figma .top-0 {
+    top: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .top-\[-0\.67\%\] {
+    top: -0.67%
+}
+.th-figma.th-figma .top-\[-107\.45\%\] {
+    top: -107.45%
+}
+.th-figma.th-figma .top-\[1\.51px\] {
+    top: calc(1.51 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1008\.07px\] {
+    top: calc(1008.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1011\.07px\] {
+    top: calc(1011.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1014\.07px\] {
+    top: calc(1014.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[101px\] {
+    top: calc(101 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1022\.07px\] {
+    top: calc(1022.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1024\.64px\] {
+    top: calc(1024.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1054\.07px\] {
+    top: calc(1054.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[105px\] {
+    top: calc(105 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1060\.1px\] {
+    top: calc(1060.1 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1065\.07px\] {
+    top: calc(1065.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1072\.07px\] {
+    top: calc(1072.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1074\.14px\] {
+    top: calc(1074.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1078\.64px\] {
+    top: calc(1078.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[108\.14px\] {
+    top: calc(108.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1083\.07px\] {
+    top: calc(1083.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[108px\] {
+    top: calc(108 * var(--design-px))
+}
+.th-figma.th-figma .top-\[111\.07px\] {
+    top: calc(111.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1150\.64px\] {
+    top: calc(1150.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[117\.07px\] {
+    top: calc(117.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1204\.64px\] {
+    top: calc(1204.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1209\.14px\] {
+    top: calc(1209.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[123\.07px\] {
+    top: calc(123.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[124\.07px\] {
+    top: calc(124.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[126\.14px\] {
+    top: calc(126.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[128\.07px\] {
+    top: calc(128.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[131px\] {
+    top: calc(131 * var(--design-px))
+}
+.th-figma.th-figma .top-\[135\.07px\] {
+    top: calc(135.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[136px\] {
+    top: calc(136 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1380\.14px\] {
+    top: calc(1380.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[140px\] {
+    top: calc(140 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1431\.14px\] {
+    top: calc(1431.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1432\.64px\] {
+    top: calc(1432.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[143px\] {
+    top: calc(143 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1446\.14px\] {
+    top: calc(1446.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1480\.64px\] {
+    top: calc(1480.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1488\.14px\] {
+    top: calc(1488.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1489\.64px\] {
+    top: calc(1489.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1495\.64px\] {
+    top: calc(1495.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[150\.14px\] {
+    top: calc(150.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[153\.13px\] {
+    top: calc(153.13 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1533\.14px\] {
+    top: calc(1533.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1548\.14px\] {
+    top: calc(1548.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[157\.07px\] {
+    top: calc(157.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[165\.14px\] {
+    top: calc(165.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[166\.13px\] {
+    top: calc(166.13 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1669\.64px\] {
+    top: calc(1669.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[168\.14px\] {
+    top: calc(168.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[169\.07px\] {
+    top: calc(169.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[171\.07px\] {
+    top: calc(171.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[171px\] {
+    top: calc(171 * var(--design-px))
+}
+.th-figma.th-figma .top-\[173\.07px\] {
+    top: calc(173.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1734\.14px\] {
+    top: calc(1734.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[174\.07px\] {
+    top: calc(174.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[175px\] {
+    top: calc(175 * var(--design-px))
+}
+.th-figma.th-figma .top-\[176\.07px\] {
+    top: calc(176.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[178px\] {
+    top: calc(178 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1801\.64px\] {
+    top: calc(1801.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[183\.14px\] {
+    top: calc(183.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1849\.64px\] {
+    top: calc(1849.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1864\.64px\] {
+    top: calc(1864.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[188\.07px\] {
+    top: calc(188.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1899\.14px\] {
+    top: calc(1899.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[190\.07px\] {
+    top: calc(190.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1914\.14px\] {
+    top: calc(1914.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1921\.06px\] {
+    top: calc(1921.06 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1947\.14px\] {
+    top: calc(1947.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1951\.64px\] {
+    top: calc(1951.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1966\.64px\] {
+    top: calc(1966.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[1973\.56px\] {
+    top: calc(1973.56 * var(--design-px))
+}
+.th-figma.th-figma .top-\[198\.07px\] {
+    top: calc(198.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[201px\] {
+    top: calc(201 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2034\.14px\] {
+    top: calc(2034.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[206px\] {
+    top: calc(206 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2097\.14px\] {
+    top: calc(2097.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[210\.07px\] {
+    top: calc(210.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2100\.14px\] {
+    top: calc(2100.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[210px\] {
+    top: calc(210 * var(--design-px))
+}
+.th-figma.th-figma .top-\[211\.07px\] {
+    top: calc(211.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[213px\] {
+    top: calc(213 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2175\.14px\] {
+    top: calc(2175.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2178\.14px\] {
+    top: calc(2178.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[222\.14px\] {
+    top: calc(222.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2227\.64px\] {
+    top: calc(2227.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2253\.14px\] {
+    top: calc(2253.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2256\.14px\] {
+    top: calc(2256.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2267\.45px\] {
+    top: calc(2267.45 * var(--design-px))
+}
+.th-figma.th-figma .top-\[226px\] {
+    top: calc(226 * var(--design-px))
+}
+.th-figma.th-figma .top-\[228\.07px\] {
+    top: calc(228.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2367\.14px\] {
+    top: calc(2367.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[238\.07px\] {
+    top: calc(238.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[239\.07px\] {
+    top: calc(239.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[240\.14px\] {
+    top: calc(240.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2421\.14px\] {
+    top: calc(2421.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[244\.07px\] {
+    top: calc(244.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2488\.64px\] {
+    top: calc(2488.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2490\.14px\] {
+    top: calc(2490.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2494\.64px\] {
+    top: calc(2494.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2496\.14px\] {
+    top: calc(2496.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2497\.64px\] {
+    top: calc(2497.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2499\.14px\] {
+    top: calc(2499.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2500\.5px\] {
+    top: calc(2500.5 * var(--design-px))
+}
+.th-figma.th-figma .top-\[255\.07px\] {
+    top: calc(255.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[265\.07px\] {
+    top: calc(265.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[268\.64px\] {
+    top: calc(268.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[26px\] {
+    top: calc(26 * var(--design-px))
+}
+.th-figma.th-figma .top-\[278\.07px\] {
+    top: calc(278.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[279\.14px\] {
+    top: calc(279.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[280\.07px\] {
+    top: calc(280.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[284\.07px\] {
+    top: calc(284.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[285\.07px\] {
+    top: calc(285.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[286\.64px\] {
+    top: calc(286.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[287\.07px\] {
+    top: calc(287.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[292\.07px\] {
+    top: calc(292.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[294\.07px\] {
+    top: calc(294.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[297\.14px\] {
+    top: calc(297.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[2px\] {
+    top: calc(2 * var(--design-px))
+}
+.th-figma.th-figma .top-\[300\.07px\] {
+    top: calc(300.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[313\.07px\] {
+    top: calc(313.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[315\.07px\] {
+    top: calc(315.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[328\.07px\] {
+    top: calc(328.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[33px\] {
+    top: calc(33 * var(--design-px))
+}
+.th-figma.th-figma .top-\[342\.07px\] {
+    top: calc(342.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[342\.14px\] {
+    top: calc(342.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[34px\] {
+    top: calc(34 * var(--design-px))
+}
+.th-figma.th-figma .top-\[360\.14px\] {
+    top: calc(360.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[367px\] {
+    top: calc(367 * var(--design-px))
+}
+.th-figma.th-figma .top-\[369px\] {
+    top: calc(369 * var(--design-px))
+}
+.th-figma.th-figma .top-\[370px\] {
+    top: calc(370 * var(--design-px))
+}
+.th-figma.th-figma .top-\[391\.64px\] {
+    top: calc(391.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[393px\] {
+    top: calc(393 * var(--design-px))
+}
+.th-figma.th-figma .top-\[395\.07px\] {
+    top: calc(395.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[396\.14px\] {
+    top: calc(396.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[3px\] {
+    top: calc(3 * var(--design-px))
+}
+.th-figma.th-figma .top-\[401px\] {
+    top: calc(401 * var(--design-px))
+}
+.th-figma.th-figma .top-\[409\.64px\] {
+    top: calc(409.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[414\.14px\] {
+    top: calc(414.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[42\.14px\] {
+    top: calc(42.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[426\.07px\] {
+    top: calc(426.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[428px\] {
+    top: calc(428 * var(--design-px))
+}
+.th-figma.th-figma .top-\[433px\] {
+    top: calc(433 * var(--design-px))
+}
+.th-figma.th-figma .top-\[437px\] {
+    top: calc(437 * var(--design-px))
+}
+.th-figma.th-figma .top-\[440px\] {
+    top: calc(440 * var(--design-px))
+}
+.th-figma.th-figma .top-\[468\.14px\] {
+    top: calc(468.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[468px\] {
+    top: calc(468 * var(--design-px))
+}
+.th-figma.th-figma .top-\[472px\] {
+    top: calc(472 * var(--design-px))
+}
+.th-figma.th-figma .top-\[475\.07px\] {
+    top: calc(475.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[475px\] {
+    top: calc(475 * var(--design-px))
+}
+.th-figma.th-figma .top-\[482\.07px\] {
+    top: calc(482.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[484\.07px\] {
+    top: calc(484.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[486\.14px\] {
+    top: calc(486.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[489px\] {
+    top: calc(489 * var(--design-px))
+}
+.th-figma.th-figma .top-\[497\.07px\] {
+    top: calc(497.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[498px\] {
+    top: calc(498 * var(--design-px))
+}
+.th-figma.th-figma .top-\[503px\] {
+    top: calc(503 * var(--design-px))
+}
+.th-figma.th-figma .top-\[505\.07px\] {
+    top: calc(505.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[507px\] {
+    top: calc(507 * var(--design-px))
+}
+.th-figma.th-figma .top-\[51\.07px\] {
+    top: calc(51.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[510px\] {
+    top: calc(510 * var(--design-px))
+}
+.th-figma.th-figma .top-\[512\.07px\] {
+    top: calc(512.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[513\.07px\] {
+    top: calc(513.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[513px\] {
+    top: calc(513 * var(--design-px))
+}
+.th-figma.th-figma .top-\[515px\] {
+    top: calc(515 * var(--design-px))
+}
+.th-figma.th-figma .top-\[522\.13px\] {
+    top: calc(522.13 * var(--design-px))
+}
+.th-figma.th-figma .top-\[522\.14px\] {
+    top: calc(522.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[523\.5px\] {
+    top: calc(523.5 * var(--design-px))
+}
+.th-figma.th-figma .top-\[526\.64px\] {
+    top: calc(526.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[528\.5px\] {
+    top: calc(528.5 * var(--design-px))
+}
+.th-figma.th-figma .top-\[529px\] {
+    top: calc(529 * var(--design-px))
+}
+.th-figma.th-figma .top-\[530\.07px\] {
+    top: calc(530.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[531px\] {
+    top: calc(531 * var(--design-px))
+}
+.th-figma.th-figma .top-\[536\.07px\] {
+    top: calc(536.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[537\.07px\] {
+    top: calc(537.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[538\.07px\] {
+    top: calc(538.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[538px\] {
+    top: calc(538 * var(--design-px))
+}
+.th-figma.th-figma .top-\[540\.14px\] {
+    top: calc(540.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[542px\] {
+    top: calc(542 * var(--design-px))
+}
+.th-figma.th-figma .top-\[544\.64px\] {
+    top: calc(544.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[545px\] {
+    top: calc(545 * var(--design-px))
+}
+.th-figma.th-figma .top-\[549\.07px\] {
+    top: calc(549.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[553\.07px\] {
+    top: calc(553.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[555\.07px\] {
+    top: calc(555.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[563\.07px\] {
+    top: calc(563.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[568px\] {
+    top: calc(568 * var(--design-px))
+}
+.th-figma.th-figma .top-\[573px\] {
+    top: calc(573 * var(--design-px))
+}
+.th-figma.th-figma .top-\[576\.07px\] {
+    top: calc(576.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[577px\] {
+    top: calc(577 * var(--design-px))
+}
+.th-figma.th-figma .top-\[579\.07px\] {
+    top: calc(579.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[58\.64px\] {
+    top: calc(58.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[580px\] {
+    top: calc(580 * var(--design-px))
+}
+.th-figma.th-figma .top-\[583\.07px\] {
+    top: calc(583.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[586\.07px\] {
+    top: calc(586.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[587\.07px\] {
+    top: calc(587.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[587px\] {
+    top: calc(587 * var(--design-px))
+}
+.th-figma.th-figma .top-\[588\.07px\] {
+    top: calc(588.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[595px\] {
+    top: calc(595 * var(--design-px))
+}
+.th-figma.th-figma .top-\[60\.07px\] {
+    top: calc(60.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[608px\] {
+    top: calc(608 * var(--design-px))
+}
+.th-figma.th-figma .top-\[609\.07px\] {
+    top: calc(609.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[61\.07px\] {
+    top: calc(61.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[612px\] {
+    top: calc(612 * var(--design-px))
+}
+.th-figma.th-figma .top-\[615px\] {
+    top: calc(615 * var(--design-px))
+}
+.th-figma.th-figma .top-\[61px\] {
+    top: calc(61 * var(--design-px))
+}
+.th-figma.th-figma .top-\[621\.07px\] {
+    top: calc(621.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[638px\] {
+    top: calc(638 * var(--design-px))
+}
+.th-figma.th-figma .top-\[640\.07px\] {
+    top: calc(640.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[643px\] {
+    top: calc(643 * var(--design-px))
+}
+.th-figma.th-figma .top-\[647px\] {
+    top: calc(647 * var(--design-px))
+}
+.th-figma.th-figma .top-\[650px\] {
+    top: calc(650 * var(--design-px))
+}
+.th-figma.th-figma .top-\[655\.07px\] {
+    top: calc(655.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[66px\] {
+    top: calc(66 * var(--design-px))
+}
+.th-figma.th-figma .top-\[678px\] {
+    top: calc(678 * var(--design-px))
+}
+.th-figma.th-figma .top-\[682px\] {
+    top: calc(682 * var(--design-px))
+}
+.th-figma.th-figma .top-\[685px\] {
+    top: calc(685 * var(--design-px))
+}
+.th-figma.th-figma .top-\[689\.07px\] {
+    top: calc(689.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[692\.07px\] {
+    top: calc(692.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[699\.07px\] {
+    top: calc(699.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[706\.64px\] {
+    top: calc(706.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[70px\] {
+    top: calc(70 * var(--design-px))
+}
+.th-figma.th-figma .top-\[71px\] {
+    top: calc(71 * var(--design-px))
+}
+.th-figma.th-figma .top-\[722\.07px\] {
+    top: calc(722.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[724\.07px\] {
+    top: calc(724.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[73px\] {
+    top: calc(73 * var(--design-px))
+}
+.th-figma.th-figma .top-\[741\.07px\] {
+    top: calc(741.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[760\.07px\] {
+    top: calc(760.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[770\.07px\] {
+    top: calc(770.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[773\.07px\] {
+    top: calc(773.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[779\.07px\] {
+    top: calc(779.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[790\.64px\] {
+    top: calc(790.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[796\.07px\] {
+    top: calc(796.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[811\.07px\] {
+    top: calc(811.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[831\.07px\] {
+    top: calc(831.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[832\.64px\] {
+    top: calc(832.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[833\.07px\] {
+    top: calc(833.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[835\.07px\] {
+    top: calc(835.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[837\.74px\] {
+    top: calc(837.74 * var(--design-px))
+}
+.th-figma.th-figma .top-\[838\.73px\] {
+    top: calc(838.73 * var(--design-px))
+}
+.th-figma.th-figma .top-\[844\.07px\] {
+    top: calc(844.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[845\.07px\] {
+    top: calc(845.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[847\.64px\] {
+    top: calc(847.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[854\.07px\] {
+    top: calc(854.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[871\.07px\] {
+    top: calc(871.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[876\.07px\] {
+    top: calc(876.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[900\.07px\] {
+    top: calc(900.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[904\.64px\] {
+    top: calc(904.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[909\.07px\] {
+    top: calc(909.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[915\.07px\] {
+    top: calc(915.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[935\.07px\] {
+    top: calc(935.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[94\.07px\] {
+    top: calc(94.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[941\.07px\] {
+    top: calc(941.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[951\.14px\] {
+    top: calc(951.14 * var(--design-px))
+}
+.th-figma.th-figma .top-\[96\.07px\] {
+    top: calc(96.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[960\.07px\] {
+    top: calc(960.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[961\.64px\] {
+    top: calc(961.64 * var(--design-px))
+}
+.th-figma.th-figma .top-\[967\.07px\] {
+    top: calc(967.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[968\.07px\] {
+    top: calc(968.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[969\.07px\] {
+    top: calc(969.07 * var(--design-px))
+}
+.th-figma.th-figma .top-\[979\.07px\] {
+    top: calc(979.07 * var(--design-px))
+}
+.th-figma.th-figma .top-px {
+    top: calc(1 * var(--design-px))
+}
+.th-figma.th-figma .mb-0 {
+    margin-bottom: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .block {
+    display: block
+}
+.th-figma.th-figma .flex {
+    display: flex
+}
+.th-figma.th-figma .size-\[12px\] {
+    width: calc(12 * var(--design-px));
+    height: calc(12 * var(--design-px))
+}
+.th-figma.th-figma .size-\[15px\] {
+    width: calc(15 * var(--design-px));
+    height: calc(15 * var(--design-px))
+}
+.th-figma.th-figma .size-\[16\.971px\] {
+    width: calc(16.971 * var(--design-px));
+    height: calc(16.971 * var(--design-px))
+}
+.th-figma.th-figma .size-\[18px\] {
+    width: calc(18 * var(--design-px));
+    height: calc(18 * var(--design-px))
+}
+.th-figma.th-figma .size-\[25px\] {
+    width: calc(25 * var(--design-px));
+    height: calc(25 * var(--design-px))
+}
+.th-figma.th-figma .size-\[28px\] {
+    width: calc(28 * var(--design-px));
+    height: calc(28 * var(--design-px))
+}
+.th-figma.th-figma .size-\[30px\] {
+    width: calc(30 * var(--design-px));
+    height: calc(30 * var(--design-px))
+}
+.th-figma.th-figma .size-\[42px\] {
+    width: calc(42 * var(--design-px));
+    height: calc(42 * var(--design-px))
+}
+.th-figma.th-figma .size-\[46px\] {
+    width: calc(46 * var(--design-px));
+    height: calc(46 * var(--design-px))
+}
+.th-figma.th-figma .size-\[52\.5px\] {
+    width: calc(52.5 * var(--design-px));
+    height: calc(52.5 * var(--design-px))
+}
+.th-figma.th-figma .size-\[55px\] {
+    width: calc(55 * var(--design-px));
+    height: calc(55 * var(--design-px))
+}
+.th-figma.th-figma .size-full {
+    width: 100%;
+    height: 100%
+}
+.th-figma.th-figma .h-0 {
+    height: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .h-\[101\.32\%\] {
+    height: 101.32%
+}
+.th-figma.th-figma .h-\[106px\] {
+    height: calc(106 * var(--design-px))
+}
+.th-figma.th-figma .h-\[12\.143px\] {
+    height: calc(12.143 * var(--design-px))
+}
+.th-figma.th-figma .h-\[12px\] {
+    height: calc(12 * var(--design-px))
+}
+.th-figma.th-figma .h-\[13\.117px\] {
+    height: calc(13.117 * var(--design-px))
+}
+.th-figma.th-figma .h-\[13\.587px\] {
+    height: calc(13.587 * var(--design-px))
+}
+.th-figma.th-figma .h-\[15px\] {
+    height: calc(15 * var(--design-px))
+}
+.th-figma.th-figma .h-\[16\.083px\] {
+    height: calc(16.083 * var(--design-px))
+}
+.th-figma.th-figma .h-\[17\.644px\] {
+    height: calc(17.644 * var(--design-px))
+}
+.th-figma.th-figma .h-\[183px\] {
+    height: calc(183 * var(--design-px))
+}
+.th-figma.th-figma .h-\[20\.886px\] {
+    height: calc(20.886 * var(--design-px))
+}
+.th-figma.th-figma .h-\[21\.159px\] {
+    height: calc(21.159 * var(--design-px))
+}
+.th-figma.th-figma .h-\[23px\] {
+    height: calc(23 * var(--design-px))
+}
+.th-figma.th-figma .h-\[24px\] {
+    height: calc(24 * var(--design-px))
+}
+.th-figma.th-figma .h-\[27px\] {
+    height: calc(27 * var(--design-px))
+}
+.th-figma.th-figma .h-\[28\.125px\] {
+    height: calc(28.125 * var(--design-px))
+}
+.th-figma.th-figma .h-\[28\.676px\] {
+    height: calc(28.676 * var(--design-px))
+}
+.th-figma.th-figma .h-\[315px\] {
+    height: calc(315 * var(--design-px))
+}
+.th-figma.th-figma .h-\[33px\] {
+    height: calc(33 * var(--design-px))
+}
+.th-figma.th-figma .h-\[35px\] {
+    height: calc(35 * var(--design-px))
+}
+.th-figma.th-figma .h-\[37\.5px\] {
+    height: calc(37.5 * var(--design-px))
+}
+.th-figma.th-figma .h-\[38px\] {
+    height: calc(38 * var(--design-px))
+}
+.th-figma.th-figma .h-\[39px\] {
+    height: calc(39 * var(--design-px))
+}
+.th-figma.th-figma .h-\[400px\] {
+    height: calc(400 * var(--design-px))
+}
+.th-figma.th-figma .h-\[408px\] {
+    height: calc(408 * var(--design-px))
+}
+.th-figma.th-figma .h-\[40px\] {
+    height: calc(40 * var(--design-px))
+}
+.th-figma.th-figma .h-\[42px\] {
+    height: calc(42 * var(--design-px))
+}
+.th-figma.th-figma .h-\[43\.5px\] {
+    height: calc(43.5 * var(--design-px))
+}
+.th-figma.th-figma .h-\[43px\] {
+    height: calc(43 * var(--design-px))
+}
+.th-figma.th-figma .h-\[48px\] {
+    height: calc(48 * var(--design-px))
+}
+.th-figma.th-figma .h-\[4px\] {
+    height: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .h-\[50px\] {
+    height: calc(50 * var(--design-px))
+}
+.th-figma.th-figma .h-\[51px\] {
+    height: calc(51 * var(--design-px))
+}
+.th-figma.th-figma .h-\[54px\] {
+    height: calc(54 * var(--design-px))
+}
+.th-figma.th-figma .h-\[55px\] {
+    height: calc(55 * var(--design-px))
+}
+.th-figma.th-figma .h-\[58px\] {
+    height: calc(58 * var(--design-px))
+}
+.th-figma.th-figma .h-\[66px\] {
+    height: calc(66 * var(--design-px))
+}
+.th-figma.th-figma .h-\[672\.84\%\] {
+    height: 672.84%
+}
+.th-figma.th-figma .h-\[69px\] {
+    height: calc(69 * var(--design-px))
+}
+.th-figma.th-figma .h-\[85px\] {
+    height: calc(85 * var(--design-px))
+}
+.th-figma.th-figma .h-\[9\.058px\] {
+    height: calc(9.058 * var(--design-px))
+}
+.th-figma.th-figma .h-\[952\.476px\] {
+    height: calc(952.476 * var(--design-px))
+}
+.th-figma.th-figma .h-\[953\.154px\] {
+    height: calc(953.154 * var(--design-px))
+}
+.th-figma.th-figma .w-0 {
+    width: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .w-\[101\.156px\] {
+    width: calc(101.156 * var(--design-px))
+}
+.th-figma.th-figma .w-\[101\.24\%\] {
+    width: 101.24%
+}
+.th-figma.th-figma .w-\[106\.5px\] {
+    width: calc(106.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[10px\] {
+    width: calc(10 * var(--design-px))
+}
+.th-figma.th-figma .w-\[115\.5px\] {
+    width: calc(115.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[12\.001px\] {
+    width: calc(12.001 * var(--design-px))
+}
+.th-figma.th-figma .w-\[12\.423px\] {
+    width: calc(12.423 * var(--design-px))
+}
+.th-figma.th-figma .w-\[12\.666px\] {
+    width: calc(12.666 * var(--design-px))
+}
+.th-figma.th-figma .w-\[124\.5px\] {
+    width: calc(124.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[127px\] {
+    width: calc(127 * var(--design-px))
+}
+.th-figma.th-figma .w-\[132px\] {
+    width: calc(132 * var(--design-px))
+}
+.th-figma.th-figma .w-\[14\.708px\] {
+    width: calc(14.708 * var(--design-px))
+}
+.th-figma.th-figma .w-\[140px\] {
+    width: calc(140 * var(--design-px))
+}
+.th-figma.th-figma .w-\[145\.313px\] {
+    width: calc(145.313 * var(--design-px))
+}
+.th-figma.th-figma .w-\[146px\] {
+    width: calc(146 * var(--design-px))
+}
+.th-figma.th-figma .w-\[147px\] {
+    width: calc(147 * var(--design-px))
+}
+.th-figma.th-figma .w-\[15\.832px\] {
+    width: calc(15.832 * var(--design-px))
+}
+.th-figma.th-figma .w-\[156px\] {
+    width: calc(156 * var(--design-px))
+}
+.th-figma.th-figma .w-\[157\.561px\] {
+    width: calc(157.561 * var(--design-px))
+}
+.th-figma.th-figma .w-\[158px\] {
+    width: calc(158 * var(--design-px))
+}
+.th-figma.th-figma .w-\[15px\] {
+    width: calc(15 * var(--design-px))
+}
+.th-figma.th-figma .w-\[165px\] {
+    width: calc(165 * var(--design-px))
+}
+.th-figma.th-figma .w-\[171px\] {
+    width: calc(171 * var(--design-px))
+}
+.th-figma.th-figma .w-\[18\.385px\] {
+    width: calc(18.385 * var(--design-px))
+}
+.th-figma.th-figma .w-\[18\.886px\] {
+    width: calc(18.886 * var(--design-px))
+}
+.th-figma.th-figma .w-\[193\.5px\] {
+    width: calc(193.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[20\.594px\] {
+    width: calc(20.594 * var(--design-px))
+}
+.th-figma.th-figma .w-\[200px\] {
+    width: calc(200 * var(--design-px))
+}
+.th-figma.th-figma .w-\[225px\] {
+    width: calc(225 * var(--design-px))
+}
+.th-figma.th-figma .w-\[22px\] {
+    width: calc(22 * var(--design-px))
+}
+.th-figma.th-figma .w-\[23\.002px\] {
+    width: calc(23.002 * var(--design-px))
+}
+.th-figma.th-figma .w-\[24\.001px\] {
+    width: calc(24.001 * var(--design-px))
+}
+.th-figma.th-figma .w-\[24\.526px\] {
+    width: calc(24.526 * var(--design-px))
+}
+.th-figma.th-figma .w-\[250px\] {
+    width: calc(250 * var(--design-px))
+}
+.th-figma.th-figma .w-\[253px\] {
+    width: calc(253 * var(--design-px))
+}
+.th-figma.th-figma .w-\[26\.743px\] {
+    width: calc(26.743 * var(--design-px))
+}
+.th-figma.th-figma .w-\[305\.623px\] {
+    width: calc(305.623 * var(--design-px))
+}
+.th-figma.th-figma .w-\[307px\] {
+    width: calc(307 * var(--design-px))
+}
+.th-figma.th-figma .w-\[30px\] {
+    width: calc(30 * var(--design-px))
+}
+.th-figma.th-figma .w-\[342px\] {
+    width: calc(342 * var(--design-px))
+}
+.th-figma.th-figma .w-\[357\.78\%\] {
+    width: 357.78%
+}
+.th-figma.th-figma .w-\[400px\] {
+    width: calc(400 * var(--design-px))
+}
+.th-figma.th-figma .w-\[40px\] {
+    width: calc(40 * var(--design-px))
+}
+.th-figma.th-figma .w-\[459\.949px\] {
+    width: calc(459.949 * var(--design-px))
+}
+.th-figma.th-figma .w-\[469\.336px\] {
+    width: calc(469.336 * var(--design-px))
+}
+.th-figma.th-figma .w-\[4px\] {
+    width: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .w-\[53px\] {
+    width: calc(53 * var(--design-px))
+}
+.th-figma.th-figma .w-\[5px\] {
+    width: calc(5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[60px\] {
+    width: calc(60 * var(--design-px))
+}
+.th-figma.th-figma .w-\[64\.5px\] {
+    width: calc(64.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[66px\] {
+    width: calc(66 * var(--design-px))
+}
+.th-figma.th-figma .w-\[75px\] {
+    width: calc(75 * var(--design-px))
+}
+.th-figma.th-figma .w-\[76\.5px\] {
+    width: calc(76.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[787px\] {
+    width: calc(787 * var(--design-px))
+}
+.th-figma.th-figma .w-\[79\.5px\] {
+    width: calc(79.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[81px\] {
+    width: calc(81 * var(--design-px))
+}
+.th-figma.th-figma .w-\[84px\] {
+    width: calc(84 * var(--design-px))
+}
+.th-figma.th-figma .w-\[88\.5px\] {
+    width: calc(88.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[97\.5px\] {
+    width: calc(97.5 * var(--design-px))
+}
+.th-figma.th-figma .w-\[98\.156px\] {
+    width: calc(98.156 * var(--design-px))
+}
+.th-figma.th-figma .w-\[98px\] {
+    width: calc(98 * var(--design-px))
+}
+.th-figma.th-figma .max-w-none {
+    max-width: none
+}
+.th-figma.th-figma .flex-none {
+    flex: none
+}
+.th-figma.th-figma .-translate-x-1\/2 {
+    --tw-translate-x: -50%;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.th-figma.th-figma .-translate-x-full {
+    --tw-translate-x: -100%;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.th-figma.th-figma .-rotate-45 {
+    --tw-rotate: -45deg;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.th-figma.th-figma .-rotate-90 {
+    --tw-rotate: -90deg;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.th-figma.th-figma .rotate-180 {
+    --tw-rotate: 180deg;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.th-figma.th-figma .items-center {
+    align-items: center
+}
+.th-figma.th-figma .justify-center {
+    justify-content: center
+}
+.th-figma.th-figma .overflow-hidden {
+    overflow: hidden
+}
+.th-figma.th-figma .whitespace-nowrap {
+    white-space: nowrap
+}
+.th-figma.th-figma .whitespace-pre {
+    white-space: pre
+}
+.th-figma.th-figma .rounded-\[19\.5px\] {
+    border-radius: calc(19.5 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[2px\] {
+    border-radius: calc(2 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[34px\] {
+    border-radius: calc(34 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[40\.5px\] {
+    border-radius: calc(40.5 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[4px\] {
+    border-radius: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[61\.014px\] {
+    border-radius: calc(61.014 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[6px\] {
+    border-radius: calc(6 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[72\.043px\] {
+    border-radius: calc(72.043 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[75px\] {
+    border-radius: calc(75 * var(--design-px))
+}
+.th-figma.th-figma .rounded-\[8px\] {
+    border-radius: calc(8 * var(--design-px))
+}
+.th-figma.th-figma .rounded-bl-\[4px\] {
+    border-bottom-left-radius: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .rounded-br-\[2px\] {
+    border-bottom-right-radius: calc(2 * var(--design-px))
+}
+.th-figma.th-figma .rounded-br-\[4px\] {
+    border-bottom-right-radius: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .rounded-tl-\[4px\] {
+    border-top-left-radius: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .rounded-tr-\[2px\] {
+    border-top-right-radius: calc(2 * var(--design-px))
+}
+.th-figma.th-figma .rounded-tr-\[4px\] {
+    border-top-right-radius: calc(4 * var(--design-px))
+}
+.th-figma.th-figma .border-2 {
+    border-width: calc(2 * var(--design-px))
+}
+.th-figma.th-figma .border-\[10\.292px\] {
+    border-width: calc(10.292 * var(--design-px))
+}
+.th-figma.th-figma .border-solid {
+    border-style: solid
+}
+.th-figma.th-figma .border-\[\#16bdf9\] {
+    --tw-border-opacity: 1;
+    border-color: rgb(22 189 249 / var(--tw-border-opacity, 1))
+}
+.th-figma.th-figma .border-\[\#64a0fa\] {
+    --tw-border-opacity: 1;
+    border-color: rgb(100 160 250 / var(--tw-border-opacity, 1))
+}
+.th-figma.th-figma .border-\[\#6c829d\] {
+    --tw-border-opacity: 1;
+    border-color: rgb(108 130 157 / var(--tw-border-opacity, 1))
+}
+.th-figma.th-figma .border-\[\#becde3\] {
+    --tw-border-opacity: 1;
+    border-color: rgb(190 205 227 / var(--tw-border-opacity, 1))
+}
+.th-figma.th-figma .border-\[\#dc5862\] {
+    --tw-border-opacity: 1;
+    border-color: rgb(220 88 98 / var(--tw-border-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#0f1114\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(15 17 20 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#141920\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(20 25 32 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#16bdf9\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(22 189 249 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#1c7293\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(28 114 147 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#1d2534\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(29 37 52 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#252d3a\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(37 45 58 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#282e38\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(40 46 56 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#5999f9\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(89 153 249 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#64a0fa\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(100 160 250 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#6c829d\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(108 130 157 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#dc5862\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(220 88 98 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[\#fa6464\] {
+    --tw-bg-opacity: 1;
+    background-color: rgb(250 100 100 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .bg-\[rgba\(0\2c 0\2c 0\2c 0\.2\)\] {
+    background-color: rgba(0,0,0,0.2)
+}
+.th-figma.th-figma .bg-\[rgba\(0\2c 0\2c 0\2c 0\.3\)\] {
+    background-color: rgba(0,0,0,0.3)
+}
+.th-figma.th-figma .bg-\[rgba\(0\2c 0\2c 0\2c 0\.35\)\] {
+    background-color: rgba(0,0,0,0.35)
+}
+.th-figma.th-figma .bg-\[rgba\(0\2c 0\2c 0\2c 0\.45\)\] {
+    background-color: rgba(0,0,0,0.45)
+}
+.th-figma.th-figma .bg-\[rgba\(0\2c 0\2c 0\2c 0\.6\)\] {
+    background-color: rgba(0,0,0,0.6)
+}
+.th-figma.th-figma .bg-\[rgba\(10\2c 10\2c 13\2c 0\.1\)\] {
+    background-color: rgba(10,10,13,0.1)
+}
+.th-figma.th-figma .bg-\[rgba\(10\2c 10\2c 13\2c 0\.3\)\] {
+    background-color: rgba(10,10,13,0.3)
+}
+.th-figma.th-figma .bg-\[rgba\(100\2c 160\2c 250\2c 0\.5\)\] {
+    background-color: rgba(100,160,250,0.5)
+}
+.th-figma.th-figma .bg-\[rgba\(108\2c 130\2c 157\2c 0\.1\)\] {
+    background-color: rgba(108,130,157,0.1)
+}
+.th-figma.th-figma .bg-\[rgba\(108\2c 130\2c 157\2c 0\.2\)\] {
+    background-color: rgba(108,130,157,0.2)
+}
+.th-figma.th-figma .bg-\[rgba\(22\2c 189\2c 249\2c 0\.14\)\] {
+    background-color: rgba(22,189,249,0.14)
+}
+.th-figma.th-figma .bg-\[rgba\(22\2c 189\2c 249\2c 0\.5\)\] {
+    background-color: rgba(22,189,249,0.5)
+}
+.th-figma.th-figma .bg-\[rgba\(220\2c 88\2c 98\2c 0\.5\)\] {
+    background-color: rgba(220,88,98,0.5)
+}
+.th-figma.th-figma .bg-\[rgba\(92\2c 110\2c 134\2c 0\.19\)\] {
+    background-color: rgba(92,110,134,0.19)
+}
+.th-figma.th-figma .bg-black {
+    --tw-bg-opacity: 1;
+    background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1))
+}
+.th-figma.th-figma .object-cover {
+    object-fit: cover
+}
+.th-figma.th-figma .text-center {
+    text-align: center
+}
+.th-figma.th-figma .text-right {
+    text-align: right
+}
+.th-figma.th-figma .text-\[0px\] {
+    font-size: calc(0 * var(--design-px))
+}
+.th-figma.th-figma .text-\[10px\] {
+    font-size: calc(10 * var(--design-px))
+}
+.th-figma.th-figma .text-\[12px\] {
+    font-size: calc(12 * var(--design-px))
+}
+.th-figma.th-figma .text-\[14px\] {
+    font-size: calc(14 * var(--design-px))
+}
+.th-figma.th-figma .text-\[15px\] {
+    font-size: calc(15 * var(--design-px))
+}
+.th-figma.th-figma .text-\[16\.5px\] {
+    font-size: calc(16.5 * var(--design-px))
+}
+.th-figma.th-figma .text-\[16px\] {
+    font-size: calc(16 * var(--design-px))
+}
+.th-figma.th-figma .text-\[18px\] {
+    font-size: calc(18 * var(--design-px))
+}
+.th-figma.th-figma .text-\[19\.5px\] {
+    font-size: calc(19.5 * var(--design-px))
+}
+.th-figma.th-figma .text-\[21px\] {
+    font-size: calc(21 * var(--design-px))
+}
+.th-figma.th-figma .text-\[24px\] {
+    font-size: calc(24 * var(--design-px))
+}
+.th-figma.th-figma .text-\[26px\] {
+    font-size: calc(26 * var(--design-px))
+}
+.th-figma.th-figma .text-\[27px\] {
+    font-size: calc(27 * var(--design-px))
+}
+.th-figma.th-figma .text-\[85px\] {
+    font-size: calc(85 * var(--design-px))
+}
+.th-figma.th-figma .font-bold {
+    font-weight: 700
+}
+.th-figma.th-figma .font-medium {
+    font-weight: 500
+}
+.th-figma.th-figma .font-normal {
+    font-weight: 400
+}
+.th-figma.th-figma .not-italic {
+    font-style: normal
+}
+.th-figma.th-figma .leading-\[0\] {
+    line-height: 0
+}
+.th-figma.th-figma .leading-\[15px\] {
+    line-height: calc(15 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[16px\] {
+    line-height: calc(16 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[18px\] {
+    line-height: calc(18 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[20px\] {
+    line-height: calc(20 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[21px\] {
+    line-height: calc(21 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[23\.1px\] {
+    line-height: calc(23.1 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[27px\] {
+    line-height: calc(27 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[30px\] {
+    line-height: calc(30 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[40px\] {
+    line-height: calc(40 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[60px\] {
+    line-height: calc(60 * var(--design-px))
+}
+.th-figma.th-figma .leading-\[normal\] {
+    line-height: normal
+}
+.th-figma.th-figma .tracking-\[0\.24px\] {
+    letter-spacing: calc(0.24 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.28px\] {
+    letter-spacing: calc(0.28 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.2px\] {
+    letter-spacing: calc(0.2 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.33px\] {
+    letter-spacing: calc(0.33 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.36px\] {
+    letter-spacing: calc(0.36 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.3px\] {
+    letter-spacing: calc(0.3 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.42px\] {
+    letter-spacing: calc(0.42 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.48px\] {
+    letter-spacing: calc(0.48 * var(--design-px))
+}
+.th-figma.th-figma .tracking-\[0\.54px\] {
+    letter-spacing: calc(0.54 * var(--design-px))
+}
+.th-figma.th-figma .text-\[\#141517\] {
+    --tw-text-opacity: 1;
+    color: rgb(20 21 23 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#16bdf9\] {
+    --tw-text-opacity: 1;
+    color: rgb(22 189 249 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#2a3038\] {
+    --tw-text-opacity: 1;
+    color: rgb(42 48 56 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#33c5f9\] {
+    --tw-text-opacity: 1;
+    color: rgb(51 197 249 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#64a0fa\] {
+    --tw-text-opacity: 1;
+    color: rgb(100 160 250 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#6c829d\] {
+    --tw-text-opacity: 1;
+    color: rgb(108 130 157 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#7ed887\] {
+    --tw-text-opacity: 1;
+    color: rgb(126 216 135 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#becde3\] {
+    --tw-text-opacity: 1;
+    color: rgb(190 205 227 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#dc5862\] {
+    --tw-text-opacity: 1;
+    color: rgb(220 88 98 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-\[\#efe057\] {
+    --tw-text-opacity: 1;
+    color: rgb(239 224 87 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .text-white {
+    --tw-text-opacity: 1;
+    color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+.th-figma.th-figma .underline {
+    text-decoration-line: underline
+}
+.th-figma.th-figma .decoration-solid {
+    text-decoration-style: solid
+}
+.th-figma.th-figma .decoration-from-font {
+    text-decoration-thickness: from-font
+}
+.th-figma.th-figma .opacity-10 {
+    opacity: 0.1
+}
+.th-figma.th-figma .opacity-20 {
+    opacity: 0.2
+}
+.th-figma.th-figma .opacity-5 {
+    opacity: 0.05
+}
+.th-figma.th-figma .opacity-50 {
+    opacity: 0.5
+}
+.th-figma.th-figma .shadow-\[0px_3px_6px_0px_rgba\(0\2c 0\2c 0\2c 0\.16\)\] {
+    --tw-shadow: calc(0 * var(--design-px)) calc(3 * var(--design-px)) calc(6 * var(--design-px)) calc(0 * var(--design-px)) rgba(0,0,0,0.16);
+    --tw-shadow-colored: calc(0 * var(--design-px)) calc(3 * var(--design-px)) calc(6 * var(--design-px)) calc(0 * var(--design-px)) var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+.th-figma.th-figma .shadow-\[0px_3px_8px_0px_rgba\(0\2c 0\2c 0\2c 0\.22\)\] {
+    --tw-shadow: calc(0 * var(--design-px)) calc(3 * var(--design-px)) calc(8 * var(--design-px)) calc(0 * var(--design-px)) rgba(0,0,0,0.22);
+    --tw-shadow-colored: calc(0 * var(--design-px)) calc(3 * var(--design-px)) calc(8 * var(--design-px)) calc(0 * var(--design-px)) var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+.th-figma.th-figma .border-3 {
+    border-width: calc(3 * var(--design-px))
+}
+.th-figma.th-figma .opacity-9 {
+    opacity: .09
+}
+.th-figma.th-figma .\[text-underline-position\:from-font\] {
+    text-underline-position: from-font
+}
+.th-figma.th-figma .\[word-break\:break-word\] {
+    word-break: break-word
+}
