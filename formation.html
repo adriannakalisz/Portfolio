@@ -116,17 +116,19 @@
 </head>
 <body class="case-page case-dark formation-page" style="--case-base:#0f0911;--case-ink:#f0f1ea;--case-scheme:dark;--design-width:1866;--case-max:1866px;">
   <a class="skip" href="#content">Skip to content</a>
-  <header class="site-header frame">
+  <header class="formation-topbar">
+    <div class="site-header frame">
     <a class="wordmark" href="index.html" aria-label="Adrianna Kalisz, Home"><img src="assets/all-projects/7bab2.svg" width="32" height="34" alt=""></a>
     <nav aria-label="Main navigation"><a href="projects.html" aria-current="true">Projects</a><a href="references.html">References</a></nav>
     <a class="button" href="mailto:adriannakaaa@gmail.com">Let’s talk<img src="assets/projects-068a2.svg" alt=""></a>
+    </div>
   </header>
   <main id="content" class="case-main"><div class="case-board">
   <section class="case-section formation-cover" aria-labelledby="formation-title">
   <div class="formation-map" aria-hidden="true"><img src="assets/case-formation/75-36920.webp" width="1866" height="918" alt="" fetchpriority="high" decoding="async"></div>
   <div class="formation-banner-layout">
     <div class="formation-banner-copy">
-      <img class="formation-brand" src="assets/case-formation/75-36930.webp" width="230" height="282" alt="">
+      <img class="formation-brand" src="assets/case-formation/formation-brand.svg" width="230" height="282" alt="">
       <h1 id="formation-title">Formation App</h1>
       <p>Track → Trace → Trigger for manufacturing &amp; logistics</p>
       <p class="case-badges"><span><strong>100+</strong> screens</span><span><strong>100+</strong> hours</span></p>
@@ -137,7 +139,6 @@
   <img src="assets/case-formation/75-36925.webp" width="2240" height="2000" alt="Formation workplace task app screen" fetchpriority="high" decoding="async">
 </figure>
   </div>
-  <button type="button" class="formation-motion-toggle" hidden>Pause animation</button>
 </section>
 <section class="case-section about" style="--height:770.000" >
 <h2 class="place case-copy head " style="--left:111.0000;--top:111.5000;--width:135.0000;--layer:5;--mobile-order:0;--size:48;--leading:0.8333;--weight:900;--ink:#ffffff;">About</h2>
@@ -461,48 +462,45 @@ Whole app contain a houndred of screens</p>
 <template id="formation-motion-template">
   <svg viewBox="0 0 1866 918" preserveAspectRatio="xMidYMid slice" focusable="false">
     <defs>
-
-      <linearGradient id="case-map-fade" x2="0" y2="1" gradientUnits="objectBoundingBox">
-        <stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".055" stop-color="white"/>
-        <stop offset=".92" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".05"/>
-      </linearGradient>
-      <mask id="case-map-edges"><rect width="1866" height="918" fill="url(#case-map-fade)"/></mask>
       <path id="case-map-west" d="M224 1090V690H565V336H966V128H1445L1960 643"/>
       <path id="case-map-mid" d="M-180 43L283 487H641V690H1134V411H1530V1100"/>
       <path id="case-map-east" d="M941 1100V838H1224L1460 601H1714V-180"/>
       <path id="case-map-north" d="M1764 -160V286H2180"/>
     </defs>
-    <g mask="url(#case-map-edges)">
-
-      <g class="map-trails">
-        <use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/>
-        <g class="map-signals"><use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/></g>
+    <g class="map-trails">
+      <use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/>
+      <g class="map-signals"><use href="#case-map-west"/><use href="#case-map-mid"/><use href="#case-map-east"/><use href="#case-map-north"/></g>
+    </g>
+    <g class="map-marker">
+      <g>
+        <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.90;1" dur="29s" begin="-9s" repeatCount="indefinite"/>
+        <animateMotion dur="29s" begin="-9s" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
       </g>
-      <g class="map-marker">
-        <g>
-          <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
-          <animateMotion dur="29s" begin="-9s" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
-        </g>
-        <g>
-          <rect class="map-marker-bar" x="-26" y="-6" width="52" height="12" rx="3"/>
-          <animateMotion dur="34s" begin="-24s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
-        </g>
-        <g>
-          <rect class="map-marker-bar" x="-25" y="-6" width="50" height="12" rx="3"/>
-          <animateMotion dur="27s" begin="-10s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
-        </g>
-        <g>
-          <circle class="map-marker-halo" r="19"/><circle class="map-marker-core" r="8"/>
-          <animateMotion dur="33s" begin="-17s" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
-        </g>
-        <g>
-          <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
-          <animateMotion dur="25s" begin="-5s" repeatCount="indefinite"><mpath href="#case-map-east"/></animateMotion>
-        </g>
-        <g>
-          <rect class="map-marker-bar" x="-22" y="-5" width="44" height="10" rx="2"/>
-          <animateMotion dur="24s" begin="-12s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-north"/></animateMotion>
-        </g>
+      <g>
+        <rect class="map-marker-bar" x="-26" y="-6" width="52" height="12" rx="3"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.90;1" dur="34s" begin="-24s" repeatCount="indefinite"/>
+        <animateMotion dur="34s" begin="-24s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-west"/></animateMotion>
+      </g>
+      <g>
+        <rect class="map-marker-bar" x="-25" y="-6" width="50" height="12" rx="3"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.90;1" dur="27s" begin="-10s" repeatCount="indefinite"/>
+        <animateMotion dur="27s" begin="-10s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
+      </g>
+      <g>
+        <circle class="map-marker-halo" r="19"/><circle class="map-marker-core" r="8"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.90;1" dur="33s" begin="-17s" repeatCount="indefinite"/>
+        <animateMotion dur="33s" begin="-17s" repeatCount="indefinite"><mpath href="#case-map-mid"/></animateMotion>
+      </g>
+      <g>
+        <circle class="map-marker-halo" r="20"/><circle class="map-marker-core" r="9"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.90;1" dur="25s" begin="-5s" repeatCount="indefinite"/>
+        <animateMotion dur="25s" begin="-5s" repeatCount="indefinite"><mpath href="#case-map-east"/></animateMotion>
+      </g>
+      <g>
+        <rect class="map-marker-bar" x="-22" y="-5" width="44" height="10" rx="2"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.90;1" dur="24s" begin="-12s" repeatCount="indefinite"/>
+        <animateMotion dur="24s" begin="-12s" rotate="auto" repeatCount="indefinite"><mpath href="#case-map-north"/></animateMotion>
       </g>
     </g>
   </svg>
