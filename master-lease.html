@@ -17,16 +17,13 @@
 
   
 .case-page{margin:0;background:var(--case-base);color:var(--case-ink);color-scheme:var(--case-scheme);--case-gutter:clamp(20px,4.2vw,80px)}
-.case-page .site-header.frame{width:auto;margin-inline:var(--case-gutter);padding-inline:0;max-width:none;position:relative;z-index:2;grid-template-columns:minmax(90px,9vw) 1fr auto}
 .case-page .site-header a{color:inherit}
-.case-page .projects-logo{justify-self:start;padding:8px;display:inline-flex;align-items:center;justify-content:center}
-.case-page .projects-logo img{display:block;width:32px;height:34px}
 .case-page .site-header nav{border-color:color-mix(in srgb,var(--case-ink) 24%,transparent)}
-.case-page .site-header::after{left:0;right:0;border-color:color-mix(in srgb,var(--case-ink) 20%,transparent)}
+.case-page .site-header::after{border-color:color-mix(in srgb,var(--case-ink) 20%,transparent)}
 .case-page .button{color:#f0f1ea}
-.case-light .site-header .projects-logo img,.case-light .button > img{filter:brightness(0) saturate(100%) invert(19%) sepia(43%) saturate(978%) hue-rotate(160deg) brightness(94%) contrast(95%)}
+.case-light .site-header .wordmark img,.case-light .button > img{filter:brightness(0) saturate(100%) invert(19%) sepia(43%) saturate(978%) hue-rotate(160deg) brightness(94%) contrast(95%)}
 .case-light .site-header nav a:is(:hover,[aria-current]){color:#134565}
-.case-light .site-header .button{background-image:linear-gradient(#dee5ef,#dee5ef),conic-gradient(from var(--iridescent-angle,25deg),#263142,#8199d9,#b6ceb9,#d49278,#1b2843,#c0aec5,#263142);color:#134565}
+.case-light .site-header .button{--button-default:#dee5ef;--button-hover:#f7fafc;--button-pressed:#ccd8e5;color:#134565}
 .case-page .case-main{width:100%;overflow:clip;isolation:isolate;font-family:Lato,Inter,system-ui,sans-serif}
 .case-board{width:100%;margin-inline:auto;max-width:var(--case-max);container-type:inline-size}
 .case-section{position:relative;height:calc(var(--height) * 100cqw / var(--design-width));}
@@ -65,7 +62,6 @@
 .case-lease-colors .color-text{white-space:nowrap}
 .case-process-art .process-connector{background:#fff6;height:1px;}
 @media (max-width:900px){
- .case-page .site-header.frame{grid-template-columns:1fr auto}
  .case-section:not(.gallery-piece){height:auto;display:flex;flex-direction:column;gap:1rem;padding:clamp(24px,6vw,52px) var(--case-gutter)}
  .case-section:not(.gallery-piece)>.place{position:static;left:auto;top:auto;width:auto;z-index:auto;order:var(--mobile-order,0)}
  .case-section:not(.gallery-piece)>.case-shape{display:none}
@@ -123,7 +119,7 @@
 <body class="case-page case-light" style="--case-base:#eceff3;--case-ink:#134565;--case-scheme:light;--design-width:1920;--case-max:1920px;">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header frame">
-    <a class="projects-logo" href="index.html" aria-label="Adrianna Kalisz, home"><img src="assets/all-projects/7bab2.svg" width="32" height="34" alt=""></a>
+    <a class="wordmark" href="index.html" aria-label="Adrianna Kalisz, Home"><img src="assets/all-projects/7bab2.svg" width="32" height="34" alt=""></a>
     <nav aria-label="Main navigation"><a href="projects.html" aria-current="true">Projects</a><a href="references.html">References</a></nav>
     <a class="button" href="mailto:adriannakaaa@gmail.com">Let’s talk<img src="assets/projects-068a2.svg" alt=""></a>
   </header>

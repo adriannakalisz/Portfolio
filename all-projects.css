@@ -1,12 +1,10 @@
-/* All Projects uses the Signal gallery, separate from the shared site style. */
+/* Gallery-specific navigation treatment; geometry comes from portfolio.css. */
 .projects .site-header {
   position:sticky;
   top:0;
   background:color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter:blur(12px);
 }
-.projects-logo { display:grid; place-items:center; inline-size:44px; block-size:44px; }
-.projects-logo img { display:block; max-width:100%; height:auto; }
 .projects-main { overflow:clip; }
 .projects-art { position:absolute; inset:0; z-index:-1; overflow:clip; pointer-events:none; mask-image:linear-gradient(to bottom,#000 calc(100% - 115px),transparent); }
 .project-wash { position:absolute; inset-inline:0; min-height:780px; }
@@ -39,17 +37,7 @@
 .projects .thumbnail::after { content:""; position:absolute; inset:0; background:#07142033; pointer-events:none; }
 .projects .gallery p { max-width:625px; line-height:1.28; }
 .projects .gallery small { padding-block:6px; }
-@media (min-width:701px) {
-  .projects .site-header {
-    grid-template-columns:clamp(84px,8.5vw,123px) 1fr auto;
-    padding-inline:clamp(32px,3vw,43px);
-  }
-  .projects .site-header::after { inset-inline:clamp(32px,3vw,43px); }
-  .projects .site-header nav { gap:clamp(38px,5vw,72px); padding-inline-start:48px; }
-  .projects-logo { margin-inline-start:clamp(10px,3.35vw,48px); }
-}
 @media (max-width:700px) {
-  .projects .site-header { min-height:0; }
   .project-wash img { inline-size:calc(var(--wash-w) * 1.65); }
   .project-wash--top img { inset-block-start:calc(var(--wash-y) * .53); }
   .project-wash--bottom img { inset-block-end:calc(var(--wash-y) * .65); }
