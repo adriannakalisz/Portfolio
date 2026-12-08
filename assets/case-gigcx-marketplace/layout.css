@@ -4,11 +4,10 @@
 @font-face{font-family:Lato;src:url(lato-black.woff2) format("woff2");font-weight:900;font-display:swap}
 .case-study {--case-bg:#005cd8;background:var(--case-bg);color:#fff}
 .case-study p,.case-study figure,.case-study ul,.case-study ol{margin:0}
-.case-nav{position:sticky;top:0;z-index:5;background:var(--case-bg)}
-.case-nav .site-header::after{border-color:#ffffff66}
-.case-nav .site-header nav{border-color:#ffffff66}
+.case-nav{position:sticky;top:0;z-index:5;background-image:url("navbar-gradient.png");background-size:100% 100%}
+.case-nav .site-header::after{border-color:#2b78dd}
+.case-nav .site-header nav{border-color:#2b78dd}
 .case-nav .site-header nav a{color:#fff}
-.case-nav .wordmark img{display:block;width:37px;height:auto}
 .case-sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .case-band,.case-reading-band{background:var(--case-band)}
 .case-band{container-type:inline-size}
@@ -31,7 +30,6 @@
  .case-reading-copy a{text-decoration:underline}
 }
 
-.d0{position:absolute;display:flex;inset:76.04% 51.53% 19.38% -14.43%;align-items:center;justify-content:center;container-type:size}
 .d1{flex:none;height:hypot(-36.6025cqw,63.3975cqh);width:hypot(63.3975cqw,36.6025cqh);transform:rotate(30deg)}
 .d2{background-color:#d9e5ee;opacity:0.2;position:relative;border-radius:calc(var(--case-unit) * 126.75);width:100%;height:100%}
 .d3{position:absolute;display:flex;height:calc(var(--case-unit) * 2470.716);align-items:center;justify-content:center;left:calc(var(--case-unit) * -774.73);top:calc(var(--case-unit) * 15049);width:calc(var(--case-unit) * 2903.465)}
@@ -366,3 +364,37 @@
 .case-reading-tags{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
 .case-reading-tags p{padding:5px 10px;border:1px solid #1f2b25;border-radius:20px;font-size:13px}
 .case-reading-band .case-reading-metrics{color:#0756d8;background:#fff}
+
+/* The rotated accent shapes are fitted to the visible area, not cut by
+   the 1440px composition. Text and interface artwork retain their layout. */
+.case-gigcx .case-nav .button,
+.case-gigcx .case-end .button { --button-default:rgb(255 255 255 / .2); }
+.case-gigcx .case-scene {
+  overflow:visible;
+  clip-path:inset(0 calc((100% - 100cqw) / 2));
+}
+.case-gigcx .case-scene > .case-diamond,
+.case-gigcx .case-reading-hero-scene > .case-diamond {
+  --diamond-width:calc(var(--case-unit) * var(--w));
+  --diamond-height:calc(var(--case-unit) * var(--h));
+  --diamond-gap:calc(var(--case-unit) * 12);
+  --diamond-min:var(--diamond-gap);
+  --diamond-max:calc(100% - var(--diamond-gap));
+  inset:auto;
+  width:var(--diamond-width);
+  height:var(--diamond-height);
+  left:clamp(var(--diamond-min),
+    calc(50% + (var(--x) - var(--w) / 2) * var(--case-unit)),
+    calc(var(--diamond-max) - var(--diamond-width)));
+  top:clamp(var(--diamond-gap),calc(var(--y) * var(--case-unit)),
+    calc(100% - var(--diamond-height) - var(--diamond-gap)));
+  pointer-events:none;
+}
+.case-gigcx .case-scene > .case-diamond {
+  --diamond-min:calc((100% - 100cqw) / 2 + var(--diamond-gap));
+  --diamond-max:calc((100% + 100cqw) / 2 - var(--diamond-gap));
+}
+/* Keep the original desktop edge crop for off-canvas interface art. */
+.case-gigcx .case-scene > :is([data-figma-node="74:346"],[data-figma-node="74:520"],[data-figma-node="74:753"]) { clip-path:inset(0 100% 0 0); }
+.case-gigcx .case-diamond--square { position:absolute;display:flex;align-items:center;justify-content:center; }
+@media (max-width:700px) { .case-gigcx .case-nav { background-size:100% 145%; } }
