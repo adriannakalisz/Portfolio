@@ -1,0 +1,70 @@
+/* Replace only the hero backdrop; the case-study content stays in front. */
+.case-dark .case-section.hero > .formation-map {
+  inset-inline-start:50%;
+  inline-size:100vw;
+  block-size:calc(918 * 100cqw / var(--design-width));
+  transform:translateX(-50%);
+  pointer-events:none;
+  overflow:hidden;
+}
+.formation-map > img,
+.formation-map > svg {
+  display:block;
+  inline-size:100%;
+  block-size:100%;
+}
+.formation-map > img { object-fit:cover; }
+.formation-map > svg,
+.formation-map.has-motion > img { display:none; }
+.formation-map.has-motion > svg { display:block; }
+.formation-map .map-trails {
+  fill:none;
+  stroke:#d4d7e4;
+  stroke-opacity:.22;
+  stroke-width:10;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-dasharray:20 44;
+}
+.formation-map .map-signals {
+  stroke:#51d668;
+  stroke-opacity:.36;
+  stroke-width:6;
+  stroke-dasharray:2 98;
+  stroke-dashoffset:-14;
+}
+.formation-map .map-marker { color:#49d063; }
+.formation-map .map-marker-halo { fill:currentColor;fill-opacity:.23;stroke:currentColor;stroke-width:3; }
+.formation-map .map-marker-core { fill:currentColor; }
+.formation-map .map-marker-bar { fill:currentColor;opacity:.82; }
+.formation-motion-toggle:not([hidden]) {
+  position:absolute;
+  z-index:6;
+  inset-block-start:12px;
+  inset-inline-end:max(var(--case-gutter),calc((100% - 1312px) / 2));
+  min-block-size:44px;
+  padding:0 12px;
+  border:1px solid #5b5562;
+  border-radius:100px;
+  background:#18121e;
+  color:#f0f1ea;
+  cursor:pointer;
+  font:500 12px/1.2 Inter,system-ui,sans-serif;
+}
+.formation-motion-toggle:hover { background:#2c2230; }
+.formation-motion-toggle:focus-visible { outline:2px solid #78c5ff;outline-offset:3px; }
+
+@media (max-width:900px) {
+  .case-dark .case-section.hero > .formation-map {
+    inset-inline:0;
+    inline-size:100%;
+    block-size:100%;
+    transform:none;
+  }
+  .formation-map > svg { opacity:.58; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .formation-map.has-motion > img { display:block; }
+  .formation-map.has-motion > svg,
+  .formation-motion-toggle:not([hidden]) { display:none; }
+}
