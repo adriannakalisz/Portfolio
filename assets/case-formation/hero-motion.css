@@ -7,7 +7,22 @@
                    linear-gradient(to bottom,var(--formation-grid) 1px,transparent 1px);
   background-size:64px 64px;
 }
-.formation-page > .site-header { margin-block-end:calc(-1 * var(--formation-header)); }
+/* The gradient spans the viewport, while the links keep the shared nav width. */
+.formation-topbar {
+  position:sticky;
+  inset-block-start:0;
+  z-index:5;
+  margin-block-end:calc(-1 * var(--formation-header));
+  background:linear-gradient(to bottom,var(--case-base),transparent);
+}
+/* Keep links legible as bright diagrams and mockups scroll behind the bar. */
+.formation-topbar.is-scrolled {
+  background:linear-gradient(to bottom,var(--case-base) 28%,rgb(15 9 17 / .94) 75%,rgb(15 9 17 / .80));
+}
+.formation-page > .skip { position:fixed; }
+.formation-topbar .site-header::after { border-color:rgb(255 255 255 / .65); }
+.formation-topbar .site-header nav { border-color:rgb(255 255 255 / .65); }
+:root:has(.formation-page) { scroll-padding-block-start:106px; }
 .formation-page .formation-cover,
 .formation-page .formation-ending {
   display:block;
@@ -51,6 +66,8 @@
   transform:translateX(-50%);
   pointer-events:none;
   overflow:hidden;
+  /* Fade the actual visible rectangle, not the sliced SVG's viewBox. */
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 15% 65%,rgb(0 0 0 / .5) 84%,transparent 100%);
 }
 .formation-map > img,
 .formation-map > svg { display:block;width:100%;height:100%; }
@@ -67,14 +84,6 @@
 .formation-map .map-marker-halo { fill:currentColor;fill-opacity:.23;stroke:currentColor;stroke-width:3; }
 .formation-map .map-marker-core { fill:currentColor; }
 .formation-map .map-marker-bar { fill:currentColor;opacity:.82; }
-.formation-motion-toggle:not([hidden]) {
-  position:absolute;z-index:6;inset-block-start:calc(var(--formation-header) + 12px);
-  inset-inline-end:var(--formation-inset);min-block-size:44px;padding:0 12px;
-  border:1px solid #5b5562;border-radius:100px;background:#18121e;
-  color:#f0f1ea;cursor:pointer;font:500 12px/1.2 Inter,system-ui,sans-serif;
-}
-.formation-motion-toggle:hover { background:#2c2230; }
-.formation-motion-toggle:focus-visible { outline:2px solid #78c5ff;outline-offset:3px; }
 
 .formation-page .formation-process { display:block;height:auto;padding:clamp(46px,6vw,105px) 0 clamp(58px,8vw,130px); }
 .formation-process-inner, .formation-designs-inner {
@@ -146,6 +155,7 @@
   .formation-map > svg { opacity:.63; }
 }
 @media (max-width:700px) {
+  :root:has(.formation-page) { scroll-padding-block-start:123px; }
   .formation-page { --formation-header:118px;background-size:48px 48px; }
   .formation-gallery-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .formation-stats-row,.formation-stats-row:first-child { grid-template-columns:1fr; }
@@ -153,7 +163,7 @@
 }
 @media (prefers-reduced-motion:reduce) {
   .formation-map.has-motion > img { display:block; }
-  .formation-map.has-motion > svg,.formation-motion-toggle:not([hidden]) { display:none; }
+  .formation-map.has-motion > svg { display:none; }
 }
 
 /* Contain the decorative exports so they cannot cover text in adjacent sections. */
