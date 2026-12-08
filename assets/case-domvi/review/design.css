@@ -1,0 +1,2229 @@
+/* Scoped composition utilities. A Figma design pixel scales with its artboard. */
+.domvi-artboard .pointer-events-none {
+  pointer-events: none
+}
+
+.domvi-artboard .absolute {
+  position: absolute
+}
+
+.domvi-artboard .relative {
+  position: relative
+}
+
+.domvi-artboard .inset-0 {
+  inset: calc(var(--du) * 0)
+}
+
+.domvi-artboard .inset-\[-0\.32\%_-0\.27\%\] {
+  inset: -0.32% -0.27%
+}
+
+.domvi-artboard .inset-\[-8\.33\%_-7\.89\%\] {
+  inset: -8.33% -7.89%
+}
+
+.domvi-artboard .inset-\[14\.45\%_1\.88\%_-2\.89\%_1\.88\%\] {
+  inset: 14.45% 1.88% -2.89% 1.88%
+}
+
+.domvi-artboard .left-0 {
+  left: calc(var(--du) * 0)
+}
+
+.domvi-artboard .left-1\/2 {
+  left: 50%
+}
+
+.domvi-artboard .left-\[-0\.02\%\] {
+  left: -0.02%
+}
+
+.domvi-artboard .left-\[-0\.25px\] {
+  left: calc(var(--du) * -0.25)
+}
+
+.domvi-artboard .left-\[-146px\] {
+  left: calc(var(--du) * -146)
+}
+
+.domvi-artboard .left-\[-24\.5\%\] {
+  left: -24.5%
+}
+
+.domvi-artboard .left-\[-245px\] {
+  left: calc(var(--du) * -245)
+}
+
+.domvi-artboard .left-\[-25\.17\%\] {
+  left: -25.17%
+}
+
+.domvi-artboard .left-\[-2px\] {
+  left: calc(var(--du) * -2)
+}
+
+.domvi-artboard .left-\[-337\.33px\] {
+  left: calc(var(--du) * -337.33)
+}
+
+.domvi-artboard .left-\[-348\.67px\] {
+  left: calc(var(--du) * -348.67)
+}
+
+.domvi-artboard .left-\[-376px\] {
+  left: calc(var(--du) * -376)
+}
+
+.domvi-artboard .left-\[-464px\] {
+  left: calc(var(--du) * -464)
+}
+
+.domvi-artboard .left-\[-488px\] {
+  left: calc(var(--du) * -488)
+}
+
+.domvi-artboard .left-\[-521\.67px\] {
+  left: calc(var(--du) * -521.67)
+}
+
+.domvi-artboard .left-\[-611px\] {
+  left: calc(var(--du) * -611)
+}
+
+.domvi-artboard .left-\[-63\.68\%\] {
+  left: -63.68%
+}
+
+.domvi-artboard .left-\[-748px\] {
+  left: calc(var(--du) * -748)
+}
+
+.domvi-artboard .left-\[-86px\] {
+  left: calc(var(--du) * -86)
+}
+
+.domvi-artboard .left-\[-89px\] {
+  left: calc(var(--du) * -89)
+}
+
+.domvi-artboard .left-\[1040px\] {
+  left: calc(var(--du) * 1040)
+}
+
+.domvi-artboard .left-\[10px\] {
+  left: calc(var(--du) * 10)
+}
+
+.domvi-artboard .left-\[1356px\] {
+  left: calc(var(--du) * 1356)
+}
+
+.domvi-artboard .left-\[21px\] {
+  left: calc(var(--du) * 21)
+}
+
+.domvi-artboard .left-\[240px\] {
+  left: calc(var(--du) * 240)
+}
+
+.domvi-artboard .left-\[245px\] {
+  left: calc(var(--du) * 245)
+}
+
+.domvi-artboard .left-\[261px\] {
+  left: calc(var(--du) * 261)
+}
+
+.domvi-artboard .left-\[282px\] {
+  left: calc(var(--du) * 282)
+}
+
+.domvi-artboard .left-\[332px\] {
+  left: calc(var(--du) * 332)
+}
+
+.domvi-artboard .left-\[342px\] {
+  left: calc(var(--du) * 342)
+}
+
+.domvi-artboard .left-\[35px\] {
+  left: calc(var(--du) * 35)
+}
+
+.domvi-artboard .left-\[38px\] {
+  left: calc(var(--du) * 38)
+}
+
+.domvi-artboard .left-\[40px\] {
+  left: calc(var(--du) * 40)
+}
+
+.domvi-artboard .left-\[41px\] {
+  left: calc(var(--du) * 41)
+}
+
+.domvi-artboard .left-\[422px\] {
+  left: calc(var(--du) * 422)
+}
+
+.domvi-artboard .left-\[42px\] {
+  left: calc(var(--du) * 42)
+}
+
+.domvi-artboard .left-\[43px\] {
+  left: calc(var(--du) * 43)
+}
+
+.domvi-artboard .left-\[442px\] {
+  left: calc(var(--du) * 442)
+}
+
+.domvi-artboard .left-\[46px\] {
+  left: calc(var(--du) * 46)
+}
+
+.domvi-artboard .left-\[479px\] {
+  left: calc(var(--du) * 479)
+}
+
+.domvi-artboard .left-\[47px\] {
+  left: calc(var(--du) * 47)
+}
+
+.domvi-artboard .left-\[4px\] {
+  left: calc(var(--du) * 4)
+}
+
+.domvi-artboard .left-\[50px\] {
+  left: calc(var(--du) * 50)
+}
+
+.domvi-artboard .left-\[589px\] {
+  left: calc(var(--du) * 589)
+}
+
+.domvi-artboard .left-\[631px\] {
+  left: calc(var(--du) * 631)
+}
+
+.domvi-artboard .left-\[71px\] {
+  left: calc(var(--du) * 71)
+}
+
+.domvi-artboard .left-\[76px\] {
+  left: calc(var(--du) * 76)
+}
+
+.domvi-artboard .left-\[802px\] {
+  left: calc(var(--du) * 802)
+}
+
+.domvi-artboard .left-\[938px\] {
+  left: calc(var(--du) * 938)
+}
+
+.domvi-artboard .top-0 {
+  top: calc(var(--du) * 0)
+}
+
+.domvi-artboard .top-\[-0\.02\%\] {
+  top: -0.02%
+}
+
+.domvi-artboard .top-\[-101\.87\%\] {
+  top: -101.87%
+}
+
+.domvi-artboard .top-\[-104px\] {
+  top: calc(var(--du) * -104)
+}
+
+.domvi-artboard .top-\[-108\.55\%\] {
+  top: -108.55%
+}
+
+.domvi-artboard .top-\[-11\.37\%\] {
+  top: -11.37%
+}
+
+.domvi-artboard .top-\[-111px\] {
+  top: calc(var(--du) * -111)
+}
+
+.domvi-artboard .top-\[-138px\] {
+  top: calc(var(--du) * -138)
+}
+
+.domvi-artboard .top-\[-16\.26\%\] {
+  top: -16.26%
+}
+
+.domvi-artboard .top-\[-23px\] {
+  top: calc(var(--du) * -23)
+}
+
+.domvi-artboard .top-\[-24px\] {
+  top: calc(var(--du) * -24)
+}
+
+.domvi-artboard .top-\[-37px\] {
+  top: calc(var(--du) * -37)
+}
+
+.domvi-artboard .top-\[-42\.5px\] {
+  top: calc(var(--du) * -42.5)
+}
+
+.domvi-artboard .top-\[-61px\] {
+  top: calc(var(--du) * -61)
+}
+
+.domvi-artboard .top-\[-72\.5px\] {
+  top: calc(var(--du) * -72.5)
+}
+
+.domvi-artboard .top-\[-75\.76\%\] {
+  top: -75.76%
+}
+
+.domvi-artboard .top-\[-8\.29\%\] {
+  top: -8.29%
+}
+
+.domvi-artboard .top-\[-9\.29\%\] {
+  top: -9.29%
+}
+
+.domvi-artboard .top-\[1011px\] {
+  top: calc(var(--du) * 1011)
+}
+
+.domvi-artboard .top-\[1028px\] {
+  top: calc(var(--du) * 1028)
+}
+
+.domvi-artboard .top-\[1034px\] {
+  top: calc(var(--du) * 1034)
+}
+
+.domvi-artboard .top-\[109px\] {
+  top: calc(var(--du) * 109)
+}
+
+.domvi-artboard .top-\[1107px\] {
+  top: calc(var(--du) * 1107)
+}
+
+.domvi-artboard .top-\[1119px\] {
+  top: calc(var(--du) * 1119)
+}
+
+.domvi-artboard .top-\[1138px\] {
+  top: calc(var(--du) * 1138)
+}
+
+.domvi-artboard .top-\[1147px\] {
+  top: calc(var(--du) * 1147)
+}
+
+.domvi-artboard .top-\[1172px\] {
+  top: calc(var(--du) * 1172)
+}
+
+.domvi-artboard .top-\[1179px\] {
+  top: calc(var(--du) * 1179)
+}
+
+.domvi-artboard .top-\[128px\] {
+  top: calc(var(--du) * 128)
+}
+
+.domvi-artboard .top-\[1356px\] {
+  top: calc(var(--du) * 1356)
+}
+
+.domvi-artboard .top-\[13px\] {
+  top: calc(var(--du) * 13)
+}
+
+.domvi-artboard .top-\[1407px\] {
+  top: calc(var(--du) * 1407)
+}
+
+.domvi-artboard .top-\[1591px\] {
+  top: calc(var(--du) * 1591)
+}
+
+.domvi-artboard .top-\[181px\] {
+  top: calc(var(--du) * 181)
+}
+
+.domvi-artboard .top-\[1831px\] {
+  top: calc(var(--du) * 1831)
+}
+
+.domvi-artboard .top-\[192px\] {
+  top: calc(var(--du) * 192)
+}
+
+.domvi-artboard .top-\[2178px\] {
+  top: calc(var(--du) * 2178)
+}
+
+.domvi-artboard .top-\[2225px\] {
+  top: calc(var(--du) * 2225)
+}
+
+.domvi-artboard .top-\[2348px\] {
+  top: calc(var(--du) * 2348)
+}
+
+.domvi-artboard .top-\[241px\] {
+  top: calc(var(--du) * 241)
+}
+
+.domvi-artboard .top-\[2472px\] {
+  top: calc(var(--du) * 2472)
+}
+
+.domvi-artboard .top-\[2531px\] {
+  top: calc(var(--du) * 2531)
+}
+
+.domvi-artboard .top-\[2552px\] {
+  top: calc(var(--du) * 2552)
+}
+
+.domvi-artboard .top-\[255px\] {
+  top: calc(var(--du) * 255)
+}
+
+.domvi-artboard .top-\[2685px\] {
+  top: calc(var(--du) * 2685)
+}
+
+.domvi-artboard .top-\[2695px\] {
+  top: calc(var(--du) * 2695)
+}
+
+.domvi-artboard .top-\[281px\] {
+  top: calc(var(--du) * 281)
+}
+
+.domvi-artboard .top-\[308px\] {
+  top: calc(var(--du) * 308)
+}
+
+.domvi-artboard .top-\[313px\] {
+  top: calc(var(--du) * 313)
+}
+
+.domvi-artboard .top-\[3452px\] {
+  top: calc(var(--du) * 3452)
+}
+
+.domvi-artboard .top-\[38px\] {
+  top: calc(var(--du) * 38)
+}
+
+.domvi-artboard .top-\[462px\] {
+  top: calc(var(--du) * 462)
+}
+
+.domvi-artboard .top-\[569px\] {
+  top: calc(var(--du) * 569)
+}
+
+.domvi-artboard .top-\[69px\] {
+  top: calc(var(--du) * 69)
+}
+
+.domvi-artboard .top-\[81px\] {
+  top: calc(var(--du) * 81)
+}
+
+.domvi-artboard .top-\[853px\] {
+  top: calc(var(--du) * 853)
+}
+
+.domvi-artboard .top-\[855px\] {
+  top: calc(var(--du) * 855)
+}
+
+.domvi-artboard .top-\[85px\] {
+  top: calc(var(--du) * 85)
+}
+
+.domvi-artboard .top-\[962px\] {
+  top: calc(var(--du) * 962)
+}
+
+.domvi-artboard .top-\[975px\] {
+  top: calc(var(--du) * 975)
+}
+
+.domvi-artboard .isolate {
+  isolation: isolate
+}
+
+.domvi-artboard .z-\[1\] {
+  z-index: 1
+}
+
+.domvi-artboard .z-\[2\] {
+  z-index: 2
+}
+
+.domvi-artboard .mb-0 {
+  margin-bottom: calc(var(--du) * 0)
+}
+
+.domvi-artboard .ml-0 {
+  margin-left: calc(var(--du) * 0)
+}
+
+.domvi-artboard .ml-\[-0\.04px\] {
+  margin-left: calc(var(--du) * -0.04)
+}
+
+.domvi-artboard .ml-\[102\.48px\] {
+  margin-left: calc(var(--du) * 102.48)
+}
+
+.domvi-artboard .ml-\[20\.7px\] {
+  margin-left: calc(var(--du) * 20.7)
+}
+
+.domvi-artboard .ml-\[24\.3px\] {
+  margin-left: calc(var(--du) * 24.3)
+}
+
+.domvi-artboard .ml-\[29\.25px\] {
+  margin-left: calc(var(--du) * 29.25)
+}
+
+.domvi-artboard .ml-\[29\.7px\] {
+  margin-left: calc(var(--du) * 29.7)
+}
+
+.domvi-artboard .ml-\[31\.05px\] {
+  margin-left: calc(var(--du) * 31.05)
+}
+
+.domvi-artboard .ml-\[342\.04px\] {
+  margin-left: calc(var(--du) * 342.04)
+}
+
+.domvi-artboard .mr-\[-30px\] {
+  margin-right: calc(var(--du) * -30)
+}
+
+.domvi-artboard .mr-\[-454px\] {
+  margin-right: calc(var(--du) * -454)
+}
+
+.domvi-artboard .mt-0 {
+  margin-top: calc(var(--du) * 0)
+}
+
+.domvi-artboard .mt-\[0\.11px\] {
+  margin-top: calc(var(--du) * 0.11)
+}
+
+.domvi-artboard .mt-\[116\.1px\] {
+  margin-top: calc(var(--du) * 116.1)
+}
+
+.domvi-artboard .mt-\[143\.1px\] {
+  margin-top: calc(var(--du) * 143.1)
+}
+
+.domvi-artboard .mt-\[17\.1px\] {
+  margin-top: calc(var(--du) * 17.1)
+}
+
+.domvi-artboard .mt-\[17\.62px\] {
+  margin-top: calc(var(--du) * 17.62)
+}
+
+.domvi-artboard .mt-\[17\.98px\] {
+  margin-top: calc(var(--du) * 17.98)
+}
+
+.domvi-artboard .mt-\[170\.1px\] {
+  margin-top: calc(var(--du) * 170.1)
+}
+
+.domvi-artboard .mt-\[27px\] {
+  margin-top: calc(var(--du) * 27)
+}
+
+.domvi-artboard .mt-\[34\.41px\] {
+  margin-top: calc(var(--du) * 34.41)
+}
+
+.domvi-artboard .mt-\[70\.2px\] {
+  margin-top: calc(var(--du) * 70.2)
+}
+
+.domvi-artboard .block {
+  display: block
+}
+
+.domvi-artboard .flex {
+  display: flex
+}
+
+.domvi-artboard .inline-grid {
+  display: inline-grid
+}
+
+.domvi-artboard .contents {
+  display: contents
+}
+
+.domvi-artboard .size-\[16px\] {
+  width: calc(var(--du) * 16);
+  height: calc(var(--du) * 16)
+}
+
+.domvi-artboard .size-\[17px\] {
+  width: calc(var(--du) * 17);
+  height: calc(var(--du) * 17)
+}
+
+.domvi-artboard .size-\[18px\] {
+  width: calc(var(--du) * 18);
+  height: calc(var(--du) * 18)
+}
+
+.domvi-artboard .size-\[22px\] {
+  width: calc(var(--du) * 22);
+  height: calc(var(--du) * 22)
+}
+
+.domvi-artboard .size-\[23px\] {
+  width: calc(var(--du) * 23);
+  height: calc(var(--du) * 23)
+}
+
+.domvi-artboard .size-\[43\.2px\] {
+  width: calc(var(--du) * 43.2);
+  height: calc(var(--du) * 43.2)
+}
+
+.domvi-artboard .size-\[47px\] {
+  width: calc(var(--du) * 47);
+  height: calc(var(--du) * 47)
+}
+
+.domvi-artboard .size-full {
+  width: 100%;
+  height: 100%
+}
+
+.domvi-artboard .h-\[100px\] {
+  height: calc(var(--du) * 100)
+}
+
+.domvi-artboard .h-\[101\.17\%\] {
+  height: 101.17%
+}
+
+.domvi-artboard .h-\[101\.76\%\] {
+  height: 101.76%
+}
+
+.domvi-artboard .h-\[101px\] {
+  height: calc(var(--du) * 101)
+}
+
+.domvi-artboard .h-\[102\.11\%\] {
+  height: 102.11%
+}
+
+.domvi-artboard .h-\[105\.15\%\] {
+  height: 105.15%
+}
+
+.domvi-artboard .h-\[107px\] {
+  height: calc(var(--du) * 107)
+}
+
+.domvi-artboard .h-\[1083px\] {
+  height: calc(var(--du) * 1083)
+}
+
+.domvi-artboard .h-\[109\.84\%\] {
+  height: 109.84%
+}
+
+.domvi-artboard .h-\[111\.37\%\] {
+  height: 111.37%
+}
+
+.domvi-artboard .h-\[111\.48\%\] {
+  height: 111.48%
+}
+
+.domvi-artboard .h-\[114px\] {
+  height: calc(var(--du) * 114)
+}
+
+.domvi-artboard .h-\[116\.26\%\] {
+  height: 116.26%
+}
+
+.domvi-artboard .h-\[117\.68\%\] {
+  height: 117.68%
+}
+
+.domvi-artboard .h-\[118\.62\%\] {
+  height: 118.62%
+}
+
+.domvi-artboard .h-\[119\.2\%\] {
+  height: 119.2%
+}
+
+.domvi-artboard .h-\[1190px\] {
+  height: calc(var(--du) * 1190)
+}
+
+.domvi-artboard .h-\[124\.47\%\] {
+  height: 124.47%
+}
+
+.domvi-artboard .h-\[125\.88\%\] {
+  height: 125.88%
+}
+
+.domvi-artboard .h-\[126\.11\%\] {
+  height: 126.11%
+}
+
+.domvi-artboard .h-\[126\.81\%\] {
+  height: 126.81%
+}
+
+.domvi-artboard .h-\[127\.4\%\] {
+  height: 127.4%
+}
+
+.domvi-artboard .h-\[128\.1\%\] {
+  height: 128.1%
+}
+
+.domvi-artboard .h-\[132\.2\%\] {
+  height: 132.2%
+}
+
+.domvi-artboard .h-\[132\.32\%\] {
+  height: 132.32%
+}
+
+.domvi-artboard .h-\[133\.72\%\] {
+  height: 133.72%
+}
+
+.domvi-artboard .h-\[138\.17\%\] {
+  height: 138.17%
+}
+
+.domvi-artboard .h-\[140\.28\%\] {
+  height: 140.28%
+}
+
+.domvi-artboard .h-\[141\.24\%\] {
+  height: 141.24%
+}
+
+.domvi-artboard .h-\[143\.16\%\] {
+  height: 143.16%
+}
+
+.domvi-artboard .h-\[143\.79\%\] {
+  height: 143.79%
+}
+
+.domvi-artboard .h-\[1433px\] {
+  height: calc(var(--du) * 1433)
+}
+
+.domvi-artboard .h-\[145\.78\%\] {
+  height: 145.78%
+}
+
+.domvi-artboard .h-\[1459px\] {
+  height: calc(var(--du) * 1459)
+}
+
+.domvi-artboard .h-\[146\.6\%\] {
+  height: 146.6%
+}
+
+.domvi-artboard .h-\[147\.42\%\] {
+  height: 147.42%
+}
+
+.domvi-artboard .h-\[1496px\] {
+  height: calc(var(--du) * 1496)
+}
+
+.domvi-artboard .h-\[1504px\] {
+  height: calc(var(--du) * 1504)
+}
+
+.domvi-artboard .h-\[152\.11\%\] {
+  height: 152.11%
+}
+
+.domvi-artboard .h-\[16\.2px\] {
+  height: calc(var(--du) * 16.2)
+}
+
+.domvi-artboard .h-\[16\.812px\] {
+  height: calc(var(--du) * 16.812)
+}
+
+.domvi-artboard .h-\[162px\] {
+  height: calc(var(--du) * 162)
+}
+
+.domvi-artboard .h-\[173px\] {
+  height: calc(var(--du) * 173)
+}
+
+.domvi-artboard .h-\[175\.5px\] {
+  height: calc(var(--du) * 175.5)
+}
+
+.domvi-artboard .h-\[18px\] {
+  height: calc(var(--du) * 18)
+}
+
+.domvi-artboard .h-\[197px\] {
+  height: calc(var(--du) * 197)
+}
+
+.domvi-artboard .h-\[201\.41\%\] {
+  height: 201.41%
+}
+
+.domvi-artboard .h-\[203\.5px\] {
+  height: calc(var(--du) * 203.5)
+}
+
+.domvi-artboard .h-\[2060px\] {
+  height: calc(var(--du) * 2060)
+}
+
+.domvi-artboard .h-\[207\.75\%\] {
+  height: 207.75%
+}
+
+.domvi-artboard .h-\[207\.75px\] {
+  height: calc(var(--du) * 207.75)
+}
+
+.domvi-artboard .h-\[208\.8px\] {
+  height: calc(var(--du) * 208.8)
+}
+
+.domvi-artboard .h-\[209px\] {
+  height: calc(var(--du) * 209)
+}
+
+.domvi-artboard .h-\[211\.5px\] {
+  height: calc(var(--du) * 211.5)
+}
+
+.domvi-artboard .h-\[212\.65\%\] {
+  height: 212.65%
+}
+
+.domvi-artboard .h-\[213\.5px\] {
+  height: calc(var(--du) * 213.5)
+}
+
+.domvi-artboard .h-\[215\.75px\] {
+  height: calc(var(--du) * 215.75)
+}
+
+.domvi-artboard .h-\[217\.25px\] {
+  height: calc(var(--du) * 217.25)
+}
+
+.domvi-artboard .h-\[232\.32\%\] {
+  height: 232.32%
+}
+
+.domvi-artboard .h-\[23px\] {
+  height: calc(var(--du) * 23)
+}
+
+.domvi-artboard .h-\[246\.6\%\] {
+  height: 246.6%
+}
+
+.domvi-artboard .h-\[278\.69\%\] {
+  height: 278.69%
+}
+
+.domvi-artboard .h-\[304\.59\%\] {
+  height: 304.59%
+}
+
+.domvi-artboard .h-\[30px\] {
+  height: calc(var(--du) * 30)
+}
+
+.domvi-artboard .h-\[398px\] {
+  height: calc(var(--du) * 398)
+}
+
+.domvi-artboard .h-\[418px\] {
+  height: calc(var(--du) * 418)
+}
+
+.domvi-artboard .h-\[425px\] {
+  height: calc(var(--du) * 425)
+}
+
+.domvi-artboard .h-\[43\.64px\] {
+  height: calc(var(--du) * 43.64)
+}
+
+.domvi-artboard .h-\[448px\] {
+  height: calc(var(--du) * 448)
+}
+
+.domvi-artboard .h-\[456px\] {
+  height: calc(var(--du) * 456)
+}
+
+.domvi-artboard .h-\[474px\] {
+  height: calc(var(--du) * 474)
+}
+
+.domvi-artboard .h-\[489px\] {
+  height: calc(var(--du) * 489)
+}
+
+.domvi-artboard .h-\[496px\] {
+  height: calc(var(--du) * 496)
+}
+
+.domvi-artboard .h-\[500px\] {
+  height: calc(var(--du) * 500)
+}
+
+.domvi-artboard .h-\[527\.75px\] {
+  height: calc(var(--du) * 527.75)
+}
+
+.domvi-artboard .h-\[538px\] {
+  height: calc(var(--du) * 538)
+}
+
+.domvi-artboard .h-\[543px\] {
+  height: calc(var(--du) * 543)
+}
+
+.domvi-artboard .h-\[553px\] {
+  height: calc(var(--du) * 553)
+}
+
+.domvi-artboard .h-\[568px\] {
+  height: calc(var(--du) * 568)
+}
+
+.domvi-artboard .h-\[580px\] {
+  height: calc(var(--du) * 580)
+}
+
+.domvi-artboard .h-\[588px\] {
+  height: calc(var(--du) * 588)
+}
+
+.domvi-artboard .h-\[60\.898px\] {
+  height: calc(var(--du) * 60.898)
+}
+
+.domvi-artboard .h-\[612px\] {
+  height: calc(var(--du) * 612)
+}
+
+.domvi-artboard .h-\[629px\] {
+  height: calc(var(--du) * 629)
+}
+
+.domvi-artboard .h-\[62px\] {
+  height: calc(var(--du) * 62)
+}
+
+.domvi-artboard .h-\[689px\] {
+  height: calc(var(--du) * 689)
+}
+
+.domvi-artboard .h-\[711px\] {
+  height: calc(var(--du) * 711)
+}
+
+.domvi-artboard .h-\[76\.857px\] {
+  height: calc(var(--du) * 76.857)
+}
+
+.domvi-artboard .h-\[788px\] {
+  height: calc(var(--du) * 788)
+}
+
+.domvi-artboard .h-\[791px\] {
+  height: calc(var(--du) * 791)
+}
+
+.domvi-artboard .h-\[821px\] {
+  height: calc(var(--du) * 821)
+}
+
+.domvi-artboard .h-\[831px\] {
+  height: calc(var(--du) * 831)
+}
+
+.domvi-artboard .h-\[854px\] {
+  height: calc(var(--du) * 854)
+}
+
+.domvi-artboard .h-\[87px\] {
+  height: calc(var(--du) * 87)
+}
+
+.domvi-artboard .h-\[8px\] {
+  height: calc(var(--du) * 8)
+}
+
+.domvi-artboard .h-\[90px\] {
+  height: calc(var(--du) * 90)
+}
+
+.domvi-artboard .h-\[91px\] {
+  height: calc(var(--du) * 91)
+}
+
+.domvi-artboard .h-\[95px\] {
+  height: calc(var(--du) * 95)
+}
+
+.domvi-artboard .h-\[96\.14\%\] {
+  height: 96.14%
+}
+
+.domvi-artboard .h-\[964px\] {
+  height: calc(var(--du) * 964)
+}
+
+.domvi-artboard .h-\[967px\] {
+  height: calc(var(--du) * 967)
+}
+
+.domvi-artboard .h-\[97\.89\%\] {
+  height: 97.89%
+}
+
+.domvi-artboard .h-\[99px\] {
+  height: calc(var(--du) * 99)
+}
+
+.domvi-artboard .h-full {
+  height: 100%
+}
+
+.domvi-artboard .min-h-px {
+  min-height: calc(var(--du) * 1)
+}
+
+.domvi-artboard .w-\[100\.03\%\] {
+  width: 100.03%
+}
+
+.domvi-artboard .w-\[100\.85\%\] {
+  width: 100.85%
+}
+
+.domvi-artboard .w-\[1001px\] {
+  width: calc(var(--du) * 1001)
+}
+
+.domvi-artboard .w-\[100px\] {
+  width: calc(var(--du) * 100)
+}
+
+.domvi-artboard .w-\[1021px\] {
+  width: calc(var(--du) * 1021)
+}
+
+.domvi-artboard .w-\[1026px\] {
+  width: calc(var(--du) * 1026)
+}
+
+.domvi-artboard .w-\[108px\] {
+  width: calc(var(--du) * 108)
+}
+
+.domvi-artboard .w-\[1097px\] {
+  width: calc(var(--du) * 1097)
+}
+
+.domvi-artboard .w-\[11\.823px\] {
+  width: calc(var(--du) * 11.823)
+}
+
+.domvi-artboard .w-\[11\.956px\] {
+  width: calc(var(--du) * 11.956)
+}
+
+.domvi-artboard .w-\[110\.167px\] {
+  width: calc(var(--du) * 110.167)
+}
+
+.domvi-artboard .w-\[116px\] {
+  width: calc(var(--du) * 116)
+}
+
+.domvi-artboard .w-\[124\.5\%\] {
+  width: 124.5%
+}
+
+.domvi-artboard .w-\[125\.17\%\] {
+  width: 125.17%
+}
+
+.domvi-artboard .w-\[126px\] {
+  width: calc(var(--du) * 126)
+}
+
+.domvi-artboard .w-\[12px\] {
+  width: calc(var(--du) * 12)
+}
+
+.domvi-artboard .w-\[1306px\] {
+  width: calc(var(--du) * 1306)
+}
+
+.domvi-artboard .w-\[1310px\] {
+  width: calc(var(--du) * 1310)
+}
+
+.domvi-artboard .w-\[1311px\] {
+  width: calc(var(--du) * 1311)
+}
+
+.domvi-artboard .w-\[1316px\] {
+  width: calc(var(--du) * 1316)
+}
+
+.domvi-artboard .w-\[1321px\] {
+  width: calc(var(--du) * 1321)
+}
+
+.domvi-artboard .w-\[1324px\] {
+  width: calc(var(--du) * 1324)
+}
+
+.domvi-artboard .w-\[1366px\] {
+  width: calc(var(--du) * 1366)
+}
+
+.domvi-artboard .w-\[138px\] {
+  width: calc(var(--du) * 138)
+}
+
+.domvi-artboard .w-\[1392px\] {
+  width: calc(var(--du) * 1392)
+}
+
+.domvi-artboard .w-\[1403px\] {
+  width: calc(var(--du) * 1403)
+}
+
+.domvi-artboard .w-\[143px\] {
+  width: calc(var(--du) * 143)
+}
+
+.domvi-artboard .w-\[148px\] {
+  width: calc(var(--du) * 148)
+}
+
+.domvi-artboard .w-\[1504px\] {
+  width: calc(var(--du) * 1504)
+}
+
+.domvi-artboard .w-\[150px\] {
+  width: calc(var(--du) * 150)
+}
+
+.domvi-artboard .w-\[151px\] {
+  width: calc(var(--du) * 151)
+}
+
+.domvi-artboard .w-\[157\.333px\] {
+  width: calc(var(--du) * 157.333)
+}
+
+.domvi-artboard .w-\[157px\] {
+  width: calc(var(--du) * 157)
+}
+
+.domvi-artboard .w-\[158px\] {
+  width: calc(var(--du) * 158)
+}
+
+.domvi-artboard .w-\[159px\] {
+  width: calc(var(--du) * 159)
+}
+
+.domvi-artboard .w-\[160px\] {
+  width: calc(var(--du) * 160)
+}
+
+.domvi-artboard .w-\[161px\] {
+  width: calc(var(--du) * 161)
+}
+
+.domvi-artboard .w-\[162px\] {
+  width: calc(var(--du) * 162)
+}
+
+.domvi-artboard .w-\[167px\] {
+  width: calc(var(--du) * 167)
+}
+
+.domvi-artboard .w-\[17\.1px\] {
+  width: calc(var(--du) * 17.1)
+}
+
+.domvi-artboard .w-\[172px\] {
+  width: calc(var(--du) * 172)
+}
+
+.domvi-artboard .w-\[174px\] {
+  width: calc(var(--du) * 174)
+}
+
+.domvi-artboard .w-\[175px\] {
+  width: calc(var(--du) * 175)
+}
+
+.domvi-artboard .w-\[176px\] {
+  width: calc(var(--du) * 176)
+}
+
+.domvi-artboard .w-\[185px\] {
+  width: calc(var(--du) * 185)
+}
+
+.domvi-artboard .w-\[1866px\] {
+  width: calc(var(--du) * 1866)
+}
+
+.domvi-artboard .w-\[187px\] {
+  width: calc(var(--du) * 187)
+}
+
+.domvi-artboard .w-\[18px\] {
+  width: calc(var(--du) * 18)
+}
+
+.domvi-artboard .w-\[191px\] {
+  width: calc(var(--du) * 191)
+}
+
+.domvi-artboard .w-\[196px\] {
+  width: calc(var(--du) * 196)
+}
+
+.domvi-artboard .w-\[200px\] {
+  width: calc(var(--du) * 200)
+}
+
+.domvi-artboard .w-\[205px\] {
+  width: calc(var(--du) * 205)
+}
+
+.domvi-artboard .w-\[220px\] {
+  width: calc(var(--du) * 220)
+}
+
+.domvi-artboard .w-\[227\.87\%\] {
+  width: 227.87%
+}
+
+.domvi-artboard .w-\[228\.858px\] {
+  width: calc(var(--du) * 228.858)
+}
+
+.domvi-artboard .w-\[2308px\] {
+  width: calc(var(--du) * 2308)
+}
+
+.domvi-artboard .w-\[245px\] {
+  width: calc(var(--du) * 245)
+}
+
+.domvi-artboard .w-\[247\.5px\] {
+  width: calc(var(--du) * 247.5)
+}
+
+.domvi-artboard .w-\[248px\] {
+  width: calc(var(--du) * 248)
+}
+
+.domvi-artboard .w-\[258px\] {
+  width: calc(var(--du) * 258)
+}
+
+.domvi-artboard .w-\[25px\] {
+  width: calc(var(--du) * 25)
+}
+
+.domvi-artboard .w-\[26px\] {
+  width: calc(var(--du) * 26)
+}
+
+.domvi-artboard .w-\[277px\] {
+  width: calc(var(--du) * 277)
+}
+
+.domvi-artboard .w-\[280px\] {
+  width: calc(var(--du) * 280)
+}
+
+.domvi-artboard .w-\[291px\] {
+  width: calc(var(--du) * 291)
+}
+
+.domvi-artboard .w-\[300px\] {
+  width: calc(var(--du) * 300)
+}
+
+.domvi-artboard .w-\[315\.333px\] {
+  width: calc(var(--du) * 315.333)
+}
+
+.domvi-artboard .w-\[327px\] {
+  width: calc(var(--du) * 327)
+}
+
+.domvi-artboard .w-\[339px\] {
+  width: calc(var(--du) * 339)
+}
+
+.domvi-artboard .w-\[341\.5px\] {
+  width: calc(var(--du) * 341.5)
+}
+
+.domvi-artboard .w-\[350px\] {
+  width: calc(var(--du) * 350)
+}
+
+.domvi-artboard .w-\[360px\] {
+  width: calc(var(--du) * 360)
+}
+
+.domvi-artboard .w-\[373px\] {
+  width: calc(var(--du) * 373)
+}
+
+.domvi-artboard .w-\[393\.333px\] {
+  width: calc(var(--du) * 393.333)
+}
+
+.domvi-artboard .w-\[394px\] {
+  width: calc(var(--du) * 394)
+}
+
+.domvi-artboard .w-\[41px\] {
+  width: calc(var(--du) * 41)
+}
+
+.domvi-artboard .w-\[423px\] {
+  width: calc(var(--du) * 423)
+}
+
+.domvi-artboard .w-\[424px\] {
+  width: calc(var(--du) * 424)
+}
+
+.domvi-artboard .w-\[426px\] {
+  width: calc(var(--du) * 426)
+}
+
+.domvi-artboard .w-\[429px\] {
+  width: calc(var(--du) * 429)
+}
+
+.domvi-artboard .w-\[438\.667px\] {
+  width: calc(var(--du) * 438.667)
+}
+
+.domvi-artboard .w-\[440px\] {
+  width: calc(var(--du) * 440)
+}
+
+.domvi-artboard .w-\[470px\] {
+  width: calc(var(--du) * 470)
+}
+
+.domvi-artboard .w-\[500px\] {
+  width: calc(var(--du) * 500)
+}
+
+.domvi-artboard .w-\[654px\] {
+  width: calc(var(--du) * 654)
+}
+
+.domvi-artboard .w-\[657px\] {
+  width: calc(var(--du) * 657)
+}
+
+.domvi-artboard .w-\[664px\] {
+  width: calc(var(--du) * 664)
+}
+
+.domvi-artboard .w-\[680px\] {
+  width: calc(var(--du) * 680)
+}
+
+.domvi-artboard .w-\[696px\] {
+  width: calc(var(--du) * 696)
+}
+
+.domvi-artboard .w-\[716px\] {
+  width: calc(var(--du) * 716)
+}
+
+.domvi-artboard .w-\[737px\] {
+  width: calc(var(--du) * 737)
+}
+
+.domvi-artboard .w-\[751px\] {
+  width: calc(var(--du) * 751)
+}
+
+.domvi-artboard .w-\[755px\] {
+  width: calc(var(--du) * 755)
+}
+
+.domvi-artboard .w-\[758px\] {
+  width: calc(var(--du) * 758)
+}
+
+.domvi-artboard .w-\[766px\] {
+  width: calc(var(--du) * 766)
+}
+
+.domvi-artboard .w-\[767px\] {
+  width: calc(var(--du) * 767)
+}
+
+.domvi-artboard .w-\[768px\] {
+  width: calc(var(--du) * 768)
+}
+
+.domvi-artboard .w-\[771px\] {
+  width: calc(var(--du) * 771)
+}
+
+.domvi-artboard .w-\[772px\] {
+  width: calc(var(--du) * 772)
+}
+
+.domvi-artboard .w-\[78\.538px\] {
+  width: calc(var(--du) * 78.538)
+}
+
+.domvi-artboard .w-\[800px\] {
+  width: calc(var(--du) * 800)
+}
+
+.domvi-artboard .w-\[801px\] {
+  width: calc(var(--du) * 801)
+}
+
+.domvi-artboard .w-\[806px\] {
+  width: calc(var(--du) * 806)
+}
+
+.domvi-artboard .w-\[860px\] {
+  width: calc(var(--du) * 860)
+}
+
+.domvi-artboard .w-\[869px\] {
+  width: calc(var(--du) * 869)
+}
+
+.domvi-artboard .w-\[880px\] {
+  width: calc(var(--du) * 880)
+}
+
+.domvi-artboard .w-\[881px\] {
+  width: calc(var(--du) * 881)
+}
+
+.domvi-artboard .w-\[90px\] {
+  width: calc(var(--du) * 90)
+}
+
+.domvi-artboard .w-\[92\.25px\] {
+  width: calc(var(--du) * 92.25)
+}
+
+.domvi-artboard .w-\[924px\] {
+  width: calc(var(--du) * 924)
+}
+
+.domvi-artboard .w-\[92px\] {
+  width: calc(var(--du) * 92)
+}
+
+.domvi-artboard .w-\[979px\] {
+  width: calc(var(--du) * 979)
+}
+
+.domvi-artboard .w-\[min-content\] {
+  width: -moz-min-content;
+  width: min-content
+}
+
+.domvi-artboard .w-full {
+  width: 100%
+}
+
+.domvi-artboard .min-w-\[110px\] {
+  min-width: calc(var(--du) * 110)
+}
+
+.domvi-artboard .min-w-\[300px\] {
+  min-width: calc(var(--du) * 300)
+}
+
+.domvi-artboard .min-w-full {
+  min-width: 100%
+}
+
+.domvi-artboard .min-w-px {
+  min-width: calc(var(--du) * 1)
+}
+
+.domvi-artboard .max-w-none {
+  max-width: none
+}
+
+.domvi-artboard .flex-\[1_0_0\] {
+  flex: 1 0 0
+}
+
+.domvi-artboard .shrink-0 {
+  flex-shrink: 0
+}
+
+.domvi-artboard .-translate-x-1\/2 {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.domvi-artboard .-translate-x-full {
+  --tw-translate-x: -100%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.domvi-artboard .grid-cols-\[max-content\] {
+  grid-template-columns: max-content
+}
+
+.domvi-artboard .grid-rows-\[max-content\] {
+  grid-template-rows: max-content
+}
+
+.domvi-artboard .flex-row {
+  flex-direction: row
+}
+
+.domvi-artboard .flex-col {
+  flex-direction: column
+}
+
+.domvi-artboard .flex-wrap {
+  flex-wrap: wrap
+}
+
+.domvi-artboard .place-items-start {
+  place-items: start
+}
+
+.domvi-artboard .content-center {
+  align-content: center
+}
+
+.domvi-artboard .content-stretch {
+  align-content: stretch
+}
+
+.domvi-artboard .items-start {
+  align-items: flex-start
+}
+
+.domvi-artboard .items-end {
+  align-items: flex-end
+}
+
+.domvi-artboard .items-center {
+  align-items: center
+}
+
+.domvi-artboard .justify-end {
+  justify-content: flex-end
+}
+
+.domvi-artboard .justify-center {
+  justify-content: center
+}
+
+.domvi-artboard .justify-between {
+  justify-content: space-between
+}
+
+.domvi-artboard .gap-\[12px\] {
+  gap: calc(var(--du) * 12)
+}
+
+.domvi-artboard .gap-\[14\.5px\] {
+  gap: calc(var(--du) * 14.5)
+}
+
+.domvi-artboard .gap-\[14\.75px\] {
+  gap: calc(var(--du) * 14.75)
+}
+
+.domvi-artboard .gap-\[17px\] {
+  gap: calc(var(--du) * 17)
+}
+
+.domvi-artboard .gap-\[19px\] {
+  gap: calc(var(--du) * 19)
+}
+
+.domvi-artboard .gap-\[22px\] {
+  gap: calc(var(--du) * 22)
+}
+
+.domvi-artboard .gap-\[23px\] {
+  gap: calc(var(--du) * 23)
+}
+
+.domvi-artboard .gap-\[24px\] {
+  gap: calc(var(--du) * 24)
+}
+
+.domvi-artboard .gap-\[25px\] {
+  gap: calc(var(--du) * 25)
+}
+
+.domvi-artboard .gap-\[27px\] {
+  gap: calc(var(--du) * 27)
+}
+
+.domvi-artboard .gap-\[2px\] {
+  gap: calc(var(--du) * 2)
+}
+
+.domvi-artboard .gap-\[30px\] {
+  gap: calc(var(--du) * 30)
+}
+
+.domvi-artboard .gap-\[32px\] {
+  gap: calc(var(--du) * 32)
+}
+
+.domvi-artboard .gap-\[33px\] {
+  gap: calc(var(--du) * 33)
+}
+
+.domvi-artboard .gap-\[37px\] {
+  gap: calc(var(--du) * 37)
+}
+
+.domvi-artboard .gap-\[38px\] {
+  gap: calc(var(--du) * 38)
+}
+
+.domvi-artboard .gap-\[3px\] {
+  gap: calc(var(--du) * 3)
+}
+
+.domvi-artboard .gap-\[43px\] {
+  gap: calc(var(--du) * 43)
+}
+
+.domvi-artboard .gap-\[4px\] {
+  gap: calc(var(--du) * 4)
+}
+
+.domvi-artboard .gap-\[62px\] {
+  gap: calc(var(--du) * 62)
+}
+
+.domvi-artboard .gap-\[64px\] {
+  gap: calc(var(--du) * 64)
+}
+
+.domvi-artboard .gap-\[6px\] {
+  gap: calc(var(--du) * 6)
+}
+
+.domvi-artboard .gap-\[70px\] {
+  gap: calc(var(--du) * 70)
+}
+
+.domvi-artboard .gap-\[72px\] {
+  gap: calc(var(--du) * 72)
+}
+
+.domvi-artboard .gap-\[73px\] {
+  gap: calc(var(--du) * 73)
+}
+
+.domvi-artboard .gap-\[7px\] {
+  gap: calc(var(--du) * 7)
+}
+
+.domvi-artboard .gap-\[8px\] {
+  gap: calc(var(--du) * 8)
+}
+
+.domvi-artboard .gap-\[var\(--even-numbers\\\/2\2c 2px\)\] {
+  gap: var(--even-numbers\/2,calc(var(--du) * 2))
+}
+
+.domvi-artboard .gap-\[var\(--general-values\\\/sizing\\\/desktop\\\/1-ultra-tiny-padding\2c 4px\)\] {
+  gap: var(--general-values\/sizing\/desktop\/1-ultra-tiny-padding,calc(var(--du) * 4))
+}
+
+.domvi-artboard .gap-\[var\(--general-values\\\/sizing\\\/desktop\\\/2-tiny-padding\2c 6px\)\] {
+  gap: var(--general-values\/sizing\/desktop\/2-tiny-padding,calc(var(--du) * 6))
+}
+
+.domvi-artboard .gap-\[var\(--general-values\\\/sizing\\\/desktop\\\/3-small-padding\2c 8px\)\] {
+  gap: var(--general-values\/sizing\/desktop\/3-small-padding,calc(var(--du) * 8))
+}
+
+.domvi-artboard .gap-\[var\(--general-values\\\/sizing\\\/desktop\\\/4-default-padding\2c 12px\)\] {
+  gap: var(--general-values\/sizing\/desktop\/4-default-padding,calc(var(--du) * 12))
+}
+
+.domvi-artboard .gap-\[var\(--general-values\\\/sizing\\\/global\\\/section-gutter\2c 16px\)\] {
+  gap: var(--general-values\/sizing\/global\/section-gutter,calc(var(--du) * 16))
+}
+
+.domvi-artboard .self-stretch {
+  align-self: stretch
+}
+
+.domvi-artboard .overflow-hidden {
+  overflow: hidden
+}
+
+.domvi-artboard .overflow-clip {
+  overflow: clip
+}
+
+.domvi-artboard .whitespace-nowrap {
+  white-space: nowrap
+}
+
+.domvi-artboard .rounded-\[100px\] {
+  border-radius: calc(var(--du) * 100)
+}
+
+.domvi-artboard .rounded-\[16px\] {
+  border-radius: calc(var(--du) * 16)
+}
+
+.domvi-artboard .rounded-\[29px\] {
+  border-radius: calc(var(--du) * 29)
+}
+
+.domvi-artboard .rounded-\[2px\] {
+  border-radius: calc(var(--du) * 2)
+}
+
+.domvi-artboard .rounded-\[35px\] {
+  border-radius: calc(var(--du) * 35)
+}
+
+.domvi-artboard .rounded-\[40px\] {
+  border-radius: calc(var(--du) * 40)
+}
+
+.domvi-artboard .rounded-\[42px\] {
+  border-radius: calc(var(--du) * 42)
+}
+
+.domvi-artboard .rounded-\[8px\] {
+  border-radius: calc(var(--du) * 8)
+}
+
+.domvi-artboard .rounded-\[99px\] {
+  border-radius: calc(var(--du) * 99)
+}
+
+.domvi-artboard .rounded-\[var\(--general-values\\\/sizing\\\/global\\\/default-corner-radius-regular\2c 8px\)\] {
+  border-radius: var(--general-values\/sizing\/global\/default-corner-radius-regular,calc(var(--du) * 8))
+}
+
+.domvi-artboard .rounded-\[var\(--scroll-edge-effect\\\/blur-radius\2c 10px\)\] {
+  border-radius: var(--scroll-edge-effect\/blur-radius,calc(var(--du) * 10))
+}
+
+.domvi-artboard .border {
+  border-width: calc(var(--du) * 1)
+}
+
+.domvi-artboard .border-b {
+  border-bottom-width: calc(var(--du) * 1)
+}
+
+.domvi-artboard .border-r {
+  border-right-width: calc(var(--du) * 1)
+}
+
+.domvi-artboard .border-solid {
+  border-style: solid
+}
+
+.domvi-artboard .border-\[\#ccc\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(204 204 204 / var(--tw-border-opacity, 1))
+}
+
+.domvi-artboard .border-\[\#e5e5e5\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(229 229 229 / var(--tw-border-opacity, 1))
+}
+
+.domvi-artboard .border-\[var\(--general-values\\\/borders\2c \#dbdfed\)\] {
+  border-color: var(--general-values\/borders,#dbdfed)
+}
+
+.domvi-artboard .border-white {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1))
+}
+
+.domvi-artboard .bg-\[\#1e66f6\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 102 246 / var(--tw-bg-opacity, 1))
+}
+
+.domvi-artboard .bg-\[\#387ade\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(56 122 222 / var(--tw-bg-opacity, 1))
+}
+
+.domvi-artboard .bg-\[\#447ddc\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(68 125 220 / var(--tw-bg-opacity, 1))
+}
+
+.domvi-artboard .bg-\[\#aeb5c3\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(174 181 195 / var(--tw-bg-opacity, 1))
+}
+
+.domvi-artboard .bg-\[\#f3f5fa\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(243 245 250 / var(--tw-bg-opacity, 1))
+}
+
+.domvi-artboard .bg-\[rgba\(0\2c 23\2c 72\2c 0\.39\)\] {
+  background-color: rgba(0,23,72,0.39)
+}
+
+.domvi-artboard .bg-\[rgba\(193\2c 221\2c 255\2c 0\.58\)\] {
+  background-color: rgba(193,221,255,0.58)
+}
+
+.domvi-artboard .bg-\[rgba\(255\2c 255\2c 255\2c 0\.13\)\] {
+  background-color: rgba(255,255,255,0.13)
+}
+
+.domvi-artboard .bg-\[rgba\(255\2c 255\2c 255\2c 0\.18\)\] {
+  background-color: rgba(255,255,255,0.18)
+}
+
+.domvi-artboard .bg-\[rgba\(255\2c 255\2c 255\2c 0\.56\)\] {
+  background-color: rgba(255,255,255,0.56)
+}
+
+.domvi-artboard .bg-\[rgba\(255\2c 255\2c 255\2c 0\.58\)\] {
+  background-color: rgba(255,255,255,0.58)
+}
+
+.domvi-artboard .bg-\[rgba\(255\2c 255\2c 255\2c 0\.7\)\] {
+  background-color: rgba(255,255,255,0.7)
+}
+
+.domvi-artboard .bg-\[rgba\(255\2c 255\2c 255\2c 0\.86\)\] {
+  background-color: rgba(255,255,255,0.86)
+}
+
+.domvi-artboard .bg-\[var\(--general-values\\\/borders\2c \#dbdfed\)\] {
+  background-color: var(--general-values\/borders,#dbdfed)
+}
+
+.domvi-artboard .bg-\[var\(--general-values\\\/primary-light-color\2c \#d9e8ff\)\] {
+  background-color: var(--general-values\/primary-light-color,#d9e8ff)
+}
+
+.domvi-artboard .bg-\[var\(--general-values\\\/whites\\\/white-100\2c white\)\] {
+  background-color: var(--general-values\/whites\/white-100,white)
+}
+
+.domvi-artboard .bg-\[var\(--general-values\\\/whites\\\/white-60\2c rgba\(255\2c 255\2c 255\2c 0\.6\)\)\] {
+  background-color: var(--general-values\/whites\/white-60,rgba(255,255,255,0.6))
+}
+
+.domvi-artboard .bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
+}
+
+.domvi-artboard .object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+
+.domvi-artboard .object-bottom {
+  -o-object-position: bottom;
+     object-position: bottom
+}
+
+.domvi-artboard .p-\[24px\] {
+  padding: calc(var(--du) * 24)
+}
+
+.domvi-artboard .p-\[4px\] {
+  padding: calc(var(--du) * 4)
+}
+
+.domvi-artboard .p-\[6px\] {
+  padding: calc(var(--du) * 6)
+}
+
+.domvi-artboard .p-\[8px\] {
+  padding: calc(var(--du) * 8)
+}
+
+.domvi-artboard .p-\[var\(--even-numbers\\\/2\2c 2px\)\] {
+  padding: var(--even-numbers\/2,calc(var(--du) * 2))
+}
+
+.domvi-artboard .p-\[var\(--general-values\\\/sizing\\\/desktop\\\/4-default-padding\2c 12px\)\] {
+  padding: var(--general-values\/sizing\/desktop\/4-default-padding,calc(var(--du) * 12))
+}
+
+.domvi-artboard .px-\[8px\] {
+  padding-left: calc(var(--du) * 8);
+  padding-right: calc(var(--du) * 8)
+}
+
+.domvi-artboard .px-\[var\(--general-values\\\/sizing\\\/desktop\\\/2-tiny-padding\2c 6px\)\] {
+  padding-left: var(--general-values\/sizing\/desktop\/2-tiny-padding,calc(var(--du) * 6));
+  padding-right: var(--general-values\/sizing\/desktop\/2-tiny-padding,calc(var(--du) * 6))
+}
+
+.domvi-artboard .px-\[var\(--general-values\\\/sizing\\\/desktop\\\/4-default-padding\2c 12px\)\] {
+  padding-left: var(--general-values\/sizing\/desktop\/4-default-padding,calc(var(--du) * 12));
+  padding-right: var(--general-values\/sizing\/desktop\/4-default-padding,calc(var(--du) * 12))
+}
+
+.domvi-artboard .py-\[16px\] {
+  padding-top: calc(var(--du) * 16);
+  padding-bottom: calc(var(--du) * 16)
+}
+
+.domvi-artboard .py-\[24px\] {
+  padding-top: calc(var(--du) * 24);
+  padding-bottom: calc(var(--du) * 24)
+}
+
+.domvi-artboard .py-\[38px\] {
+  padding-top: calc(var(--du) * 38);
+  padding-bottom: calc(var(--du) * 38)
+}
+
+.domvi-artboard .py-\[4px\] {
+  padding-top: calc(var(--du) * 4);
+  padding-bottom: calc(var(--du) * 4)
+}
+
+.domvi-artboard .py-\[var\(--even-numbers\\\/2\2c 2px\)\] {
+  padding-top: var(--even-numbers\/2,calc(var(--du) * 2));
+  padding-bottom: var(--even-numbers\/2,calc(var(--du) * 2))
+}
+
+.domvi-artboard .pb-\[8px\] {
+  padding-bottom: calc(var(--du) * 8)
+}
+
+.domvi-artboard .pb-\[var\(--general-values\\\/sizing\\\/desktop\\\/2-tiny-padding\2c 6px\)\] {
+  padding-bottom: var(--general-values\/sizing\/desktop\/2-tiny-padding,calc(var(--du) * 6))
+}
+
+.domvi-artboard .pb-\[var\(--general-values\\\/sizing\\\/desktop\\\/4-default-padding\2c 12px\)\] {
+  padding-bottom: var(--general-values\/sizing\/desktop\/4-default-padding,calc(var(--du) * 12))
+}
+
+.domvi-artboard .pl-\[12px\] {
+  padding-left: calc(var(--du) * 12)
+}
+
+.domvi-artboard .pl-\[71px\] {
+  padding-left: calc(var(--du) * 71)
+}
+
+.domvi-artboard .pr-\[24px\] {
+  padding-right: calc(var(--du) * 24)
+}
+
+.domvi-artboard .pr-\[31px\] {
+  padding-right: calc(var(--du) * 31)
+}
+
+.domvi-artboard .pr-\[87px\] {
+  padding-right: calc(var(--du) * 87)
+}
+
+.domvi-artboard .pr-\[var\(--general-values\\\/sizing\\\/desktop\\\/2-tiny-padding\2c 6px\)\] {
+  padding-right: var(--general-values\/sizing\/desktop\/2-tiny-padding,calc(var(--du) * 6))
+}
+
+.domvi-artboard .pr-\[var\(--general-values\\\/sizing\\\/desktop\\\/4-default-padding\2c 12px\)\] {
+  padding-right: var(--general-values\/sizing\/desktop\/4-default-padding,calc(var(--du) * 12))
+}
+
+.domvi-artboard .pt-\[24px\] {
+  padding-top: calc(var(--du) * 24)
+}
+
+.domvi-artboard .pt-\[38px\] {
+  padding-top: calc(var(--du) * 38)
+}
+
+.domvi-artboard .pt-\[var\(--even-numbers\\\/12\2c 12px\)\] {
+  padding-top: var(--even-numbers\/12,calc(var(--du) * 12))
+}
+
+.domvi-artboard .text-center {
+  text-align: center
+}
+
+.domvi-artboard .text-right {
+  text-align: right
+}
+
+.domvi-artboard .text-\[12px\] {
+  font-size: calc(var(--du) * 12)
+}
+
+.domvi-artboard .text-\[14px\] {
+  font-size: calc(var(--du) * 14)
+}
+
+.domvi-artboard .text-\[16px\] {
+  font-size: calc(var(--du) * 16)
+}
+
+.domvi-artboard .text-\[18\.9px\] {
+  font-size: calc(var(--du) * 18.9)
+}
+
+.domvi-artboard .text-\[20\.5px\] {
+  font-size: calc(var(--du) * 20.5)
+}
+
+.domvi-artboard .text-\[20px\] {
+  font-size: calc(var(--du) * 20)
+}
+
+.domvi-artboard .text-\[23px\] {
+  font-size: calc(var(--du) * 23)
+}
+
+.domvi-artboard .text-\[24px\] {
+  font-size: calc(var(--du) * 24)
+}
+
+.domvi-artboard .text-\[25\.2px\] {
+  font-size: calc(var(--du) * 25.2)
+}
+
+.domvi-artboard .text-\[28px\] {
+  font-size: calc(var(--du) * 28)
+}
+
+.domvi-artboard .text-\[32px\] {
+  font-size: calc(var(--du) * 32)
+}
+
+.domvi-artboard .text-\[40px\] {
+  font-size: calc(var(--du) * 40)
+}
+
+.domvi-artboard .text-\[48px\] {
+  font-size: calc(var(--du) * 48)
+}
+
+.domvi-artboard .font-bold {
+  font-weight: 700
+}
+
+.domvi-artboard .font-normal {
+  font-weight: 400
+}
+
+.domvi-artboard .font-semibold {
+  font-weight: 600
+}
+
+.domvi-artboard .not-italic {
+  font-style: normal
+}
+
+.domvi-artboard .leading-\[0\] {
+  line-height: 0
+}
+
+.domvi-artboard .leading-\[100\.92500305175781\%\] {
+  line-height: 100.92500305175781%
+}
+
+.domvi-artboard .leading-\[14px\] {
+  line-height: calc(var(--du) * 14)
+}
+
+.domvi-artboard .leading-\[18px\] {
+  line-height: calc(var(--du) * 18)
+}
+
+.domvi-artboard .leading-\[24px\] {
+  line-height: calc(var(--du) * 24)
+}
+
+.domvi-artboard .leading-\[92\.6875\%\] {
+  line-height: 92.6875%
+}
+
+.domvi-artboard .leading-\[normal\] {
+  line-height: normal
+}
+
+.domvi-artboard .tracking-\[4\.2px\] {
+  letter-spacing: calc(var(--du) * 4.2)
+}
+
+.domvi-artboard .text-\[\#0a0a0a\] {
+  --tw-text-opacity: 1;
+  color: rgb(10 10 10 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#153e77\] {
+  --tw-text-opacity: 1;
+  color: rgb(21 62 119 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#162849\] {
+  --tw-text-opacity: 1;
+  color: rgb(22 40 73 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#23324b\] {
+  --tw-text-opacity: 1;
+  color: rgb(35 50 75 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#262626\] {
+  --tw-text-opacity: 1;
+  color: rgb(38 38 38 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#40506b\] {
+  --tw-text-opacity: 1;
+  color: rgb(64 80 107 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#447ddc\] {
+  --tw-text-opacity: 1;
+  color: rgb(68 125 220 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[\#808080\] {
+  --tw-text-opacity: 1;
+  color: rgb(128 128 128 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .text-\[color\:var\(--blue-main\\\/bm-600\2c \#194693\)\] {
+  color: var(--blue-main\/bm-600,#194693)
+}
+
+.domvi-artboard .text-\[color\:var\(--general-values\\\/text\\\/colors\\\/text-placeholder\2c \#9aa5bb\)\] {
+  color: var(--general-values\/text\/colors\/text-placeholder,#9aa5bb)
+}
+
+.domvi-artboard .text-\[color\:var\(--general-values\\\/text\\\/colors\\\/text-secondary\2c \#6d7790\)\] {
+  color: var(--general-values\/text\/colors\/text-secondary,#6d7790)
+}
+
+.domvi-artboard .text-\[color\:var\(--grays\\\/white\2c white\)\] {
+  color: var(--grays\/white,white)
+}
+
+.domvi-artboard .text-\[rgba\(255\2c 255\2c 255\2c 0\.72\)\] {
+  color: rgba(255,255,255,0.72)
+}
+
+.domvi-artboard .text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+
+.domvi-artboard .opacity-50 {
+  opacity: 0.5
+}
+
+.domvi-artboard .opacity-80 {
+  opacity: 0.8
+}
+
+.domvi-artboard .shadow-\[0px_1px_2px_0px_rgba\(0\2c 0\2c 0\2c 0\.3\)\2c 0px_1px_3px_1px_rgba\(0\2c 0\2c 0\2c 0\.15\)\] {
+  --tw-shadow: calc(var(--du) * 0) calc(var(--du) * 1) calc(var(--du) * 2) calc(var(--du) * 0) rgba(0,0,0,0.3),calc(var(--du) * 0) calc(var(--du) * 1) calc(var(--du) * 3) calc(var(--du) * 1) rgba(0,0,0,0.15);
+  --tw-shadow-colored: calc(var(--du) * 0) calc(var(--du) * 1) calc(var(--du) * 2) calc(var(--du) * 0) var(--tw-shadow-color), calc(var(--du) * 0) calc(var(--du) * 1) calc(var(--du) * 3) calc(var(--du) * 1) var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+.domvi-artboard .shadow-\[0px_4px_4px_0px_var\(--shadow\2c rgba\(60\2c 70\2c 95\2c 0\.05\)\)\] {
+  --tw-shadow: calc(var(--du) * 0) calc(var(--du) * 4) calc(var(--du) * 4) calc(var(--du) * 0) var(--shadow,rgba(60,70,95,0.05));
+  --tw-shadow-colored: calc(var(--du) * 0) calc(var(--du) * 4) calc(var(--du) * 4) calc(var(--du) * 0) var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+.domvi-artboard .shadow-\[0px_4px_8px_3px_rgba\(0\2c 0\2c 0\2c 0\.15\)\2c 0px_1px_3px_0px_rgba\(0\2c 0\2c 0\2c 0\.3\)\] {
+  --tw-shadow: calc(var(--du) * 0) calc(var(--du) * 4) calc(var(--du) * 8) calc(var(--du) * 3) rgba(0,0,0,0.15),calc(var(--du) * 0) calc(var(--du) * 1) calc(var(--du) * 3) calc(var(--du) * 0) rgba(0,0,0,0.3);
+  --tw-shadow-colored: calc(var(--du) * 0) calc(var(--du) * 4) calc(var(--du) * 8) calc(var(--du) * 3) var(--tw-shadow-color), calc(var(--du) * 0) calc(var(--du) * 1) calc(var(--du) * 3) calc(var(--du) * 0) var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+.domvi-artboard .\[word-break\:break-word\] {
+  word-break: break-word
+}
