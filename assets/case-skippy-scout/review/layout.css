@@ -65,7 +65,7 @@ body.sk-case { --bg:#090d0c; --text:#f6faf8; --line:#28372f; }
   letter-spacing:-.052em;
   text-transform:none;
 }
-.sk-hero-copy h1 span,.sk-end-copy h2 span,.sk-lead strong { color:var(--sk-green); }
+.sk-hero-copy h1 span,.sk-lead strong { color:var(--sk-green); }
 .sk-logo { inline-size:min(100%,480px); }
 .sk-hero-copy > p,.sk-overview-copy > p,.sk-read p,.sk-hardware p { color:var(--sk-soft); max-inline-size:64ch; }
 .sk-chips {
@@ -227,17 +227,6 @@ body.sk-case { --bg:#090d0c; --text:#f6faf8; --line:#28372f; }
 .sk-ui-grid { grid-template-columns:minmax(0,.75fr) minmax(0,1.6fr); }
 .sk-ui-pages { inline-size:min(100%,470px); border-radius:clamp(10px,2vw,24px); overflow:clip; }
 .sk-ui-components { inline-size:min(100%,1006px); }
-.sk-end { background:#090d0c; }
-.sk-end-layout { grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); align-items:center; gap:var(--sk-gap); }
-.sk-end-copy { display:grid; gap:18px; justify-items:start; }
-.sk-end-copy h2 { font-size:clamp(35px,5.2vw,78px); font-weight:800; letter-spacing:-.04em; line-height:1.04; }
-.sk-end-label { color:#c2f294; font-size:12px; font-weight:750; text-transform:uppercase; letter-spacing:.14em; }
-.sk-end-art {
-  mask-image:linear-gradient(to right,transparent 1%,#000 10%,#000 91%,transparent 99%),
-             linear-gradient(to bottom,transparent 1%,#000 8%,#000 90%,transparent 99%);
-  mask-composite:intersect;
-}
-.sk-back { display:flex; justify-content:center; padding:clamp(20px,4vw,56px) var(--sk-edge) clamp(38px,6vw,80px); }
 @media (max-width:900px) {
   .sk-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .sk-architecture { grid-template-columns:repeat(2,minmax(0,1fr)); }
@@ -245,15 +234,13 @@ body.sk-case { --bg:#090d0c; --text:#f6faf8; --line:#28372f; }
   .sk-count-5 { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
 @media (max-width:720px) {
-  .sk-hero,.sk-split,.sk-flow-grid,.sk-end-layout { grid-template-columns:minmax(0,1fr); }
+  .sk-hero,.sk-split,.sk-flow-grid { grid-template-columns:minmax(0,1fr); }
   .sk-title-right { text-align:start; justify-items:start; }
   .sk-title-right .sk-kicker::after { margin-inline-start:0; }
   .sk-overview-screens { justify-self:center; }
   .sk-hero-screens { inline-size:min(100%,560px); justify-self:center; }
   .sk-screen-row .sk-phone { max-inline-size:210px; }
   .sk-count-4 { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .sk-end-copy { padding-block-start:40px; }
-  .sk-end-art { inline-size:min(100%,540px); justify-self:center; }
 }
 @media (max-width:520px) {
   .sk-cards,.sk-flight-grid,.sk-ui-grid { grid-template-columns:minmax(0,1fr); }
@@ -263,20 +250,6 @@ body.sk-case { --bg:#090d0c; --text:#f6faf8; --line:#28372f; }
   .sk-compare-row { grid-template-columns:minmax(0,1fr); gap:6px; }
   .sk-compare-arrow { transform:rotate(90deg); }
   .sk-ui-pages { max-inline-size:245px; justify-self:center; }
-}
-/* Hide only the baked-in text at the left of the original closing artwork,
-   leaving the drone and phone in the frame and the heading as actual text. */
-.sk-end-art { position:relative; }
-.sk-end-art::after {
-  content:"";
-  position:absolute;
-  inset-inline-start:0;
-  inset-block-start:27%;
-  inline-size:15%;
-  block-size:30%;
-  pointer-events:none;
-  background:linear-gradient(90deg,#090d0c 84%,transparent);
-  mask-image:linear-gradient(180deg,transparent 0%,#000 12%,#000 88%,transparent);
 }
 .sk-flow-scale > [data-node-id] {
   inset-inline-start:calc(var(--diagram-origin) * var(--sk-du));
@@ -626,20 +599,88 @@ body.sk-case { --bg:#090d0c; --text:#f6faf8; --line:#28372f; }
 }
 
 
-/* The closing artwork already contains the original display typography.
-   Keep the original composition on wide screens and native copy on mobile. */
+/* Full-bleed ending. Both decorative layers reach 0% alpha at the bottom,
+   leaving the case background instead of a solid strip or a hard photo edge. */
+.sk-end {
+  position:relative;
+  isolation:isolate;
+  background:var(--sk-bg);
+}
+.sk-end::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(ellipse at 75% 65%,rgb(78 115 24 / .31),transparent 72%);
+  mask-image:linear-gradient(to bottom,transparent,#000 27%,#000 73%,transparent);
+}
+.sk-end-layout { inline-size:100%; margin-inline:auto; position:relative; }
+.sk-end-art {
+  position:relative;
+  inline-size:100%;
+  margin:0;
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 88%,transparent 100%);
+}
 @media (min-width:901px) {
-  .sk-end-layout { display:block; inline-size:100%; max-inline-size:1866px; position:relative; }
-  .sk-end-copy { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; padding:0; }
-  .sk-end-art { mask-image:none; }
-  .sk-end-art::after { content:none; }
+  .sk-end-copy {
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip-path:inset(50%);
+    white-space:nowrap;
+  }
   .sk-end-art .sk-art-viewport { aspect-ratio:1672/941; }
   .sk-end-art .sk-art-viewport > img { inset:0; inline-size:100%; block-size:auto; }
 }
+@media (min-width:2100px) {
+  /* Feather the original artwork into the full-width ambient layer so it
+     stays sharp on ultrawide screens without a visible left or right seam. */
+  .sk-end-layout { max-inline-size:2200px; }
+  .sk-end-art {
+    mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 88%,transparent),
+               linear-gradient(to right,transparent,#000 4%,#000 94%,transparent);
+    mask-composite:intersect;
+  }
+}
 @media (max-width:900px) {
+  .sk-end-copy {
+    display:grid;
+    gap:clamp(12px,2.4vw,18px);
+    justify-items:start;
+    position:relative;
+    z-index:1;
+    padding:clamp(40px,7vw,72px) var(--sk-edge) 8px;
+  }
+  .sk-end-copy h2 { font-size:clamp(35px,8vw,64px); font-weight:800; letter-spacing:-.04em; line-height:1.04; }
   .sk-end-copy h2 span,.sk-end-copy .sk-kicker span,.sk-end-label { color:#c6fa48; }
   .sk-end-copy .sk-kicker { color:#fff; }
   .sk-end-copy .sk-kicker::before { content:none; }
   .sk-end-copy .sk-kicker::after { background:#c6fa48; }
-  .sk-end-label { border:1px solid #6c9226; background:#142a10; border-radius:99px; padding:5px 13px; }
+  .sk-end-label {
+    border:1px solid #6c9226;
+    background:#142a10;
+    border-radius:99px;
+    padding:5px 13px;
+    font-size:12px;
+    font-weight:750;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+  }
+  .sk-end-art {
+    mask-image:linear-gradient(to bottom,transparent 0%,#000 10%,#000 86%,transparent 100%);
+  }
+  /* Soften only the sliver of the baked-in heading still in the mobile crop. */
+  .sk-end-art::after {
+    content:"";
+    position:absolute;
+    inset-inline-start:0;
+    inset-block-start:27%;
+    inline-size:15%;
+    block-size:30%;
+    pointer-events:none;
+    background:linear-gradient(90deg,var(--sk-bg) 84%,transparent);
+    mask-image:linear-gradient(180deg,transparent 0%,#000 12%,#000 88%,transparent);
+  }
 }
