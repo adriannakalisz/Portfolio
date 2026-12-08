@@ -1,7 +1,7 @@
 /* Master Lease's full-width Figma fill, with the shared portfolio nav grid inside. */
 .lease-topbar {
   margin-block-end:calc(-1 * var(--site-header-height));
-  background:linear-gradient(to bottom,var(--case-base),color-mix(in srgb,var(--case-base) 90%,transparent));
+  background:linear-gradient(to bottom,var(--case-base),transparent);
 }
 .lease-case .lease-topbar .site-header::after,
 .lease-case .lease-topbar .site-header nav { border-color:#19435d; }
