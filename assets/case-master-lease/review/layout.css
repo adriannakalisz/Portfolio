@@ -186,3 +186,158 @@
   background:rgb(0 124 239 / .23);
 }
 @media (max-width:900px) { .lease-dot-field { display:none; } }
+
+/* Revised Master Lease frame: the hero bleeds out from the centered story grid. */
+.lease-aligned { width:min(calc(100% - 2 * var(--case-gutter)),1288px);padding-inline:0; }
+.lease-case .case-section.lease-hero { padding-block-start:101px; }
+.lease-hero-layout {
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  grid-template-rows:1fr;
+  gap:0;
+  align-items:center;
+  isolation:isolate;
+}
+.lease-hero-art {
+  grid-column:1 / 10;
+  grid-row:1;
+  width:100%;
+  max-width:1375px;
+  justify-self:start;
+  z-index:-1;
+}
+.lease-hero-copy {
+  grid-column:8 / 12;
+  grid-row:1;
+  align-self:center;
+  padding-top:clamp(72px,20vw,410px);
+  padding-inline-start:clamp(8px,2.1vw,41px);
+}
+.lease-hero-copy h1 img { width:min(100%,497px); }
+.lease-hero-copy p:not(.case-badges) { max-width:44ch; }
+.lease-hero-copy .case-badges { padding-inline:clamp(9px,1vw,17px); }
+
+.lease-process .lease-aligned > .case-copy { --ink:#134565; }
+.lease-process .case-process {
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:clamp(14px,2.15vw,34px);
+  margin-block:clamp(30px,5vw,100px) clamp(22px,3.8vw,71px);
+}
+.lease-process .case-process li {
+  height:100%;
+  min-height:clamp(186px,15.85vw,304px);
+  padding:clamp(13px,1.42vw,24px);
+}
+.lease-case .lease-process .case-process li > p { margin:0;font-size:clamp(14px,.9vw,16px); }
+.lease-process .case-role-card {
+  grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.35fr);
+  gap:clamp(15px,3.1vw,56px);
+  padding:clamp(17px,1.6vw,24px);
+}
+.lease-case .lease-process .case-role-card p {
+  margin:0;color:white;font-size:inherit;line-height:inherit;
+}
+
+.lease-metrics { grid-template-columns:minmax(0,787fr) minmax(0,473fr);gap:clamp(14px,1.48vw,28px); }
+.lease-pair--role .lease-pair-layout {
+  grid-template-columns:minmax(0,.7fr) minmax(0,1.12fr);
+  max-width:1490px;
+}
+.lease-pair--role .lease-upright { width:min(100%,550px); }
+.lease-pair--role .lease-role-copy { width:min(100%,479px);justify-self:center; }
+.lease-pair--role .lease-perspective { align-self:center; }
+
+.lease-designs-layout { grid-template-columns:repeat(12,minmax(0,1fr));column-gap:0; }
+.lease-designs-copy { grid-area:1 / 3 / 2 / 6;z-index:1;margin-top:clamp(14px,4vw,70px); }
+.lease-designs-copy > p { max-width:402px; }
+.lease-designs-art { grid-area:1 / 4 / 2 / 13; }
+
+.lease-system-intro { display:block; }
+.lease-palette { margin-top:clamp(25px,3.1vw,60px); }
+.lease-palette h3 { white-space:nowrap; }
+.lease-palette-grid { row-gap:clamp(27px,3.21vw,62px); }
+.lease-color-family ul { margin-top:0;gap:clamp(10px,1.25vw,24px); }
+.lease-color-family li {
+  grid-template-columns:clamp(43px,6.9vw,133px) minmax(0,1fr);
+  font-size:clamp(14px,1.38vw,26px);
+}
+.lease-swatch { aspect-ratio:133 / 80; }
+.lease-type { isolation:isolate; }
+.lease-case .lease-type .lease-font { font-size:clamp(20px,2.08vw,40px);margin-top:clamp(12px,4vw,73px);color:#0d3a5b; }
+.lease-type-specimen {
+  display:grid;
+  grid-template-columns:minmax(0,.55fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(12px,2vw,40px);
+  margin-top:clamp(22px,3vw,54px);
+}
+.lease-big-ab {
+  color:rgb(0 124 239 / .23);
+  font-weight:900;
+  font-size:clamp(112px,20vw,400px);
+  line-height:1;
+}
+.lease-alphabet { min-width:0;letter-spacing:clamp(1px,.35vw,6px); }
+.lease-case .lease-type .lease-alphabet p {
+  margin:0;color:#007cef;font-size:clamp(15px,2vw,40px);font-weight:900;line-height:1.55;
+}
+.lease-upper { margin-top:clamp(15px,4vw,74px);text-transform:uppercase; }
+.lease-process { isolation:isolate; }
+
+@media (max-width:1100px) {
+  .lease-process .case-process { grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); }
+  .lease-process .case-process li:not(:last-child)::after { content:none; }
+}
+@media (max-width:1000px) {
+  .lease-hero-layout { grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:20px;justify-items:center; }
+  .lease-hero-copy { grid-area:auto;width:min(100%,540px);padding:0; }
+  .lease-hero-art { grid-area:auto;width:min(100%,840px);justify-self:center; }
+  .lease-case .case-section.lease-hero { padding-top:136px; }
+  .lease-designs-layout { grid-template-columns:minmax(0,1fr);gap:20px; }
+  .lease-designs-copy,.lease-designs-art { grid-area:auto; }
+  .lease-designs-copy { margin-top:0; }
+  .lease-case .lease-type .lease-big-ab { font-size:clamp(112px,22vw,215px); }
+  .lease-process .case-role-card { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:900px) {
+  .lease-case .case-lease-controls > .lease-inputs { grid-column:1 / -1;width:100%;max-width:100%; }
+}
+@media (max-width:700px) {
+  .lease-case .case-section.lease-hero { padding-top:147px; }
+  .lease-pair--role .lease-pair-layout { grid-template-columns:minmax(0,1fr); }
+  .lease-type-specimen { grid-template-columns:minmax(0,1fr); }
+  .lease-color-family li { font-size:clamp(14px,2vw,21px); }
+}
+@media (max-width:600px) {
+  .lease-metrics { grid-template-columns:minmax(0,1fr); }
+  .lease-case .case-lease-controls { grid-template-columns:minmax(0,1fr); }
+}
+
+@media (min-width:1001px) {
+  .lease-hero-copy {
+    grid-column:9 / 13;
+    padding-top:clamp(85px,23vw,435px);
+    padding-inline-start:clamp(0px,1vw,20px);
+  }
+  .lease-designs-copy {
+    grid-area:1 / 3 / 2 / 6;
+    margin-inline-start:clamp(-25px,-1vw,-10px);
+    max-width:min(100%,19vw,365px);
+  }
+  .lease-designs-art { grid-column-start:5; }
+}
+.lease-process .case-role-card { font-size:clamp(13px,.8vw,15px); }
+.lease-inputs picture { display:block; }
+@media (max-width:700px) {
+  .lease-case .case-lease-controls > .lease-inputs { width:min(100%,355px); }
+}
+@media (min-width:1001px) {
+  .lease-hero-copy { padding-inline-start:clamp(0px,1.65vw,31px); }
+}
+@media (min-width:1001px) and (max-width:1499px) {
+  .lease-designs-layout {
+    grid-template-columns:minmax(0,.35fr) minmax(0,1fr);
+    gap:clamp(15px,2vw,30px);
+    padding-inline-start:16.7%;
+  }
+  .lease-designs-copy,.lease-designs-art { grid-area:auto;margin-inline-start:0;max-width:none; }
+}
