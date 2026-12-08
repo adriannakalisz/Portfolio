@@ -1,0 +1,398 @@
+/* Local flow-diagram geometry from Figma; the rest of the page reflows without it. */
+.sk-flow-scale .visible {
+  visibility: visible
+}
+
+.sk-flow-scale .absolute {
+  position: absolute
+}
+
+.sk-flow-scale .relative {
+  position: relative
+}
+
+.sk-flow-scale .inset-\[0_-0\.33\%\] {
+  inset: 0 -0.33%
+}
+
+.sk-flow-scale .inset-\[0_-0\.4\%_-8\.13\%_0\] {
+  inset: 0 -0.4% -8.13% 0
+}
+
+.sk-flow-scale .inset-\[0_-0\.44\%_-8\.13\%_0\] {
+  inset: 0 -0.44% -8.13% 0
+}
+
+.sk-flow-scale .inset-\[0_-0\.68\%_0_-3\.93\%\] {
+  inset: 0 -0.68% 0 -3.93%
+}
+
+.sk-flow-scale .inset-\[0_-1\.95\%_0_0\] {
+  inset: 0 -1.95% 0 0
+}
+
+.sk-flow-scale .inset-\[0_-1px\] {
+  inset: 0 calc(var(--sk-du) * -1)
+}
+
+.sk-flow-scale .inset-\[0_-5\.77px\] {
+  inset: 0 calc(var(--sk-du) * -5.77)
+}
+
+.sk-flow-scale .left-0 {
+  left: calc(var(--sk-du) * 0)
+}
+
+.sk-flow-scale .left-\[-0\.5px\] {
+  left: calc(var(--sk-du) * -0.5)
+}
+
+.sk-flow-scale .left-\[123\.5px\] {
+  left: calc(var(--sk-du) * 123.5)
+}
+
+.sk-flow-scale .left-\[13px\] {
+  left: calc(var(--sk-du) * 13)
+}
+
+.sk-flow-scale .left-\[270\.5px\] {
+  left: calc(var(--sk-du) * 270.5)
+}
+
+.sk-flow-scale .left-\[330px\] {
+  left: calc(var(--sk-du) * 330)
+}
+
+.sk-flow-scale .left-\[332px\] {
+  left: calc(var(--sk-du) * 332)
+}
+
+.sk-flow-scale .left-\[409px\] {
+  left: calc(var(--sk-du) * 409)
+}
+
+.sk-flow-scale .top-0 {
+  top: calc(var(--sk-du) * 0)
+}
+
+.sk-flow-scale .top-\[143px\] {
+  top: calc(var(--sk-du) * 143)
+}
+
+.sk-flow-scale .top-\[182px\] {
+  top: calc(var(--sk-du) * 182)
+}
+
+.sk-flow-scale .top-\[210\.5px\] {
+  top: calc(var(--sk-du) * 210.5)
+}
+
+.sk-flow-scale .top-\[249px\] {
+  top: calc(var(--sk-du) * 249)
+}
+
+.sk-flow-scale .top-\[288px\] {
+  top: calc(var(--sk-du) * 288)
+}
+
+.sk-flow-scale .top-\[491px\] {
+  top: calc(var(--sk-du) * 491)
+}
+
+.sk-flow-scale .top-\[525px\] {
+  top: calc(var(--sk-du) * 525)
+}
+
+.sk-flow-scale .top-\[560px\] {
+  top: calc(var(--sk-du) * 560)
+}
+
+.sk-flow-scale .top-\[702px\] {
+  top: calc(var(--sk-du) * 702)
+}
+
+.sk-flow-scale .top-\[736px\] {
+  top: calc(var(--sk-du) * 736)
+}
+
+.sk-flow-scale .top-\[769px\] {
+  top: calc(var(--sk-du) * 769)
+}
+
+.sk-flow-scale .top-\[76px\] {
+  top: calc(var(--sk-du) * 76)
+}
+
+.sk-flow-scale .ml-0 {
+  margin-left: calc(var(--sk-du) * 0)
+}
+
+.sk-flow-scale .ml-\[124px\] {
+  margin-left: calc(var(--sk-du) * 124)
+}
+
+.sk-flow-scale .ml-\[271px\] {
+  margin-left: calc(var(--sk-du) * 271)
+}
+
+.sk-flow-scale .ml-\[284px\] {
+  margin-left: calc(var(--sk-du) * 284)
+}
+
+.sk-flow-scale .mt-0 {
+  margin-top: calc(var(--sk-du) * 0)
+}
+
+.sk-flow-scale .mt-\[76px\] {
+  margin-top: calc(var(--sk-du) * 76)
+}
+
+.sk-flow-scale .block {
+  display: block
+}
+
+.sk-flow-scale .flex {
+  display: flex
+}
+
+.sk-flow-scale .inline-grid {
+  display: inline-grid
+}
+
+.sk-flow-scale .size-full {
+  width: 100%;
+  height: 100%
+}
+
+.sk-flow-scale .h-0 {
+  height: calc(var(--sk-du) * 0)
+}
+
+.sk-flow-scale .h-\[234\.5px\] {
+  height: calc(var(--sk-du) * 234.5)
+}
+
+.sk-flow-scale .h-\[355px\] {
+  height: calc(var(--sk-du) * 355)
+}
+
+.sk-flow-scale .h-\[39px\] {
+  height: calc(var(--sk-du) * 39)
+}
+
+.sk-flow-scale .h-\[68px\] {
+  height: calc(var(--sk-du) * 68)
+}
+
+.sk-flow-scale .h-\[71px\] {
+  height: calc(var(--sk-du) * 71)
+}
+
+.sk-flow-scale .h-\[769px\] {
+  height: calc(var(--sk-du) * 769)
+}
+
+.sk-flow-scale .h-\[76px\] {
+  height: calc(var(--sk-du) * 76)
+}
+
+.sk-flow-scale .h-\[79px\] {
+  height: calc(var(--sk-du) * 79)
+}
+
+.sk-flow-scale .h-\[981px\] {
+  height: calc(var(--sk-du) * 981)
+}
+
+.sk-flow-scale .w-0 {
+  width: calc(var(--sk-du) * 0)
+}
+
+.sk-flow-scale .w-\[147px\] {
+  width: calc(var(--sk-du) * 147)
+}
+
+.sk-flow-scale .w-\[227px\] {
+  width: calc(var(--sk-du) * 227)
+}
+
+.sk-flow-scale .w-\[250px\] {
+  width: calc(var(--sk-du) * 250)
+}
+
+.sk-flow-scale .w-\[264px\] {
+  width: calc(var(--sk-du) * 264)
+}
+
+.sk-flow-scale .w-\[271px\] {
+  width: calc(var(--sk-du) * 271)
+}
+
+.sk-flow-scale .w-\[296px\] {
+  width: calc(var(--sk-du) * 296)
+}
+
+.sk-flow-scale .w-\[304px\] {
+  width: calc(var(--sk-du) * 304)
+}
+
+.sk-flow-scale .w-\[330px\] {
+  width: calc(var(--sk-du) * 330)
+}
+
+.sk-flow-scale .w-\[332px\] {
+  width: calc(var(--sk-du) * 332)
+}
+
+.sk-flow-scale .w-\[555px\] {
+  width: calc(var(--sk-du) * 555)
+}
+
+.sk-flow-scale .w-\[79px\] {
+  width: calc(var(--sk-du) * 79)
+}
+
+.sk-flow-scale .w-full {
+  width: 100%
+}
+
+.sk-flow-scale .max-w-none {
+  max-width: none
+}
+
+.sk-flow-scale .flex-none {
+  flex: none
+}
+
+.sk-flow-scale .shrink-0 {
+  flex-shrink: 0
+}
+
+.sk-flow-scale .-rotate-90 {
+  --tw-rotate: -90deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.sk-flow-scale .rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.sk-flow-scale .-scale-y-100 {
+  --tw-scale-y: -1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.sk-flow-scale .grid-cols-\[max-content\] {
+  grid-template-columns: max-content
+}
+
+.sk-flow-scale .grid-rows-\[max-content\] {
+  grid-template-rows: max-content
+}
+
+.sk-flow-scale .flex-col {
+  flex-direction: column
+}
+
+.sk-flow-scale .place-items-start {
+  place-items: start
+}
+
+.sk-flow-scale .content-stretch {
+  align-content: stretch
+}
+
+.sk-flow-scale .items-center {
+  align-items: center
+}
+
+.sk-flow-scale .justify-center {
+  justify-content: center
+}
+
+.sk-flow-scale .justify-between {
+  justify-content: space-between
+}
+
+.sk-flow-scale .whitespace-nowrap {
+  white-space: nowrap
+}
+
+.sk-flow-scale .rounded-\[8px\] {
+  border-radius: calc(var(--sk-du) * 8)
+}
+
+.sk-flow-scale .border {
+  border-width: calc(var(--sk-du) * 1)
+}
+
+.sk-flow-scale .border-solid {
+  border-style: solid
+}
+
+.sk-flow-scale .border-\[\#18c60b\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(24 198 11 / var(--tw-border-opacity, 1))
+}
+
+.sk-flow-scale .border-\[\#1f2b25\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(31 43 37 / var(--tw-border-opacity, 1))
+}
+
+.sk-flow-scale .bg-\[\#161c1a\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(22 28 26 / var(--tw-bg-opacity, 1))
+}
+
+.sk-flow-scale .px-\[24px\] {
+  padding-left: calc(var(--sk-du) * 24);
+  padding-right: calc(var(--sk-du) * 24)
+}
+
+.sk-flow-scale .py-\[18px\] {
+  padding-top: calc(var(--sk-du) * 18);
+  padding-bottom: calc(var(--sk-du) * 18)
+}
+
+.sk-flow-scale .text-\[24px\] {
+  font-size: calc(var(--sk-du) * 24)
+}
+
+.sk-flow-scale .font-medium {
+  font-weight: 500
+}
+
+.sk-flow-scale .not-italic {
+  font-style: normal
+}
+
+.sk-flow-scale .leading-\[0\] {
+  line-height: 0
+}
+
+.sk-flow-scale .leading-\[1\.22\] {
+  line-height: 1.22
+}
+
+.sk-flow-scale .text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+
+.sk-flow-scale .opacity-0 {
+  opacity: 0
+}
+
+.sk-flow-scale .opacity-70 {
+  opacity: 0.7
+}
+
+.sk-flow-scale .opacity-90 {
+  opacity: 0.9
+}
+
+.sk-flow-scale .\[word-break\:break-word\] {
+  word-break: break-word
+}
