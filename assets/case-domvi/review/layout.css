@@ -67,8 +67,6 @@ body.domvi > .site-header nav a {
 .domvi-part-1 .domvi-copy { z-index:1; }
 .domvi-artboard [data-node-id="76:139857"] p,
 .domvi-artboard [data-node-id="76:139942"] p { line-height:1.5; }
-.domvi-back { background:#0c2352;display:flex;justify-content:center;padding:clamp(32px,6vw,72px) var(--edge); }
-.domvi-back .button { font-family:Inter,sans-serif; }
 /* Reflow narrative blocks and cards; only the dense illustrations retain
    their internal proportions on a narrow screen. */
 @media (max-width:950px) {
@@ -88,7 +86,6 @@ body.domvi > .site-header nav a {
   .domvi-part-8 { --from:#286091; --to:#bad5ff; }
   .domvi-part-9 { --from:#bad5ff; --to:#bed8ff; }
   .domvi-part-10 { --from:#bed8ff; --to:#d4e6ff; }
-  .domvi-part-11 { --from:#0c2352; }
   .domvi-artboard {
     --du:1px;
     --mobile-gutter:max(var(--edge),calc((100cqw - 700px) / 2));
@@ -279,8 +276,6 @@ body.domvi > .site-header nav a {
   .domvi-part-10 [data-place="76:151540"] { margin-block-start:24px; }
   .domvi-part-10 [data-place="76:151543"] { margin-block:10px; }
   .domvi-part-10 [data-place="76:153644"] { margin-block-start:15px; }
-  .domvi-part-11 .domvi-artboard { padding:0; }
-  .domvi-part-11 .domvi-artboard > div { aspect-ratio:1403/791; }
 }
 @media (min-width:600px) and (max-width:950px) {
   .domvi-artboard [data-node-id="124:65157"] { grid-template-columns:repeat(3,minmax(0,1fr)); }
@@ -480,4 +475,94 @@ body.domvi > .site-header nav a {
 }
 @media (forced-colors:active) {
   .domvi-artboard .domvi-glass { background:Canvas; border-color:CanvasText; backdrop-filter:none; }
+}
+
+
+/* Keep the closing copy live and use only the right-hand illustration from
+   the existing composite. Its edges fade into the full-width section color. */
+.domvi-ending {
+  background:#0e2951;
+  color:#fff;
+}
+.domvi-ending-layout {
+  max-inline-size:var(--story-max);
+  margin-inline:auto;
+  padding-inline-start:var(--edge);
+  display:grid;
+  grid-template-columns:minmax(0,41fr) minmax(0,59fr);
+  align-items:center;
+}
+.domvi-ending-copy {
+  position:relative;
+  z-index:1;
+  display:grid;
+  gap:clamp(18px,2.4vw,36px);
+  padding-block:clamp(36px,6vw,86px);
+  max-inline-size:560px;
+}
+.domvi-ending h2 {
+  font-size:clamp(32px,4.1vw,60px);
+  font-weight:700;
+  letter-spacing:-.03em;
+  line-height:1.04;
+}
+.domvi-ending-copy > p:not(.domvi-ending-caption) {
+  max-inline-size:38ch;
+  font:400 clamp(15px,1.42vw,22px)/1.44 Inter,sans-serif;
+  color:#d5e4f8;
+}
+.domvi-ending-tags {
+  list-style:none;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  font:650 clamp(11px,1vw,14px)/1.4 Inter,sans-serif;
+  text-transform:uppercase;
+}
+.domvi-ending-tags > li {
+  border-radius:999px;
+  padding:7px 12px;
+  background:#21466f;
+}
+.domvi-ending-caption {
+  font:650 11px/1.5 Inter,sans-serif;
+  color:#d5e4f8;
+  text-transform:uppercase;
+  letter-spacing:.22em;
+}
+.domvi-ending-art {
+  /* Source is 1670 × 941; the leftmost 674 px contain baked-in copy. */
+  position:relative;
+  aspect-ratio:996 / 941;
+  min-inline-size:0;
+  overflow:clip;
+  mask-image:linear-gradient(to right,transparent 1%,#000 9%,#000 88%,transparent 99%),
+             linear-gradient(to bottom,transparent 1%,#000 9%,#000 90%,transparent 99%),
+             radial-gradient(ellipse 30% 23% at 4% 0%,transparent 12%,#000 100%);
+  mask-composite:intersect;
+}
+.domvi-ending-art > img {
+  display:block;
+  position:absolute;
+  inset-inline-end:0;
+  inset-block-start:0;
+  inline-size:calc(1670 / 996 * 100%);
+  block-size:auto;
+  max-inline-size:none;
+}
+.domvi-ending .domvi-back {
+  display:flex;
+  justify-content:center;
+  padding:clamp(20px,4vw,58px) var(--edge) clamp(36px,5vw,72px);
+}
+.domvi-ending .domvi-back .button { font-family:Inter,sans-serif; }
+@media (max-width:760px) {
+  .domvi-ending-layout {
+    grid-template-columns:minmax(0,1fr);
+    padding-inline:var(--edge);
+  }
+  .domvi-ending-copy { padding-block:clamp(38px,8vw,64px) 12px; }
+  .domvi-ending-break { display:none; }
+  .domvi-ending-art { inline-size:min(100%,560px); margin-inline:auto; }
 }
