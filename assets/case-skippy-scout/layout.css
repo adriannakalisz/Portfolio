@@ -4,7 +4,7 @@
 @font-face{font-family:Lato;src:url(lato-black.woff2) format("woff2");font-weight:900;font-display:swap}
 .case-study {--case-bg:#090d0c;background:var(--case-bg);color:#fff}
 .case-study p,.case-study figure,.case-study ul,.case-study ol{margin:0}
-.case-nav{position:sticky;top:0;z-index:5;background:var(--case-bg)}
+.case-nav{background:var(--case-bg)}
 .case-nav .site-header::after{border-color:#1f2b25}
 .case-nav .site-header nav{border-color:#1f2b25}
 .case-nav .site-header nav a{color:#fff}

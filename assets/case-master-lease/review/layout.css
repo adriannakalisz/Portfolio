@@ -1,9 +1,7 @@
 /* Master Lease's full-width Figma fill, with the shared portfolio nav grid inside. */
 .lease-topbar {
-  position:relative;
-  z-index:2;
-  margin-bottom:-101px;
-  background:linear-gradient(to bottom,var(--case-base),transparent);
+  margin-block-end:calc(-1 * var(--site-header-height));
+  background:linear-gradient(to bottom,var(--case-base),color-mix(in srgb,var(--case-base) 90%,transparent));
 }
 .lease-case .lease-topbar .site-header::after,
 .lease-case .lease-topbar .site-header nav { border-color:#19435d; }
@@ -157,7 +155,6 @@
   .lease-designs-copy { margin-top:0; }
 }
 @media (max-width:700px) {
-  .lease-topbar { margin-bottom:-118px; }
   .lease-case .case-section.lease-hero { padding-top:147px; }
   .lease-palette-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .lease-pair-layout, .lease-pair--role .lease-pair-layout { grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:clamp(10px,3vw,22px); }

@@ -1,5 +1,4 @@
 .formation-page {
-  --formation-header:101px;
   --formation-inset:max(var(--case-gutter),calc((100% - 1312px) / 2));
   --formation-grid:rgb(212 215 228 / .035);
   background-color:var(--case-base);
@@ -9,20 +8,15 @@
 }
 /* The gradient spans the viewport, while the links keep the shared nav width. */
 .formation-topbar {
-  position:sticky;
-  inset-block-start:0;
-  z-index:5;
-  margin-block-end:calc(-1 * var(--formation-header));
+  margin-block-end:calc(-1 * var(--site-header-height));
   background:linear-gradient(to bottom,var(--case-base),transparent);
 }
 /* Keep links legible as bright diagrams and mockups scroll behind the bar. */
 .formation-topbar.is-scrolled {
   background:linear-gradient(to bottom,var(--case-base) 28%,rgb(15 9 17 / .94) 75%,rgb(15 9 17 / .80));
 }
-.formation-page > .skip { position:fixed; }
 .formation-topbar .site-header::after { border-color:rgb(255 255 255 / .65); }
 .formation-topbar .site-header nav { border-color:rgb(255 255 255 / .65); }
-:root:has(.formation-page) { scroll-padding-block-start:106px; }
 .formation-page .formation-cover,
 .formation-page .formation-ending {
   display:block;
@@ -31,7 +25,7 @@
   padding:0;
   isolation:isolate;
 }
-.formation-page .formation-cover { padding-block-start:var(--formation-header); }
+.formation-page .formation-cover { padding-block-start:var(--site-header-height); }
 .formation-page .formation-ending { margin-block-start:clamp(48px,10vw,170px); }
 .formation-banner-layout {
   width:min(1312px,calc(100% - 2 * var(--case-gutter)));
@@ -155,8 +149,7 @@
   .formation-map > svg { opacity:.63; }
 }
 @media (max-width:700px) {
-  :root:has(.formation-page) { scroll-padding-block-start:123px; }
-  .formation-page { --formation-header:118px;background-size:48px 48px; }
+  .formation-page { background-size:48px 48px; }
   .formation-gallery-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .formation-stats-row,.formation-stats-row:first-child { grid-template-columns:1fr; }
   .formation-stepper { --badge-size:clamp(40px,14vw,85px); }
