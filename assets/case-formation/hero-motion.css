@@ -161,3 +161,54 @@
 .formation-page :is(.formation-process,.formation-designs) > .ambient { z-index:-1;pointer-events:none; }
 .formation-page .formation-designs { z-index:2; }
 .formation-page .formation-designs > .ambient { opacity:.58; }
+
+/* Equal steps: the center of each connector is the midpoint between two badges. */
+.formation-stepper { --step-gap:clamp(10px,4.2vw,78.286px);gap:var(--step-gap); }
+.formation-stepper-arrow {
+  left:calc(100% + var(--step-gap) / 2);
+  width:clamp(13px,4.2vw,79.2857px);
+  transform:translate(-50%,-50%);
+}
+
+/* These are the editable Figma illustrations, sized to their whole viewBox. */
+.formation-page .formation-research {
+  position:relative;display:block;height:auto;isolation:isolate;
+  padding:clamp(40px,7vw,125px) 0;
+}
+.formation-research-inner {
+  position:relative;z-index:1;display:grid;min-width:0;
+  gap:clamp(26px,4.5vw,75px);width:min(1312px,calc(100% - 2 * var(--case-gutter)));margin-inline:auto;
+}
+.formation-research-caption { max-width:479px; }
+.formation-research-caption h2 { white-space:nowrap; }
+.formation-research-caption .formation-section-text { margin-block-start:24px; }
+.formation-persona .formation-research-inner {
+  grid-template-columns:minmax(0, .477fr) minmax(0,1fr);
+  gap:clamp(26px,3.8vw,60px);align-items:start;
+}
+.formation-diagram { min-width:0;width:100%;margin:0; }
+.formation-diagram a { display:block;border-radius:12px; }
+.formation-diagram img { display:block;width:100%;height:auto; }
+.formation-pocket-photo { width:min(100%,865px);justify-self:end; }
+.formation-pocket-photo img { display:block;width:100%;height:auto; }
+
+/* Contain the complete dot artwork in its box instead of clipping it at the
+   section's edge or painting a rectangular Figma canvas behind the content. */
+.formation-research-dots {
+  position:absolute;z-index:-1;pointer-events:none;
+  inset-block:clamp(12px,2vw,36px);
+  inset-inline-end:max(var(--case-gutter),calc((100% - 1540px) / 2));
+  width:min(51%,780px);margin:0;opacity:.65;
+}
+.formation-research-dots img { display:block;width:100%;height:100%;object-fit:contain;object-position:center; }
+.formation-research-dots--persona { inset-inline-end:auto;inset-inline-start:var(--formation-inset); }
+.formation-research-dots--empathy { width:min(42%,650px); }
+.formation-research-dots--pocket { inset-inline-end:auto;inset-inline-start:var(--formation-inset);width:min(60%,990px); }
+.formation-research-dots--flow { width:min(37%,570px); }
+.formation-research-dots--designs { top:30%;bottom:auto;height:min(75vw,1150px);opacity:.5; }
+
+.formation-screen { clip-path:inset(1px round 5% / 2.5%); }
+@media (max-width:780px) {
+  .formation-persona .formation-research-inner { grid-template-columns:minmax(0,1fr); }
+  .formation-research-dots { width:min(63%,360px);opacity:.48; }
+}
