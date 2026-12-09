@@ -14,7 +14,6 @@
       summary: "BinarTalents describes Adrianna’s independent UI/UX work across international web and mobile projects, direct client communication, work with development teams, and participation in workshops.",
       quote: "Very good understanding of current trends, sense of aesthetics; knowledge of popular interface design tools; experience in working with development teams."
     },
-    "respect-energy": { title: "Respect Energy", context: "Renewable energy platform" },
     "fakturuj-to": {
       title: "Fakturuj.to",
       image: "assets/references/fakturuj-redacted.webp",
@@ -71,27 +70,20 @@
     if (dialog.open) return;
     opener = trigger;
     title.textContent = `${entry.title} · reference`;
-    if (entry.image) {
-      const figure = element("figure", "reference-viewer-document");
-      const image = element("img");
-      image.alt = `Scan of the ${entry.title} reference with the handwritten signature redacted. A summary and excerpt follow.`;
-      const details = element("details", "reference-viewer-excerpt");
-      details.append(element("summary", "", "Read summary and excerpt"),
-        element("p", "", entry.summary),
-        element("blockquote", "", `“${entry.quote}”`));
-      image.addEventListener("error", () => {
-        figure.replaceWith(element("p", "reference-viewer-paper", "The scan could not be loaded. A text summary and excerpt are below."));
-        details.open = true;
-      }, { once: true });
-      image.src = entry.image;
-      figure.append(image, element("figcaption", "", "Signature redacted in this public preview."));
-      content.replaceChildren(figure, details);
-    } else {
-      const note = element("div", "reference-viewer-paper");
-      note.append(element("p", "reference-viewer-context", entry.context),
-        element("p", "reference-viewer-note", "Reference coming soon."));
-      content.replaceChildren(note);
-    }
+    const figure = element("figure", "reference-viewer-document");
+    const image = element("img");
+    image.alt = `Scan of the ${entry.title} reference with the handwritten signature redacted. A summary and excerpt follow.`;
+    const details = element("details", "reference-viewer-excerpt");
+    details.append(element("summary", "", "Read summary and excerpt"),
+      element("p", "", entry.summary),
+      element("blockquote", "", `“${entry.quote}”`));
+    image.addEventListener("error", () => {
+      figure.replaceWith(element("p", "reference-viewer-paper", "The scan could not be loaded. A text summary and excerpt are below."));
+      details.open = true;
+    }, { once: true });
+    image.src = entry.image;
+    figure.append(image, element("figcaption", "", "Signature redacted in this public preview."));
+    content.replaceChildren(figure, details);
     dialog.showModal();
     document.documentElement.classList.add("reference-viewer-open");
     dialog.scrollTop = 0;

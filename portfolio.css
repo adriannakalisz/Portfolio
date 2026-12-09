@@ -133,7 +133,7 @@ body > .site-header {
   border-inline-start:1px solid var(--line);
   min-height:44px;
 }
-.site-header nav a { color:var(--muted); font-size:13px; text-transform:uppercase; text-decoration:none; }
+.site-header nav a { color:var(--muted); font:400 16px/1.2 Inter,system-ui,sans-serif; text-transform:uppercase; text-decoration:none; }
 .site-header nav a:hover,.site-header nav a[aria-current] { color:var(--text); }
 /* Advance only the iridescent angle; the capsule and its fill stay still. */
 @property --iridescent-angle {
@@ -353,7 +353,7 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   .site-header .wordmark { margin-inline-start:0; }
   .site-header nav { grid-row:2; grid-column:1/-1; border:none; padding-inline-start:0; gap:28px; min-height:36px; }
   .site-header nav a { display:grid; align-items:center; min-height:36px; }
-  .site-header > .button { grid-row:1; grid-column:2; min-height:44px; gap:10px; padding:0 12px; font-size:12px; }
+  .site-header > .button { grid-row:1; grid-column:2; min-height:44px; gap:10px; padding:0 12px; }
   .hero { padding:32px 0 48px; display:flex; flex-direction:column; }
   .hero-copy { margin-left:0; }
   .hero .portrait { position:relative; order:2; width:min(100%,520px); margin:10px auto 0; top:auto; right:auto; }
@@ -436,7 +436,6 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   cursor:pointer;
 }
 .reference > header .reference-link { margin-top:10px; min-height:44px; padding:0; }
-.reference-coming-soon { align-self:start; }
 .reference-link:focus-visible { outline:2px solid #78c5ff; outline-offset:3px; }
 .reference-viewer-open { overflow:hidden; }
 .reference-viewer {
@@ -475,8 +474,6 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 .reference-viewer-excerpt p { margin:12px 0; }
 .reference-viewer-excerpt blockquote { font-size:clamp(23px,3vw,38px); }
 .reference-viewer-paper { background:#efefe6; color:#141715; padding:clamp(18px,5vw,60px); border-radius:8px; }
-.reference-viewer-context { color:#465048; margin-bottom:10px; }
-.reference-viewer-note { font-size:clamp(20px,3vw,32px); }
 @media (max-width:560px) {
   .reference-viewer { width:calc(100% - 16px); max-height:calc(100dvh - 16px); }
 }
@@ -504,3 +501,26 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   .reference-ink-source { position:static; inline-size:auto; block-size:auto; clip-path:none; white-space:normal; }
   .reference-ink-words { display:none; }
 }
+
+/* Case-study closing links share the regular portfolio button styling. */
+.project-end-actions {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:12px 20px;
+  padding:clamp(22px,4vw,48px) var(--gutter) clamp(36px,5vw,72px);
+}
+.project-end-actions .button {
+  justify-content:center;
+  gap:12px;
+  text-align:center;
+}
+.project-end-arrow { font-size:20px; line-height:1; }
+.lease-case .project-end-actions .button {
+  --button-default:#dee5ef;
+  --button-hover:#f7fafc;
+  --button-pressed:#ccd8e5;
+  color:#134565;
+}
+.case-gigcx .project-end-actions .button { --button-default:rgb(255 255 255 / .2); }
