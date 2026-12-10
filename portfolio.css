@@ -524,3 +524,50 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   color:#134565;
 }
 .case-gigcx .project-end-actions .button { --button-default:rgb(255 255 255 / .2); }
+
+/* Embedded case-study prototypes: keep the external app in its own viewport. */
+.project-prototype {
+  position:relative;
+  max-inline-size:calc(var(--prototype-width) + 2 * var(--gutter));
+  margin-inline:auto;
+  padding:clamp(36px,6vw,96px) var(--gutter);
+}
+.project-prototype--domvi {
+  --prototype-width:1600px;
+  --prototype-ratio:1600 / 2200;
+  --prototype-background:#eef3fb;
+}
+.project-prototype--formation {
+  --prototype-width:1500px;
+  --prototype-ratio:1500 / 1120;
+  --prototype-background:#0f0911;
+}
+.project-prototype-header {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:4px 24px;
+  margin-block-end:clamp(12px,2vw,24px);
+}
+.project-prototype-header h2 {
+  font:700 clamp(24px,3vw,42px)/1.15 Inter,system-ui,sans-serif;
+}
+.project-prototype-header a {
+  display:inline-flex;
+  align-items:center;
+  gap:.35em;
+  min-block-size:44px;
+  text-underline-offset:.2em;
+  font:500 .875rem/1.35 Inter,system-ui,sans-serif;
+}
+.project-prototype iframe {
+  display:block;
+  inline-size:100%;
+  block-size:auto;
+  min-block-size:36rem;
+  aspect-ratio:var(--prototype-ratio);
+  border:1px solid rgb(255 255 255 / .25);
+  border-radius:12px;
+  background:var(--prototype-background);
+}
