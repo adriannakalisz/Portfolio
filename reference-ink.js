@@ -41,6 +41,29 @@
     ";": [4.4, "M2.6 9.4l.12 -.23|M2.5 14.1Q2.4 15.8 1.1 16.6"]
   };
 
+  // Polish forms use the same pen order and add diacritics last.
+  Object.assign(glyphs, {
+    B: [12, "M1.8 15L4.1 3.2|M3.3 3.5Q12.7 1.4 10.1 7Q9 9 4.5 9Q13 7.1 9.8 12.5Q7.5 16 1.8 15"],
+    J: [10, "M8.6 3.1L6.9 11.6Q5.5 16.9 1.7 14.1|M4.6 3.4L10 3.3"],
+    P: [11.5, "M1.8 15L4 3.8|M3.3 3.5Q12.9 1.6 9.9 7.6Q8.2 10.7 3.1 9.6"],
+    "„": [6.8, "M3 13Q1.8 14.1 1.6 15.9|M5.7 13Q4.5 14.1 4.3 15.9"]
+  });
+  const marked = {
+    "ą": ["a", "M6.9 14.4Q4.7 17.4 6.7 18.4Q7.9 18.9 8.6 18.1"],
+    "ć": ["c", "M4.6 5.2L7.1 2.8"],
+    "ę": ["e", "M6.6 14.3Q4.7 17.6 6.7 18.5Q7.9 18.8 8.5 18"],
+    "ł": ["l", "M.7 9.2L4.9 7.1"],
+    "ń": ["n", "M5.2 5.2L7.6 2.8"],
+    "ó": ["o", "M5.2 5.2L7.6 2.8"],
+    "ś": ["s", "M4.6 5.2L7 2.8"],
+    "ź": ["z", "M4.6 5.2L7 2.8"],
+    "ż": ["z", "M5.3 4.2l.17 -.23"]
+  };
+  for (const [char, [base, stroke]] of Object.entries(marked)) {
+    const [advance, pen] = glyphs[base];
+    glyphs[char] = [advance, pen + "|" + stroke];
+  }
+
   const preference = matchMedia("(prefers-reduced-motion: reduce)");
   const svg = (tag, attrs = {}) => {
     const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
@@ -223,7 +246,7 @@
       skipped = true;
       showAll();
       toggle.setAttribute("aria-disabled", "true");
-      toggle.textContent = "Quote animation skipped";
+      toggle.textContent = (window.portfolioTranslate || (value => value))("Quote animation skipped");
     });
   }
   if (toggle) {

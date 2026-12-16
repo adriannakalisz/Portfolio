@@ -1,4 +1,5 @@
 (() => {
+  const t = window.portfolioTranslate || (value => value);
   const film = document.querySelector(".th-intro-film");
   if (!film) return;
   const video = film.querySelector("video");
@@ -14,10 +15,10 @@
     const audible = !video.muted && video.volume > 0;
     film.classList.toggle("is-playing", playing);
     const action = playing ? "Pause video" : video.ended ? "Replay video" : "Play video";
-    play.setAttribute("aria-label", action);
-    play.title = action;
+    play.setAttribute("aria-label", t(action));
+    play.title = t(action);
     sound.setAttribute("aria-pressed", String(audible));
-    sound.title = audible ? "Mute sound" : "Turn sound on";
+    sound.title = t(audible ? "Mute sound" : "Turn sound on");
   }
 
   function start() {
