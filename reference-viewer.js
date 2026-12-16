@@ -1,4 +1,5 @@
 (() => {
+  const t = window.portfolioTranslate || (value => value);
   if (typeof HTMLDialogElement === "undefined" || !HTMLDialogElement.prototype.showModal) return;
 
   const references = {
@@ -25,7 +26,7 @@
   function element(tag, className = "", message = "") {
     const node = document.createElement(tag);
     node.className = className;
-    node.textContent = message;
+    node.textContent = t(message);
     return node;
   }
 
@@ -69,10 +70,10 @@
   function show(entry, trigger) {
     if (dialog.open) return;
     opener = trigger;
-    title.textContent = `${entry.title} · reference`;
+    title.textContent = t(`${entry.title} · reference`);
     const figure = element("figure", "reference-viewer-document");
     const image = element("img");
-    image.alt = `Scan of the ${entry.title} reference with the handwritten signature redacted. A summary and excerpt follow.`;
+    image.alt = t(`Scan of the ${entry.title} reference with the handwritten signature redacted. A summary and excerpt follow.`);
     const details = element("details", "reference-viewer-excerpt");
     details.append(element("summary", "", "Read summary and excerpt"),
       element("p", "", entry.summary),

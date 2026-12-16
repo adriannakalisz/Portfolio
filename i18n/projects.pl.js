@@ -1,0 +1,11 @@
+// Polish localization; keys are normalized English strings.
+window.portfolioPagePolish = {
+  "Web, mobile and the systems behind them.": "Produkty webowe, mobilne i systemy, które za nimi stoją.",
+  "I designed the mobile interface and 39 core features for live indoor positioning.": "Zaprojektowałam interfejs mobilny i 39 kluczowych funkcji lokalizacji wewnątrz budynków w czasie rzeczywistym.",
+  "The project focuses on creating an intuitive, user-friendly interface that allows customers to manage their vehicles.": "Projekt skupia się na intuicyjnym, prostym w obsłudze interfejsie do zarządzania pojazdami.",
+  "UX and a shared design system for a 15-module housing management ERP platform.": "UX i wspólny design system dla 15 modułów platformy ERP do zarządzania nieruchomościami.",
+  "A redesign of selected areas of the invoicing app, from user flows through implementation.": "Redesign wybranych obszarów aplikacji do fakturowania, od user flows po wdrożenie.",
+  "Mobile interfaces for an Android app supporting drone-assisted crop monitoring.": "Interfejsy aplikacji na Androida do monitorowania upraw z użyciem dronów.",
+  "A redesign of navigation, screen layouts and shared UI patterns for a gaming platform.": "Redesign nawigacji, układów ekranów i wspólnych wzorców UI dla platformy gamingowej.",
+  "A B2B SaaS platform designed to streamline workforce management, scheduling, and contract compliance.": "Platforma B2B SaaS, która ułatwia zarządzanie zespołami, planowanie grafików i pilnowanie zgodności z umowami."
+};

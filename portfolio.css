@@ -573,3 +573,36 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   border-radius:12px;
   background:var(--prototype-background);
 }
+
+/* Locale switch shares the existing sticky header on every page. */
+.header-actions { display:flex; align-items:center; justify-self:end; gap:clamp(8px,1.1vw,16px); min-width:0; }
+.site-header .header-actions > .button { width:178px; gap:0; }
+.language-toggle {
+  display:inline-grid;
+  place-items:center;
+  min-inline-size:44px;
+  min-block-size:44px;
+  padding-inline:8px;
+  border:1px solid currentColor;
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  font:600 13px/1 Inter,system-ui,sans-serif;
+  letter-spacing:.025em;
+  background:rgb(127 127 127 / .08);
+}
+.language-toggle[hidden] { display:none; }
+.language-toggle:hover { background:rgb(127 127 127 / .20); }
+.language-toggle:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+@media (max-width: 700px) {
+  .site-header .header-actions { grid-row:1; grid-column:2; }
+  .site-header .header-actions > .button { width:auto; min-height:44px; gap:10px; padding:0 12px; }
+}
+@media (max-width: 365px) {
+  .site-header .header-actions > .button { font-size:12px; gap:6px; }
+}
+
+/* Allow the Polish heading to keep its original size on the Formation artboard. */
+@media (min-width:951px) {
+  html[lang="pl"] .formation-page h2.case-copy[style*="--width:135.0000"] { --width:270 !important; }
+}

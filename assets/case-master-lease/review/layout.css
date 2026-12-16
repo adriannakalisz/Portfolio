@@ -5,9 +5,9 @@
 }
 .lease-case .lease-topbar .site-header::after,
 .lease-case .lease-topbar .site-header nav { border-color:#19435d; }
-.lease-case .lease-topbar .site-header > a.button { color:#134565; }
+.lease-case .lease-topbar .site-header .header-actions > a.button { color:#134565; }
 .lease-case .lease-topbar .site-header nav a,
-.lease-case .lease-topbar .site-header > a.button { text-shadow:0 1px 5px #eceff3; }
+.lease-case .lease-topbar .site-header .header-actions > a.button { text-shadow:0 1px 5px #eceff3; }
 
 .lease-stage {
   box-sizing:border-box;
