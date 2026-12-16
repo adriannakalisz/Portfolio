@@ -1,0 +1,146 @@
+/* The page bands extend to the viewport; the original artwork stays on a centered 1440px grid. */
+.fakturuj-case {
+  background: #0a58de;
+  --ft-u: min(1px, calc(100vw / 1440));
+  --ft-bleed: max(0px, calc((100vw - 1440px) / 2));
+}
+.fakturuj-case > .site-header {
+  background: linear-gradient(180deg, #0b46b6 0%, rgb(10 71 185 / .78) 44%, transparent 100%);
+  backdrop-filter: none;
+  --line: rgb(255 255 255 / .19);
+  --muted: #f0f3ff;
+}
+.fakturuj-case > main { margin-top: calc(-1 * var(--site-header-height)); }
+.ft-band {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  width: 100%;
+  background: var(--ft-bg);
+}
+.ft-layout {
+  width: calc(1440 * var(--ft-u));
+  height: calc(var(--ft-h) * var(--ft-u));
+  position: relative;
+  margin-inline: auto;
+}
+[data-ft-artboard] { background: transparent; isolation: isolate; font-family: Roboto, sans-serif; line-height: 1.5; }
+[data-ft-artboard] :is(h1,h2,h3) { margin: 0; text-transform: none; letter-spacing: normal; }
+[data-ft-artboard] img { vertical-align: middle; }
+[data-ft-group] { display: contents; }
+
+.ft-band-1 { background: linear-gradient(#0a58de 0 calc(1767 * var(--ft-u)), #f3f6f9 calc(1767 * var(--ft-u))); }
+.ft-band-6 { background: linear-gradient(#fff 0 calc(3961 * var(--ft-u)), #0052df calc(3961 * var(--ft-u))); }
+[data-ft-bleed] { pointer-events: none; }
+[data-ft-bleed="left"] { translate: calc(-1 * var(--ft-bleed)) 0; }
+[data-ft-bleed="right"] { translate: var(--ft-bleed) 0; }
+[data-ft-bleed="wide"],
+:is([data-node-id="150:59933"], [data-node-id="150:59942"]) {
+  width: calc(100% + 2 * var(--ft-bleed));
+  left: calc(-1 * var(--ft-bleed));
+}
+[data-ft-bleed="wide"] img { width: 100%; }
+[data-ft-group="hero-art"] {
+  display: block;
+  position: absolute;
+  inset: 0 calc(-1 * var(--ft-bleed)) auto 0;
+  height: calc(850 * var(--ft-u));
+  overflow: hidden;
+  pointer-events: none;
+}
+.fakturuj-case .project-end-actions { background: #0052df; }
+.ft-detail-control { display: none; }
+
+@media (max-width: 700px) {
+  .fakturuj-case > main { margin-top: 0; }
+  .fakturuj-case { --ft-mobile-intro: clamp(780px, 112vw + 370px, 1000px); }
+  .ft-band-1 {
+    background: linear-gradient(#0a58de 0 var(--ft-mobile-intro), #f3f6f9 var(--ft-mobile-intro));
+  }
+  .ft-band-1 { padding-top: calc(var(--ft-mobile-intro) - 1767 * var(--ft-u)); }
+  [data-ft-group="hero-text"], [data-ft-group="about"] {
+    display: block;
+    position: absolute;
+    left: max(20px, 6%);
+    width: calc(100vw - max(40px, 12vw));
+  }
+  [data-ft-group="hero-text"] {
+    top: calc(1767 * var(--ft-u) - var(--ft-mobile-intro) + 35px);
+    height: 178px;
+  }
+  [data-ft-group="hero-text"] [data-node-id="150:59411"],
+  [data-ft-group="hero-text"] [data-node-id="150:59428"] { left: 0; top: 0; width: 157px; height: 20px; }
+  [data-ft-group="hero-text"] h1 { top: 54px; left: 0; line-height: 1.1; font-size: clamp(29px, 7.6vw, 46px); }
+  [data-node-id="150:59465"] { left: 0; top: 108px; font-size: 15px; line-height: 20px; }
+  [data-node-id="150:59466"], [data-node-id="150:59467"], [data-node-id="150:59468"] {
+    top: 146px; font-size: 12px; line-height: 24px; text-align: center;
+  }
+  [data-node-id="150:59466"] { left: 0; width: 90px; }
+  [data-node-id="150:59468"] { left: 98px; width: 109px; }
+  [data-node-id="150:59467"] { left: 215px; width: 70px; }
+  [data-node-id="150:59469"], [data-node-id="150:59470"], [data-node-id="150:59471"] {
+    top: 146px; height: 24px; border-width: 1px; border-radius: 12px;
+  }
+  [data-node-id="150:59469"] { left: 0; width: 90px; }
+  [data-node-id="150:59471"] { left: 98px; width: 109px; }
+  [data-node-id="150:59470"] { left: 215px; width: 70px; }
+  [data-ft-group="hero-art"] {
+    --ft-u: calc(100vw / 1450);
+    top: calc(1767 * var(--ft-u) - var(--ft-mobile-intro) + 209px);
+    left: calc((100vw - 1280 * var(--ft-u)) / 2);
+    right: auto;
+    width: calc(1280 * var(--ft-u));
+    height: calc(670 * var(--ft-u));
+  }
+  [data-ft-group="hero-art"] > * { translate: calc(-550 * var(--ft-u)) calc(-166 * var(--ft-u)); }
+  /* The Figma groups have no generated box, so shift their positioned children. */
+  [data-ft-group="hero-art"] > [data-name="Web 1366 – 42"] > *,
+  [data-ft-group="hero-art"] [data-node-id="150:59409"] { translate: calc(-550 * var(--ft-u)) calc(-166 * var(--ft-u)); }
+  [data-ft-group="hero-art"] > [data-name="Web 1366 – 42"] { translate: none; }
+  [data-ft-group="about"] {
+    top: calc(1767 * var(--ft-u) - var(--ft-mobile-intro) + 245px + 46vw);
+  }
+  [data-ft-group="about"] :is(h2, [data-node-id="150:59361"]) {
+    position: static; width: auto; height: auto; white-space: normal;
+  }
+  [data-ft-group="about"] h2 { font-size: 28px; line-height: 1.2; margin-bottom: 14px; }
+  [data-ft-group="about"] [data-node-id="150:59361"] { font-size: 15px; }
+  [data-ft-group="about"] p { line-height: 1.53; }
+  [data-ft-group="about"] p + p { margin-top: 10px; }
+  [data-node-id="150:59360"] {
+    top: calc(1767 * var(--ft-u) - var(--ft-mobile-intro) + 120px);
+    width: min(140vw, 850px); height: min(140vw, 850px); left: -104vw;
+  }
+  .ft-detail-control {
+    display: block;
+    position: absolute;
+    top: calc(var(--ft-mobile-intro) + 10px);
+    right: max(12px, 4vw);
+    z-index: 2;
+    border: 1px solid #99afd2;
+    background: #fff;
+    color: #0b439c;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font: 500 13px/1.3 Inter, sans-serif;
+  }
+  .ft-detail-control[hidden] { display: none; }
+  [data-ft-detail] .ft-band:not(.ft-band-1) {
+    --ft-u: max(.62px, calc(100vw / 1440));
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  [data-ft-detail] .ft-band:not(.ft-band-1) .ft-layout { margin-inline: 0; }
+  [data-node-id="150:59940"] { font-size: clamp(20px, 5vw, 42px); }
+  [data-node-id="150:59941"] { font-size: clamp(13px, 3.4vw, 28px); }
+}
+@media (max-width: 345px) {
+  [data-node-id="150:59467"], [data-node-id="150:59470"] { left: 214px; }
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .fakturuj-case > main { margin-top: -70px; }
+}
+
+/* These Sketch-import layers only define the masks, not a second painted plate. */
+[data-ft-group="hero-art"] [data-name="Mask"] { background: transparent; }
