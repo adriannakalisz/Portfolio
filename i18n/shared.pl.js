@@ -5,6 +5,7 @@ window.portfolioSharedPolish = {
   "Skip to content": "Przejdź do treści",
   "Main navigation": "Nawigacja główna",
   "Projects": "Projekty",
+  "Certificates": "Certyfikaty",
   "References": "Referencje",
   "Let’s talk": "Porozmawiajmy",
   "All Projects": "Wszystkie projekty",
