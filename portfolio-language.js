@@ -67,7 +67,7 @@
   // Retain the selected locale even with storage blocked. Do not rewrite
   // anchors inside this page, external destinations, or media URLs.
   const sitePages = new Set([
-    "index.html", "projects.html", "references.html", "formation.html",
+    "index.html", "projects.html", "references.html", "certificates.html", "formation.html",
     "master-lease.html", "domvi.html", "gigcx-marketplace.html", "skippy-scout.html",
     "thunderpick.html", "fakturuj-to.html"
   ]);

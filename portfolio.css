@@ -129,7 +129,7 @@ body > .site-header {
   display:flex;
   align-items:center;
   padding-inline-start:clamp(22px,3.35vw,48px);
-  gap:clamp(24px,6.1vw,88px);
+  gap:clamp(12px,2.4vw,36px);
   border-inline-start:1px solid var(--line);
   min-height:44px;
 }
@@ -199,7 +199,7 @@ body > .site-header {
 }
 .button:not(.animated):active::before { padding:1.5px; }
 .button.animated:hover { box-shadow:0 0 15px #5474aa73; }
-@media (min-width:701px) { .site-header > .button { width:178px; gap:0; } }
+@media (min-width:781px) { .site-header > .button { width:178px; gap:0; } }
 @media (forced-colors:active) { .button:not(.animated) { outline:1px solid ButtonText; } }
 .button > img { display:block; width:24px; height:auto; flex:none; }
 .hero { position:relative; min-height:740px; padding:56px 0 68px; }
@@ -349,13 +349,15 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
   .project-card { min-height:320px; }
   .gallery-card { min-height:0; }
 }
-@media (max-width:700px) {
+@media (max-width:780px) {
   :root { --site-header-height:118px; }
   .site-header { grid-template-columns:1fr auto; padding-block:14px; row-gap:10px; }
   .site-header .wordmark { margin-inline-start:0; }
   .site-header nav { grid-row:2; grid-column:1/-1; border:none; padding-inline-start:0; gap:28px; min-height:36px; }
   .site-header nav a { display:grid; align-items:center; min-height:36px; }
   .site-header > .button { grid-row:1; grid-column:2; min-height:44px; gap:10px; padding:0 12px; }
+}
+@media (max-width:700px) {
   .hero { padding:32px 0 48px; display:flex; flex-direction:column; }
   .hero-copy { margin-left:0; }
   .hero .portrait { position:relative; order:2; width:min(100%,520px); margin:10px auto 0; top:auto; right:auto; }
@@ -594,7 +596,7 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 .language-toggle[hidden] { display:none; }
 .language-toggle:hover { background:rgb(127 127 127 / .20); }
 .language-toggle:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
-@media (max-width: 700px) {
+@media (max-width: 780px) {
   .site-header .header-actions { grid-row:1; grid-column:2; }
   .site-header .header-actions > .button { width:auto; min-height:44px; gap:10px; padding:0 12px; }
 }
@@ -605,4 +607,9 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 /* Allow the Polish heading to keep its original size on the Formation artboard. */
 @media (min-width:951px) {
   html[lang="pl"] .formation-page h2.case-copy[style*="--width:135.0000"] { --width:270 !important; }
+}
+
+@media (max-width:420px) {
+  .site-header nav { gap:clamp(10px,4vw,20px); }
+  .site-header nav a { min-block-size:44px; font-size:clamp(12px,3.8vw,15px); }
 }
