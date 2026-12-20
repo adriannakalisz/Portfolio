@@ -30,5 +30,5 @@ window.portfolioPagePolish = {
   "infoShare Academy · 2019": "infoShare Academy · 2019",
   "Issued 11 Dec 2019": "Wydano 11 grudnia 2019",
   "How to study user needs, turn findings into a prototype and test it with users.": "Jak badać potrzeby użytkowników, przełożyć wnioski na prototyp i przetestować go z użytkownikami.",
-  "45 hours · Gdańsk": "45 godzin · Gdańsk"
+  "45 hours · Gdańsk · in person": "45 godzin · Gdańsk · stacjonarnie"
 };
