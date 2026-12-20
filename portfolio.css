@@ -243,7 +243,7 @@ figcaption a { width:fit-content; color:var(--accent); text-underline-offset:.2e
 .logo-strip .fakturuj-logo > img { grid-area:1/1; width:100%; }
 .logo-strip .domidia { --ratio:234/56; }
 .domidia-symbol,.domidia-word,.thunderpick span { position:absolute; inset:0; background:white; }
-.domidia-symbol { inset:-46.1% auto auto -11.54%; width:35.15%; height:189.85%; background:url("assets/home-00bee.png") center / 100% 100% no-repeat; filter:grayscale(1); }
+.domidia-symbol { inset:8.65% auto auto 1.02%; width:16.89%; height:79.86%; background:url("assets/domidia-mark.svg") center / contain no-repeat; filter:grayscale(1); }
 .domidia-word { inset:-42.52% auto auto 17.92%; width:93.19%; height:189.85%; mask:url("assets/home-86a66.png") center / 100% 100% no-repeat; }
 .logo-strip .respect { --ratio:136/56; overflow:hidden; }
 .logo-strip .respect img { position:absolute; left:-8.2%; width:117.45%; max-width:none; height:100%; }
