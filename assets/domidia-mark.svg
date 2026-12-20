@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100.6 113.4">
+  <!-- Original Domidia mark from the official site, with the light finish used in Figma. -->
+  <defs>
+    <linearGradient id="light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#fcfeff"/>
+      <stop offset=".38" stop-color="#f8fbfe"/>
+      <stop offset=".6" stop-color="#f0f6fe"/>
+      <stop offset=".75" stop-color="#e1efff"/>
+      <stop offset=".83" stop-color="#d3e8ff"/>
+      <stop offset=".91" stop-color="#bddDff"/>
+      <stop offset="1" stop-color="#99c9ff"/>
+    </linearGradient>
+  </defs>
+  <path d="M 63.6,6.2 52,0 0,27.7 v 6.2 L 52,6.2 v 6.1 L 0,40 v 6.2 L 52,18.5 v -6.1 l 48.6,25.9 V 26 L 63.5,6.3 Z M 0.1,58.4 v -6.2 l 52,-27.7 48.6,25.9 V 62.7 L 52.1,36.8 V 43 l -52,27.7 v -6.2 l 52,-27.7 v -6.2 l -52,27.7 z m 0,18.4 52,-27.7 48.6,25.9 V 87.5 L 52.1,113.4 V 101.1 L 89.3,81.3 52.1,61.5 V 55.3 L 0.1,83 Z" fill="url(#light)" fill-rule="evenodd"/>
+</svg>
