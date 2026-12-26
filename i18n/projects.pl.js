@@ -1,5 +1,9 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "Responsive Web Design": "Responsywny web design",
+  "Websites, platforms and complex product systems.": "Strony internetowe, platformy i złożone systemy produktowe.",
+  "Native Mobile Apps": "Natywne aplikacje mobilne",
+  "Purpose-built mobile experiences for people on the move.": "Aplikacje mobilne projektowane z myślą o użytkownikach w ruchu.",
   "Streamers Branding Illustrations": "Branding i ilustracje dla streamerów",
   "A gaming mascot and custom chat graphics for Marciu’s streaming community.": "Maskotka gamingowa i grafiki na czat dla społeczności streamera Marciu.",
   "Branding · Illustration · Motion": "Branding · Ilustracja · Animacja",
