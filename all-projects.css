@@ -47,3 +47,18 @@
   top:50%;left:50%;width:100%;height:145%;object-fit:contain;transform:translate(-45%,-50%);
 }
 .projects .streamers-thumbnail::after {content:none}
+
+.project-category {scroll-margin-top:155px}
+.project-category + .project-category {margin-top:clamp(54px,7.5vw,108px)}
+.project-category-header h2 {
+  font:400 clamp(32px,3.35vw,48px)/1.21 var(--display);
+}
+.project-category-header p {
+  margin-top:8px;
+  color:var(--muted);
+  font-size:clamp(16px,1.32vw,19px);
+  line-height:1.47;
+}
+.project-category .gallery {margin-top:clamp(24px,3.61vw,52px)}
+.project-category .gallery h3 {font:400 27px/1.2 var(--display);margin-top:20px}
+.project-category .gallery-link:hover h3 {text-decoration:underline;text-underline-offset:.2em}
