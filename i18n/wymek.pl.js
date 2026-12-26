@@ -33,6 +33,6 @@ window.portfolioPagePolish = {
   "Portfolio demo": "Demo w portfolio",
   "Stream in use": "Stream w użyciu",
   "After the scene previews. Shows Coming Live, gameplay and follow/sub alerts at the top center.": "Po podglądach scen. Pokazuje Coming Live, rozgrywkę i alerty follow/sub u góry na środku.",
-  "Animation placeholder": "Miejsce na animację",
+  "Open video": "Otwórz film",
   "Thanks for watching.": "Dzięki za obejrzenie."
 };
