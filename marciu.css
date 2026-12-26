@@ -1,0 +1,66 @@
+.case-marciu {
+  --bg:#041c34; --text:#f3f8fa; --muted:#b2c4d4; --line:#2b78dd;
+  --mc-red:#ff696e; --mc-ink:#102237; --mc-slate:#43576a; --mc-paper:#f2f5f7;
+  --mc-gutter:clamp(20px,6.25vw,80px);
+}
+.case-marciu .site-header { background:linear-gradient(to bottom,#041c34 12%,#041c34ef 58%,#041c3400); }
+.case-marciu .site-header nav a {color:var(--text)}
+.mc-wrap {width:min(calc(100% - var(--mc-gutter)*2),1120px);margin-inline:auto}
+.case-marciu main :is(h1,h2,p,figure,ul) {margin:0}
+.mc-hero {
+  isolation:isolate; overflow:clip;
+  background:linear-gradient(90deg,#081726,#041c34 53%,#143653);
+}
+.mc-hero-grid {position:relative;min-height:clamp(440px,52.344vw,670px);display:grid;align-items:center;}
+.mc-hero-copy {position:relative;z-index:1;inline-size:42%;padding-block:30px}
+.case-marciu .mc-hero h1 {
+  font:900 clamp(58px,9.375vw,120px)/.97 Inter,system-ui,sans-serif;
+  letter-spacing:-.06em; text-transform:none; color:var(--text); margin:20px 0;
+}
+.mc-summary {font:400 clamp(18px,1.955vw,25px)/1.48 Inter,system-ui,sans-serif;color:var(--muted);max-width:465px}
+.mc-hero-mascot {
+  display:block;position:absolute;inset-inline-start:40.35%;inset-block-start:50%;
+  width:min(820px,64.0625vw);height:auto;max-width:none;transform:translateY(-49.15%);
+}
+.mc-stripes {
+  position:absolute;z-index:-1;inset-block:-40%;inset-inline-start:51%;width:35%;
+  transform:skewX(-23deg);transform-origin:center;border-inline-start:2px solid #5c79926b;
+  background:#2956753d;pointer-events:none;
+}
+.mc-stripes::after {content:"";position:absolute;inset-block:0;inset-inline-start:85%;width:12px;background:#f72d31d1;}
+.mc-band {padding-block:clamp(46px,7.3vw,94px)}
+.mc-kicker {font:700 clamp(12px,1.18vw,15px)/1.4 Inter,system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--mc-red)}
+.case-marciu .mc-band h2 {
+  font:800 clamp(32px,4.54vw,58px)/1.12 Inter,system-ui,sans-serif;
+  letter-spacing:-.03em;color:inherit;margin-top:12px;
+}
+.case-marciu .mc-copy {margin-top:12px;max-width:850px;font:400 clamp(17px,1.72vw,22px)/1.55 Inter,system-ui,sans-serif;color:var(--muted)}
+.mc-light {--mc-red:#bd2430;--muted:var(--mc-slate);background:var(--mc-paper);color:var(--mc-ink)}
+.mc-identity {display:grid;grid-template-columns: minmax(0,480px) minmax(0,544px);gap:clamp(24px,7.5vw,96px);align-items:center}
+.mc-identity .mc-copy {max-width:440px}
+.case-marciu .mc-colors {display:flex;gap:12px;padding:0;list-style:none;margin-top:30px;color:var(--mc-slate);font:500 14px/1.43 Inter,system-ui,sans-serif}
+.mc-colors li {flex:0 1 116px;min-width:0}
+.mc-colors i {display:block;width:100%;height:34px;background:var(--swatch);border-radius:6px;margin-bottom:8px}
+.mc-colors .mc-ice {border:1px solid #a8bac8}
+.mc-board {display:block;width:100%;height:auto;border-radius:12px}
+.mc-logo-board {border-radius:16px}
+.mc-emotes,.mc-intro {background:#081726;color:var(--text)}
+.case-marciu .mc-emotes figure {margin-top:32px}
+.mc-emotes figcaption {font:700 18px/1.4 Inter,system-ui,sans-serif;margin-bottom:12px}
+.mc-emote-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.mc-badge-board {margin-top:28px}
+.case-marciu .mc-intro {padding-block:clamp(36px,6vw,76px)}
+.case-marciu .mc-intro h2 {margin-top:0;margin-bottom:20px;font-size:clamp(28px,3vw,42px)}
+.mc-intro video {display:block;width:100%;height:auto;aspect-ratio:16/9;background:#071420;border-radius:12px}
+.mc-closing {text-align:center}
+.case-marciu .mc-closing h2 {margin-top:0}
+.mc-closing .button {margin-top:28px}
+@media (max-width:730px) {
+  .mc-hero-grid {display:flex;flex-direction:column;align-items:stretch;min-height:0}
+  .mc-hero-copy {width:100%;padding-block:clamp(38px,8vw,60px) 0}
+  .case-marciu .mc-hero h1 {margin-block:12px}
+  .mc-hero-mascot {position:relative;inset:auto;transform:none;width:min(110%,560px);margin:clamp(-76px,-11vw,-32px) auto max(-55px,-9vw)}
+  .mc-stripes {inset-inline-start:35%;width:50%}
+  .mc-identity,.mc-emote-grid {grid-template-columns:minmax(0,1fr)}
+  .mc-emote-grid {gap:0}
+}

@@ -1,5 +1,8 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "Streamers Branding Illustrations": "Branding i ilustracje dla streamerów",
+  "A gaming mascot and custom chat graphics for Marciu’s streaming community.": "Maskotka gamingowa i grafiki na czat dla społeczności streamera Marciu.",
+  "Branding · Illustration · Motion": "Branding · Ilustracja · Animacja",
   "Web, mobile and the systems behind them.": "Produkty webowe, mobilne i systemy, które za nimi stoją.",
   "I designed the mobile interface and 39 core features for live indoor positioning.": "Zaprojektowałam interfejs mobilny i 39 kluczowych funkcji lokalizacji wewnątrz budynków w czasie rzeczywistym.",
   "The project focuses on creating an intuitive, user-friendly interface that allows customers to manage their vehicles.": "Projekt skupia się na intuicyjnym, prostym w obsłudze interfejsie do zarządzania pojazdami.",
