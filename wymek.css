@@ -61,9 +61,7 @@
 .wy-file,.wy-motion-copy {color:var(--muted)}
 .wy-file {font-size:14px;font-weight:500}
 .wy-motion-copy {font-size:17px}
-.wy-media {width:100%;aspect-ratio:16 / 9;border-radius:4px}
-.wy-placeholder {display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;border:1px dashed #9c814a;background:#1b222d;color:var(--muted);text-align:center}
-.wy-placeholder strong {color:#f3cf82;text-transform:uppercase;letter-spacing:.11em;font-size:13px}
+.wy-media {display:block;width:100%;height:auto;aspect-ratio:16 / 9;border-radius:4px;background:#1b222d;object-fit:contain}
 .wy-closing {text-align:center}
 .wy-closing .wy-diamond {margin-top:0}
 .case-wymek .wy-closing h2 {font-size:clamp(40px,5vw,64px);margin-top:19px}
