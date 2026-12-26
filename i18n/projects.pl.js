@@ -1,5 +1,6 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "A bulldog mascot, custom stream scenes and subscriber badges for Hagios.": "Maskotka buldoga, sceny streamu i odznaki subskrybentów dla Hagios.",
   "Responsive Web Design": "Responsywny web design",
   "Websites, platforms and complex product systems.": "Strony internetowe, platformy i złożone systemy produktowe.",
   "Native Mobile Apps": "Natywne aplikacje mobilne",
