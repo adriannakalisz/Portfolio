@@ -23,7 +23,7 @@
 .case-wymek .site-header::after {border-color:#9c814a60}
 .case-wymek .site-header nav a {color:var(--text)}
 .wy-wrap {width:min(calc(100% - var(--wy-gutter)*2),1120px);margin-inline:auto}
-.wy-hero {background:var(--bg);padding-block:clamp(16px,2.26vw,29px) clamp(52px,7.8vw,100px);text-align:center}
+.wy-hero {background:var(--bg) url("assets/wymek/hero-background.webp") center / cover no-repeat;padding-block:clamp(16px,2.26vw,29px) clamp(52px,7.8vw,100px);text-align:center}
 .wy-hero .wy-wrap {border-top:1px solid #9c814a;padding-top:clamp(26px,3.35vw,43px)}
 .wy-kicker {font:700 clamp(12px,1.1vw,14px)/1.57 Inter,system-ui,sans-serif;letter-spacing:.16em;color:var(--wy-gold);text-transform:uppercase}
 .case-wymek .wy-wordmark {position:relative;overflow:hidden;aspect-ratio:1120/336;margin-top:3px}
