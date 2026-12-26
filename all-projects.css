@@ -62,3 +62,6 @@
 .project-category .gallery {margin-top:clamp(24px,3.61vw,52px)}
 .project-category .gallery h3 {font:400 27px/1.2 var(--display);margin-top:20px}
 .project-category .gallery-link:hover h3 {text-decoration:underline;text-underline-offset:.2em}
+
+.projects .hagios-thumbnail {background:linear-gradient(110deg,#070922,#091437 44%,#084e8b)}
+.projects .hagios-thumbnail img {height:118%;transform:translate(-50%,-50%)}
