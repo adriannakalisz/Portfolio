@@ -1,5 +1,7 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "Watch Linux Polska": "Odtwórz film: Linux Polska",
+  "Animated marketing banners for Linux Polska on managing risk in open-source software.": "Animowane banery marketingowe dla Linux Polska o zarządzaniu ryzykiem w oprogramowaniu open source.",
   "Motion Design & 3D Animations": "Motion Design i animacje 3D",
   "Short pieces exploring logo animation, visual effects and 3D motion.": "Krótkie formy: animacja logo, efekty wizualne i ruch w 3D.",
   "Watch Thunderpick Intro": "Odtwórz film: Thunderpick Intro",
