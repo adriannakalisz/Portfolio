@@ -76,6 +76,13 @@
   gap:clamp(20px,3vw,42px);
   margin-top:clamp(20px,3vw,34px);
 }
+.projects :is(.project-category, .streamers-projects, .showreel-card)[hidden] {
+  display:none;
+}
+.project-showreel .showreel-grid:has(> .showreel-card[hidden]) {
+  grid-template-columns:minmax(0, 1fr);
+  max-width:720px;
+}
 .showreel-card {min-width:0}
 .showreel-card h3 {
   font:400 clamp(22px,2.1vw,30px)/1.2 var(--display);
