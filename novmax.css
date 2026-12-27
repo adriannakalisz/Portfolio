@@ -63,7 +63,7 @@
 .nv-hero-texture,.nv-hero-shade {position:absolute;inset:0;pointer-events:none}
 .nv-hero-texture .nv-board {position:absolute;left:50%;top:0;width:max(100%,1338px);transform:translateX(-50%)}
 .nv-hero-shade {background:linear-gradient(180deg,#141e22eb,#141e2296 55%,#141e221f),linear-gradient(90deg,#141e2261,#141e2214 50%,#141e2261)}
-.nv-hero-content {position:relative;padding-block:clamp(61px,8.82vw,113px) clamp(56px,8vw,102px)}
+.nv-hero-content {position:relative;padding-block:clamp(61px,8.82vw,113px) clamp(34px,3vw,40px)}
 .nv-rule {display:block;width:56px;height:2px;background:#ea6919;margin-inline:auto}
 .nv-kicker {font:700 13px/18px var(--nv-font);letter-spacing:.16em;color:var(--nv-kicker)}
 .nv-hero .nv-kicker {margin-top:30px;font-size:14px;letter-spacing:3px}
@@ -141,7 +141,7 @@
   .nv-grid-two,.nv-materials {grid-template-columns:1fr;gap:24px}
   .nv-material-stack {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .nv-app-grid {grid-template-columns:1fr;gap:24px}
-  .nv-hero-texture .nv-board {width:max(100%,900px)}
+  .nv-hero-texture .nv-board {width:max(100%,1120px)}
   .nv-hero .nv-kicker {margin-top:24px}
   .nv-overview {padding-bottom:10px}
   .nv-role-pattern {opacity:.55}

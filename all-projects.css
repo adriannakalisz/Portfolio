@@ -185,10 +185,19 @@ body:has(.showreel-dialog[open]) {overflow:hidden}
 }
 
 .projects .fakturuj-landing-thumbnail {
+  display:grid;
+  grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items:center;
+  gap:5%;
+  padding:0 6%;
   background:linear-gradient(90deg,#08214e,#0c3c91 55%,#135dcd);
 }
-.projects .fakturuj-landing-thumbnail img {
-  inset:10% auto auto 50%;width:82%;height:80%;
-  object-fit:contain;transform:translateX(-50%);
+.projects .fakturuj-landing-thumbnail .fakturuj-landing-thumbnail-logo,
+.projects .fakturuj-landing-thumbnail .fakturuj-landing-thumbnail-art {
+  position:static;
+  width:100%;
+  height:auto;
+  object-fit:contain;
 }
+.projects .fakturuj-landing-thumbnail .fakturuj-landing-thumbnail-art {border-radius:clamp(4px,.75vw,10px)}
 .projects .fakturuj-landing-thumbnail::after {content:none}

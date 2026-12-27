@@ -1,4 +1,6 @@
 window.portfolioPagePolish = {
+  "Project tags": "Tagi projektu",
+  "ACCOUNTING": "KSIĘGOWOŚĆ",
   "Fakturuj.to: a landing page for an online invoicing app, by Adrianna Kalisz.": "Fakturuj.to: landing page aplikacji do fakturowania online. Projekt Adrianny Kalisz.",
   "LANDING PAGE DESIGN": "PROJEKT LANDING PAGE’A",
   "A landing page for an online invoicing app.": "Landing page aplikacji do fakturowania online.",
