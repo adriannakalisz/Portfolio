@@ -1,4 +1,5 @@
 window.portfolioPagePolish = {
+  "Project tags": "Tagi projektu",
   "Novmax: brand identity and desktop landing page concept by Adrianna Kalisz.": "Novmax: identyfikacja wizualna i koncepcja desktopowego landing page’a. Projekt Adrianny Kalisz.",
   "BRAND IDENTITY & WEB DESIGN": "IDENTYFIKACJA WIZUALNA I WEB DESIGN",
   "A visual identity and landing page for a Polish manufacturer of plastic mesh and film.": "Identyfikacja wizualna i landing page dla polskiego producenta siatek i folii z tworzyw sztucznych.",
