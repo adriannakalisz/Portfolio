@@ -12,6 +12,8 @@
   <script src="i18n/projects.pl.js" defer></script>
   <script src="logo-intro.js" defer></script>
   <script src="portfolio-language.js" defer></script>
+  <script src="assets/showreel/vendor/hls.light.min.js" defer></script>
+  <script src="showreel.js" defer></script>
 </head>
 <body class="projects">
   <a class="skip" href="#content">Skip to content</a>
@@ -52,17 +54,21 @@
         <div class="showreel-grid">
           <article class="showreel-card" aria-labelledby="product-reel-title">
             <h3 id="product-reel-title">UI/UX Design</h3>
-            <video controls playsinline preload="none" width="1280" height="720" poster="assets/showreel/product-design.webp" aria-labelledby="product-reel-title">
-              <source src="assets/showreel/product-design.mp4" type="video/mp4">
-              <a href="assets/showreel/product-design.mp4">Open UI/UX Design video</a>
-            </video>
+            <a class="showreel-preview" href="assets/showreel/product-design.mp4" data-stream="assets/showreel/hd/product-design/index.m3u8" data-title="product-reel-title" aria-label="Watch UI/UX Design">
+              <img src="assets/showreel/product-design.webp" width="960" height="540" alt="" decoding="async">
+              <span class="showreel-play" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </a>
           </article>
           <article class="showreel-card" aria-labelledby="motion-reel-title">
             <h3 id="motion-reel-title">Motion Design</h3>
-            <video controls playsinline preload="none" width="1280" height="720" poster="assets/showreel/motion-design.webp" aria-labelledby="motion-reel-title">
-              <source src="assets/showreel/motion-design.mp4" type="video/mp4">
-              <a href="assets/showreel/motion-design.mp4">Open Motion Design video</a>
-            </video>
+            <a class="showreel-preview" href="assets/showreel/motion-design.mp4" data-stream="assets/showreel/hd/motion-design/index.m3u8" data-title="motion-reel-title" aria-label="Watch Motion Design">
+              <img src="assets/showreel/motion-design.webp" width="960" height="540" alt="" decoding="async">
+              <span class="showreel-play" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </a>
           </article>
         </div>
       </section>
@@ -189,6 +195,16 @@
       </section>
     </div>
   </main>
+  <dialog class="showreel-dialog" aria-labelledby="showreel-dialog-title">
+    <div class="showreel-dialog-content">
+      <header class="showreel-dialog-header">
+        <h2 id="showreel-dialog-title">Showreel</h2>
+        <button type="button" class="showreel-close" aria-label="Close video" autofocus>×</button>
+      </header>
+      <video controls playsinline preload="none" aria-labelledby="showreel-dialog-title"></video>
+      <p class="showreel-error" role="status" hidden>The video couldn’t be loaded. Please try again.</p>
+    </div>
+  </dialog>
   <footer class="site-footer frame">
     <a class="wordmark" href="index.html">Adrianna Kalisz</a>
     <span>Senior Product Designer</span>

@@ -84,17 +84,75 @@
   font:400 clamp(22px,2.1vw,30px)/1.2 var(--display);
   margin:0 0 12px;
 }
-.showreel-card video {
+.showreel-preview {
+  position:relative;
   display:block;
-  inline-size:100%;
-  block-size:auto;
-  aspect-ratio:16 / 9;
-  background:#101823;
+  overflow:hidden;
   border:1px solid #82a9d647;
   border-radius:8px;
-  object-fit:contain;
+  background:#101823;
 }
-.showreel-card video:focus-visible {outline:2px solid #9ac9ff;outline-offset:3px}
+.showreel-preview img {display:block;width:100%;height:auto}
+.showreel-play {
+  position:absolute;
+  inset:50% auto auto 50%;
+  transform:translate(-50%,-50%);
+  display:grid;
+  place-items:center;
+  width:clamp(48px,5vw,66px);
+  aspect-ratio:1;
+  border-radius:50%;
+  color:#fff;
+  background:#0b1528e8;
+  border:1px solid #a3caff;
+}
+.showreel-preview:hover .showreel-play {background:#15375d}
+.showreel-preview:focus-visible, .showreel-close:focus-visible {
+  outline:2px solid #9ac9ff;
+  outline-offset:3px;
+}
+.showreel-dialog {
+  box-sizing:border-box;
+  position:fixed;
+  inset:0;
+  margin:auto;
+  padding:0;
+  width:min(1200px,96vw);
+  max-width:none;
+  max-height:94dvh;
+  overflow:auto;
+  border:1px solid #82a9d660;
+  border-radius:12px;
+  background:#101823;
+  color:#f8f3e9;
+}
+.showreel-dialog::backdrop {background:#050a14db}
+.showreel-dialog-content {padding:clamp(10px,2vw,22px)}
+.showreel-dialog-header {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.showreel-dialog-header h2 {font:400 clamp(24px,3vw,34px)/1.15 var(--display)}
+.showreel-close {
+  width:44px;
+  min-height:44px;
+  flex:0 0 auto;
+  border:1px solid #82a9d660;
+  border-radius:50%;
+  background:#0a1321;
+  color:inherit;
+  font:28px/1 system-ui,sans-serif;
+  cursor:pointer;
+}
+.showreel-close:hover {background:#15375d}
+.showreel-dialog video {
+  display:block;
+  width:100%;
+  aspect-ratio:16 / 9;
+  max-height:calc(94dvh - 110px);
+  object-fit:contain;
+  background:#000;
+  border-radius:7px;
+}
+.showreel-error {margin-top:12px}
+body:has(.showreel-dialog[open]) {overflow:hidden}
 @media (max-width:740px) {
   .showreel-grid {grid-template-columns:1fr}
 }
