@@ -50,11 +50,11 @@
       <section id="showreel" class="project-category project-showreel" aria-labelledby="showreel-title">
         <header class="project-category-header">
           <h2 id="showreel-title">Showreel</h2>
-          <p>Two one-minute reels: one focused on UI/UX, the other spanning product design, branding, illustration and motion.</p>
+          <p>A one-minute reel of selected interface and product design work.</p>
         </header>
         <div class="showreel-grid">
           <article class="showreel-card" aria-labelledby="product-reel-title">
-            <h3 id="product-reel-title">UI/UX Design</h3>
+            <span id="product-reel-title" hidden>UI/UX Design</span>
             <a class="showreel-preview" href="assets/showreel/product-design.mp4" data-stream="assets/showreel/hd/product-design/index.m3u8" data-title="product-reel-title" aria-label="Watch UI/UX Design">
               <img src="assets/showreel/ui-ux-design.webp" width="960" height="540" alt="" decoding="async">
               <span class="showreel-play" aria-hidden="true">
@@ -179,7 +179,10 @@
             <a class="gallery-link" href="fakturuj-landing.html">
               <div class="thumbnail fakturuj-landing-thumbnail">
                 <img class="fakturuj-landing-thumbnail-logo" src="assets/fakturuj-landing/wordmark.svg" width="388" height="50" alt="" loading="lazy" decoding="async">
-                <svg class="fakturuj-landing-thumbnail-art" viewBox="0 0 660 449" aria-hidden="true" focusable="false">
+                <span class="fakturuj-landing-thumbnail-art">
+                  <img src="assets/fakturuj-landing/developer-mockup.webp" width="2240" height="2000" alt="" loading="lazy" decoding="async">
+                </span>
+                <svg class="fakturuj-landing-thumbnail-watermark" viewBox="0 0 660 449" aria-hidden="true" focusable="false">
                   <defs>
                     <image id="fakturuj-quick-image" href="assets/fakturuj-landing/quick.webp" width="660" height="449" />
                     <filter id="fakturuj-quick-blue-matte" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
@@ -193,9 +196,6 @@
                       <use href="#fakturuj-quick-image" clip-path="url(#fakturuj-quick-white-details)" />
                     </g>
                   </defs>
-                  <use href="#fakturuj-quick-art" />
-                </svg>
-                <svg class="fakturuj-landing-thumbnail-watermark" viewBox="0 0 660 449" aria-hidden="true" focusable="false">
                   <use href="#fakturuj-quick-art" />
                 </svg>
               </div>
