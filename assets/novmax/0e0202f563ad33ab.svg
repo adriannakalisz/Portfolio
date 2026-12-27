@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="159.125" height="61.9019" viewBox="0 0 159.125 61.9019" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 35">
+<path id="Union" d="M63.2649 29.0184C67.3525 24.9471 72.9681 23.0333 78.9624 23.3689L79.5252 23.4076C85.3533 23.8862 90.0889 25.9013 94.916 30.7282L126.566 61.9019H159.125L140.604 44.0091L112.073 15.4775C102.655 6.07481 90.6624 0.889207 78.7797 0.196061L78.781 0.178723C66.878 -0.509017 55.0281 3.35031 46.2857 12.0926L46.2323 12.1459L46.1817 12.2019L0 61.9019H31.9419L63.2649 29.0184Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_484)"/>
+<path id="Vector 12" d="M32.7765 61.5569H0.682585C7.51107 54.0456 32.7765 23.3177 49.1649 8.97768C64.5902 -4.51967 89.453 -1.94785 107.207 11.0261C99.1567 5.56342 91.5015 7.6119 86.0387 11.0261C77.128 16.5953 47.7992 44.4857 32.7765 61.5569Z" fill="#EA6919"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_484" x1="79.5626" y1="0.100853" x2="144.081" y2="61.4564" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CB3300"/>
+<stop offset="1" stop-color="#FB5A25"/>
+</linearGradient>
+</defs>
+</svg>
