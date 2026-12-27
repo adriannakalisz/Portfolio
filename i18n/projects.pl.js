@@ -1,5 +1,17 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "Motion Design & 3D Animations": "Motion Design i animacje 3D",
+  "Short pieces exploring logo animation, visual effects and 3D motion.": "Krótkie formy: animacja logo, efekty wizualne i ruch w 3D.",
+  "Watch Thunderpick Intro": "Odtwórz film: Thunderpick Intro",
+  "An esports intro that turns interface elements, neon lines and a lightning-strike logo reveal into a fast-paced sequence.": "Esportowe intro, w którym elementy interfejsu i neonowe linie prowadzą do odsłonięcia logo błyskawicą.",
+  "Watch Panda Gra": "Odtwórz film: Panda Gra",
+  "A monochrome logo animation in which simple shapes assemble into a panda mascot and the Panda Gra wordmark.": "Czarno-biała animacja logo, w której proste kształty układają się w maskotkę pandy i logotyp Panda Gra.",
+  "Neon Pellets": "Neonowe pastylki",
+  "Watch Neon Pellets": "Odtwórz film: Neonowe pastylki",
+  "A 3D motion study with glowing pellets that tumble, bounce and settle on a dark surface.": "Etiuda 3D ze świecącymi pastylkami, które spadają, odbijają się i zatrzymują na ciemnej powierzchni.",
+  "3D Metamorphosis": "Przemiany 3D",
+  "Watch 3D Metamorphosis": "Odtwórz film: Przemiany 3D",
+  "A 3D study in shape transformation: glossy blue spheres merge, break apart and unfurl into loops on a yellow background.": "Studium przemian formy w 3D. Błyszczące niebieskie kule łączą się, rozpadają i rozwijają w pętle na żółtym tle.",
   "Brand-led websites and product showcases.": "Strony i prezentacje produktów oparte na identyfikacji marki.",
   "A visual identity and landing page for a Polish manufacturer of plastic mesh and film.": "Identyfikacja wizualna i landing page dla polskiego producenta siatek i folii z tworzyw sztucznych.",
   "Brand identity · Landing page · B2B": "Identyfikacja wizualna · Landing page · B2B",
