@@ -1,5 +1,8 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "Two one-minute reels featuring my product design and motion work.": "Dwa jednominutowe filmy z moimi projektami UI/UX i animacjami.",
+  "Open UI/UX Design video": "Otwórz film UI/UX Design",
+  "Open Motion Design video": "Otwórz film Motion Design",
   "A steel-and-gold identity for Wymek’s Path of Exile stream.": "Stalowo-złota identyfikacja streamu Wymka z Path of Exile.",
   "A bulldog mascot, custom stream scenes and subscriber badges for Hagios.": "Maskotka buldoga, sceny streamu i odznaki subskrybentów dla Hagios.",
   "Responsive Web Design": "Responsywny web design",

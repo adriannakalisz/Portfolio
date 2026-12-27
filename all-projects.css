@@ -68,3 +68,33 @@
 
 .projects .wymek-thumbnail {background:#101823}
 .projects .wymek-thumbnail img {height:112%;transform:translate(-50%,-50%)}
+
+.project-showreel {
+  border-block:1px solid #82a9d647;
+  padding-block:clamp(22px,3vw,40px) clamp(28px,4vw,56px);
+}
+.showreel-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(20px,3vw,42px);
+  margin-top:clamp(20px,3vw,34px);
+}
+.showreel-card {min-width:0}
+.showreel-card h3 {
+  font:400 clamp(22px,2.1vw,30px)/1.2 var(--display);
+  margin:0 0 12px;
+}
+.showreel-card video {
+  display:block;
+  inline-size:100%;
+  block-size:auto;
+  aspect-ratio:16 / 9;
+  background:#101823;
+  border:1px solid #82a9d647;
+  border-radius:8px;
+  object-fit:contain;
+}
+.showreel-card video:focus-visible {outline:2px solid #9ac9ff;outline-offset:3px}
+@media (max-width:740px) {
+  .showreel-grid {grid-template-columns:1fr}
+}
