@@ -156,3 +156,11 @@ body:has(.showreel-dialog[open]) {overflow:hidden}
 @media (max-width:740px) {
   .showreel-grid {grid-template-columns:1fr}
 }
+
+.projects .novmax-thumbnail {
+  background:linear-gradient(135deg,#141e22df,#141e2288),url(assets/novmax/a3341b480c526450.png) center 52% / cover no-repeat,#141e22;
+}
+.projects .novmax-thumbnail img {
+  inset:50% auto auto 50%;width:68%;height:auto;object-fit:contain;transform:translate(-50%,-50%);
+}
+.projects .novmax-thumbnail::after {content:none}

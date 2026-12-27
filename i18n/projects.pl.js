@@ -1,5 +1,8 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "Brand-led websites and product showcases.": "Strony i prezentacje produktów oparte na identyfikacji marki.",
+  "A visual identity and landing page for a Polish manufacturer of plastic mesh and film.": "Identyfikacja wizualna i landing page dla polskiego producenta siatek i folii z tworzyw sztucznych.",
+  "Brand identity · Landing page · B2B": "Identyfikacja wizualna · Landing page · B2B",
   "Two one-minute reels: one focused on UI/UX, the other spanning product design, branding, illustration and motion.": "Dwa jednominutowe filmy: jeden skupia się na UI/UX, drugi pokazuje przekrój moich prac od product designu po branding, ilustrację i animację.",
   "Watch UI/UX Design": "Odtwórz film UI/UX Design",
   "Watch Design Highlights": "Odtwórz film Design Highlights",
