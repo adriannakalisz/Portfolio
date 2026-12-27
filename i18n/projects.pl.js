@@ -1,5 +1,6 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
+  "A landing page for an online invoicing app.": "Landing page aplikacji do fakturowania online.",
   "Watch Linux Polska": "Odtwórz film: Linux Polska",
   "Animated marketing banners for Linux Polska on managing risk in open-source software.": "Animowane banery marketingowe dla Linux Polska o zarządzaniu ryzykiem w oprogramowaniu open source.",
   "Motion Design & 3D Animations": "Motion Design i animacje 3D",
@@ -22,7 +23,6 @@ window.portfolioPagePolish = {
   "Watch Design Highlights": "Odtwórz film Design Highlights",
   "Close video": "Zamknij film",
   "The video couldn’t be loaded. Please try again.": "Nie udało się wczytać filmu. Spróbuj ponownie.",
-  "A steel-and-gold identity for Wymek’s Path of Exile stream.": "Stalowo-złota identyfikacja streamu Wymka z Path of Exile.",
   "A bulldog mascot, custom stream scenes and subscriber badges for Hagios.": "Maskotka buldoga, sceny streamu i odznaki subskrybentów dla Hagios.",
   "Responsive Web Design": "Responsywny web design",
   "Websites, platforms and complex product systems.": "Strony internetowe, platformy i złożone systemy produktowe.",

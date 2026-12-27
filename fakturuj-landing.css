@@ -1,0 +1,106 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800 900;
+  font-display: swap;
+  src: url(assets/fonts/inter-UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800 900;
+  font-display: swap;
+  src: url(assets/fonts/inter-UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+.case-fakturuj-landing {
+  --bg:#0a2452;
+  --text:#fff;
+  --muted:#d1e4ff;
+  --fl-gutter:clamp(20px,6.25vw,80px);
+  --fl-title:#0d2854;
+  --fl-copy:#415b80;
+  --fl-kicker:#0b51d0;
+  --fl-font:Inter,system-ui,sans-serif;
+  background:var(--bg);
+}
+.case-fakturuj-landing .site-header {background:linear-gradient(to bottom,#0a2452 10%,#0a2452ec 58%,#0a245200)}
+.case-fakturuj-landing .site-header::after {border-color:#2b78dd80}
+.case-fakturuj-landing main {font-family:var(--fl-font)}
+.fl-wrap {width:min(1120px,calc(100% - var(--fl-gutter)*2));margin-inline:auto}
+.fl-cover {
+  --fl-kicker:#a9d0ff;
+  background:
+    url(assets/fakturuj-landing/602cc24ccb167bc4.svg) calc(50% + 685px) -488px / 1140px no-repeat,
+    url(assets/fakturuj-landing/9cf05e2b8322d66f.svg) calc(50% + 720px) -281px / 790px no-repeat,
+    url(assets/fakturuj-landing/2d80d92a96b64360.svg) calc(50% + 641.5px) 220px / 775px no-repeat,
+    linear-gradient(90deg,#08214e,#0c3c91 55%,#135dcd);
+  padding-block:clamp(54px,8.2vw,105px) clamp(58px,8.52vw,109px);
+}
+.fl-hero-grid {display:grid;grid-template-columns:minmax(0,510fr) minmax(0,604fr);gap:clamp(6px,1vw,14px)}
+.fl-hero-copy {padding-top:clamp(22px,3.52vw,45px);color:#e4eeff}
+.fl-hero-copy h1 {margin-block:20px;color:#fff;font:800 clamp(43px,6.48vw,83px)/1.1 var(--fl-font);letter-spacing:-.06em;text-transform:none}
+.fl-hero-copy p:last-child {max-width:408px;font-size:clamp(19px,1.96vw,25px);line-height:1.44}
+.fl-hero-art {display:grid;place-items:center;overflow:hidden;aspect-ratio:604/386;border-radius:14px;background:#fff;box-shadow:0 8px 24px -4px #0a245221}
+.fl-hero-art img {display:block;width:100%;height:100%;object-fit:contain}
+.fl-section {padding-block:clamp(42px,5.63vw,72px);color:var(--fl-title)}
+.fl-light {background:#f1f6fd}
+.fl-white {background:#fff}
+.fl-dark {background:#082052;color:#fff;--fl-title:#fff;--fl-copy:#d1e4ff;--fl-kicker:#a9d0ff}
+.fl-section p:not(.fl-kicker) {color:var(--fl-copy)}
+.fl-kicker {color:var(--fl-kicker);font:700 13px/18px var(--fl-font);letter-spacing:.1615em}
+.fl-grid-two,.fl-grid-three {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.fl-grid-three {grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fl-overview {gap:clamp(26px,3.75vw,48px)}
+.fl-overview h2,.fl-role h2 {font:800 clamp(28px,2.81vw,36px)/1.22 var(--fl-font);letter-spacing:-.04em}
+.fl-overview p {margin-top:11px;max-width:524px;font-size:clamp(16px,1.406vw,18px);line-height:1.56}
+.fl-role {
+  --fl-kicker:#a9d0ff;
+  color:#fff;
+  background:
+    url(assets/fakturuj-landing/d70adc679b9d5f37.svg) calc(100% + 254px) -314px / 548px no-repeat,
+    url(assets/fakturuj-landing/d738039514d0f1fd.svg) calc(100% + 177px) -224px / 361px no-repeat,
+    #0a2452;
+  margin-top:clamp(30px,4.2vw,54px);
+  padding:clamp(21px,2.18vw,28px);
+  min-height:186px;
+  border-radius:10px;
+}
+.fl-role h2 {margin-top:9px}
+.fl-section .fl-role p:last-child {margin-top:9px;max-width:720px;color:#d1e4ff;font-size:clamp(16px,1.406vw,18px);line-height:1.5}
+.fl-section-head {margin-bottom:clamp(26px,3.55vw,45px)}
+.fl-section-head h2 {margin-top:10px;color:var(--fl-title);font:800 clamp(34px,3.985vw,51px)/1.14 var(--fl-font);letter-spacing:-.045em}
+.fl-section-head p:last-child {margin-top:10px;max-width:860px;font-size:clamp(17px,1.5625vw,20px);line-height:1.5}
+.fl-visual {overflow:hidden;display:grid;place-items:center;border:1px solid #d4e1f7;border-radius:10px;background:#fff}
+.fl-visual img {display:block;width:100%;height:100%;object-fit:contain}
+.fl-first {aspect-ratio:1120/535;border-radius:12px;box-shadow:0 8px 24px -4px #0a245221}
+.fl-feature {aspect-ratio:360/245;border:0;border-radius:9px}
+.fl-benefits {aspect-ratio:1120/384;border-radius:11px}
+.fl-collage {aspect-ratio:1120/400;background:#f1f6fd}
+.fl-collage img {object-fit:cover}
+.fl-detail {aspect-ratio:548/308;border-radius:8px;background:#f1f6fd}
+.case-fakturuj-landing figcaption {color:var(--fl-copy);margin-top:13px;font:600 15px/1.53 var(--fl-font)}
+.fl-stories {
+  background:url(assets/fakturuj-landing/89e975d8ef5b53cf.svg) calc(50% + 855px) -412px / 870px no-repeat,#082052;
+}
+.fl-section article h3 {margin-top:10px;font:700 19px/1.42 var(--fl-font);letter-spacing:-.017em}
+.fl-section article p {margin-top:8px;font-size:16px;line-height:1.5}
+.fl-developer {margin-block:clamp(28px,3.3vw,42px) 16px;font:800 clamp(23px,2.3vw,30px)/1.18 var(--fl-font);letter-spacing:-.031em}
+.fl-full {background:#f1f6fd}
+.fl-full-crop {position:relative;width:min(1280px,100%);margin-inline:auto;aspect-ratio:819/2054.86377;overflow:hidden}
+.fl-full-crop img {display:block;width:100%;height:auto}
+.fl-close {text-align:center;background:#0a2452;padding-block:clamp(39px,4vw,51px) clamp(43px,4.6vw,59px)}
+.fl-rule {display:block;width:54px;height:2px;margin-inline:auto;background:#7ab9ff}
+.fl-close h2 {margin:24px 0 16px;font:800 clamp(30px,3.28vw,42px)/1.24 var(--fl-font);letter-spacing:-.04em}
+.fl-broader {color:#d1e4ff;font:600 15px/1.53 var(--fl-font);text-underline-offset:.2em}
+.fl-close .button {margin-top:24px}
+@media (max-width:760px) {
+  .fl-hero-grid,.fl-grid-two {grid-template-columns:1fr;gap:26px}
+  .fl-hero-copy {padding-top:0}
+  .fl-hero-copy h1 {margin-block:14px}
+  .fl-cover {padding-block:44px}
+  .fl-grid-three {grid-template-columns:1fr;gap:28px}
+  .fl-cover {background-position:calc(50% + 515px) -488px,calc(50% + 530px) -281px,calc(50% + 490px) 220px,center}
+  .fl-stories {background-position:calc(50% + 546px) -412px,center}
+}
