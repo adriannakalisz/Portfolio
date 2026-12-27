@@ -37,6 +37,10 @@
       title.textContent = document.getElementById(preview.dataset.title).textContent;
       player.poster = preview.querySelector("img").src;
       dialog.showModal();
+      if (!preview.dataset.stream) {
+        useMp4();
+        return;
+      }
       const playlist = new URL(preview.dataset.stream, document.baseURI).href;
       if (player.canPlayType("application/vnd.apple.mpegurl")) {
         player.src = playlist;

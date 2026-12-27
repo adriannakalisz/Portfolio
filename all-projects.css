@@ -164,3 +164,25 @@ body:has(.showreel-dialog[open]) {overflow:hidden}
   inset:50% auto auto 50%;width:68%;height:auto;object-fit:contain;transform:translate(-50%,-50%);
 }
 .projects .novmax-thumbnail::after {content:none}
+
+.motion-projects {margin-block:clamp(44px,6.25vw,90px)}
+.motion-grid {row-gap:clamp(30px,4.2vw,58px)}
+.motion-card > p {
+  margin-top:12px;
+  max-width:55ch;
+  color:var(--muted);
+  font-size:clamp(16px,1.32vw,19px);
+  line-height:1.47;
+}
+.motion-duration {
+  position:absolute;
+  right:10px;
+  bottom:10px;
+  padding:4px 8px;
+  border:1px solid #c9dcf34d;
+  border-radius:6px;
+  background:#0b1528f0;
+  color:#fff;
+  font:600 13px/1.35 Inter,system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;
+}
