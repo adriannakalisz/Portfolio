@@ -66,9 +66,6 @@
 .projects .hagios-thumbnail {background:linear-gradient(110deg,#070922,#091437 44%,#084e8b)}
 .projects .hagios-thumbnail img {height:118%;transform:translate(-50%,-50%)}
 
-.projects .wymek-thumbnail {background:#101823}
-.projects .wymek-thumbnail img {height:112%;transform:translate(-50%,-50%)}
-
 .project-showreel {
   border-block:1px solid #82a9d647;
   padding-block:clamp(22px,3vw,40px) clamp(28px,4vw,56px);
@@ -186,3 +183,12 @@ body:has(.showreel-dialog[open]) {overflow:hidden}
   font:600 13px/1.35 Inter,system-ui,sans-serif;
   font-variant-numeric:tabular-nums;
 }
+
+.projects .fakturuj-landing-thumbnail {
+  background:linear-gradient(90deg,#08214e,#0c3c91 55%,#135dcd);
+}
+.projects .fakturuj-landing-thumbnail img {
+  inset:10% auto auto 50%;width:82%;height:80%;
+  object-fit:contain;transform:translateX(-50%);
+}
+.projects .fakturuj-landing-thumbnail::after {content:none}

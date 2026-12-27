@@ -27,7 +27,7 @@ window.portfolioPagePolish = {
   "Scroll the examples horizontally to see every detail.": "Przewiń przykłady w poziomie, by zobaczyć wszystkie szczegóły.",
   "Coded game colors": "Kolory przypisane grom",
   "Thank you for watching": "Dziękuję za uwagę",
-  "Back to all projects": "Wróć do wszystkich projektów",
+  "Back to selected projects": "Wróć do wybranych projektów",
   "Project areas": "Obszary projektu",
   "Thunderpick mobile live match view": "Widok rozgrywki na żywo w Thunderpick na telefonie",
   "Thunderpick mobile esports match list": "Lista meczów esportowych Thunderpick na telefonie",

@@ -138,7 +138,7 @@ window.portfolioPagePolish = {
   "for your attention": "za uwagę",
   "A responsive interface design for managing residential homeowners associations.": "Responsywny interfejs do zarządzania wspólnotami mieszkaniowymi.",
   "Web application": "Aplikacja webowa",
-  "Back to all projects": "Wróć do wszystkich projektów",
+  "Back to selected projects": "Wróć do wybranych projektów",
   "View project references": "Zobacz referencje projektu",
   "Project disciplines": "Zakres projektu",
   "Domvi property management dashboard on desktop": "Dashboard Domvi do zarządzania nieruchomościami na desktopie",
