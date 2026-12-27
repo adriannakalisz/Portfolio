@@ -1,8 +1,8 @@
 // Polish localization; keys are normalized English strings.
 window.portfolioPagePolish = {
-  "Two one-minute reels featuring my product design and motion work.": "Dwa jednominutowe filmy z moimi projektami UI/UX i animacjami.",
+  "Two one-minute reels: one focused on UI/UX, the other spanning product design, branding, illustration and motion.": "Dwa jednominutowe filmy: jeden skupia się na UI/UX, drugi pokazuje przekrój moich prac od product designu po branding, ilustrację i animację.",
   "Watch UI/UX Design": "Odtwórz film UI/UX Design",
-  "Watch Motion Design": "Odtwórz film Motion Design",
+  "Watch Design Highlights": "Odtwórz film Design Highlights",
   "Close video": "Zamknij film",
   "The video couldn’t be loaded. Please try again.": "Nie udało się wczytać filmu. Spróbuj ponownie.",
   "A steel-and-gold identity for Wymek’s Path of Exile stream.": "Stalowo-złota identyfikacja streamu Wymka z Path of Exile.",
